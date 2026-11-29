@@ -42,7 +42,7 @@ check("a 2025 graduate with 1 year of experience is not treated as campus hiring
 row, _ = crawl.evaluate(job("Software Engineer I", "1-2 years of experience with Java and Spring"), company, 30)
 check("1-year role: band 0-1 yrs and sweet spot", row and row["exp_band"] == "0–1 yrs" and row["sweet_spot"] == "yes", row and (row["exp_band"], row["sweet_spot"]))
 row, _ = crawl.evaluate(job("Software Engineer II", "2+ years of software engineering experience"), company, 30)
-check("2-year role: band 2 yrs, kept, but not the sweet spot (user, 29 Nov 2026: '2+ yrs doesn't help much, 1-2 is best')",
+check("2-year role: band 2 yrs, kept, but not the sweet spot (a 1-year ask is the best fit)",
       row and row["exp_band"] == "2 yrs" and row["sweet_spot"] == "")
 row, _ = crawl.evaluate(job("Software Engineer II", "3+ years of software engineering experience"), company, 30)
 check("3-year role: kept, band 3 yrs, not sweet spot", row and row["exp_band"] == "3 yrs" and row["sweet_spot"] == "")

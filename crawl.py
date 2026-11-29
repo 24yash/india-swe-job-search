@@ -1182,7 +1182,7 @@ def stretch_title(title):
 
 
 def level_score(title, years):
-    """0-20. The user has ~1.5 years (29 Nov 2026: "i can also apply to 2 yrs jobs but 3 is a stretch"): a role asking
+    """0-20. Tuned for a candidate with between one and two years: a role asking
     1 year ('1+', '1-2', '1-3') fits best, 2 years nearly as well, 3 is a stretch; more than 3 (kept only because a
     smaller figure passed the gate) scores 0. Stated years decide; a level-3/4 title only matters when none are stated."""
     t = re.sub(r"\s+", " ", title.lower())
