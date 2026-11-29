@@ -17,6 +17,7 @@ import csv
 import fcntl
 import html
 import io
+import hashlib
 import json
 import os
 import re
@@ -879,9 +880,18 @@ def title_key(title):
 
 
 def same_or_alias(n, k):
-    """Normalised names of the same company: equal, or one a prefix of the other ('amazonwebservicesaws' / 'amazon').
-    The shorter name must have 5+ characters, so 'cred' doesn't swallow 'credgenics'."""
-    return n == k or (min(len(n), len(k)) >= 5 and (n.startswith(k) or k.startswith(n)))
+    """Normalised names of the same company: equal, or one the leading words of the other ('amazonwebservicesaws' /
+    'amazon'). The shorter name must have 5+ characters, so 'cred' doesn't swallow 'credgenics', and must end where a
+    word of the longer name ends: 'Optiv' is not 'Optiver', 'Intuitive' not 'Intuit', 'Simple Logic' not 'Simpl'
+    (each had taken the other company's pay evidence). A name that never went through norm() has no known word
+    ends and matches on the prefix alone."""
+    if n == k:
+        return True
+    short, long_ = sorted((n, k), key=len)
+    if len(short) < 5 or not long_.startswith(short):
+        return False
+    ends = WORD_ENDS.get(long_)
+    return not ends or len(short) in ends
 
 
 def on_own_board(board_titles, *names, title):
@@ -901,9 +911,18 @@ def board_titles_now(companies):
             for c in companies if c["ats"] != "linkedin"}
 
 
+WORD_ENDS = {}  # normalised name -> offsets where one of its words ends (for same_or_alias)
+
+
 def norm(name):
-    return re.sub(r"\b(pvt|private|ltd|limited|inc|llc|technologies|technology|india|solutions|labs|software|the)\b|[^a-z0-9]", "",
-                  name.lower())
+    parts = re.findall(r"[a-z0-9]+", re.sub(r"\b(pvt|private|ltd|limited|inc|llc|technologies|technology|india|solutions|labs|software|the)\b", "",
+                                            name.lower()))
+    out, end = "".join(parts), 0
+    ends = WORD_ENDS.setdefault(out, set())
+    for part in parts:
+        end += len(part)
+        ends.add(end)
+    return out
 
 
 TIERS = json.loads((ROOT / "tiers.json").read_text())
@@ -930,15 +949,40 @@ def is_excluded_company(name):
 
 # ---------------------------------------------------------------- evaluation
 
+# The experience word may sit at the end of a long skills list ("3+ years of big data technologies such as AWS, Hadoop,
+# Spark, Pig, Hive … experience"), and "8+ years of strong expertise in C++" is experience too.
 EXP_RE = re.compile(
-    r"(?<![\d.])(\d{1,2})(?:\.\d+)?\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*(\d{1,2})(?:\.\d+)?\s*\+?)?\s*(?:years?|yrs?)(?:\s+of)?(?=[^.\n]{0,80}(?:experience|exp\b|industry|software|engineering|development|professional|building))",
+    r"(?<![\d.])(\d{1,2})(?:\.\d+)?\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*(\d{1,2})(?:\.\d+)?\s*\+?)?\s*(?:years?|yrs?)(?:\s+of)?(?=[^.\n]{0,140}(?:exper\w+|exp\b|industry|software|engineering|development|programming|coding|professional|building))",
     re.I)
+
+# Other ways JDs write the same figures, rewritten before any figure is read (29 Nov 2026 audits):
+# "Five or more years" / "Two (2) years" -> digits; "4 or more years" -> "4+ years"; a ceiling or a span that starts in
+# months is an ask from zero ("Up to 4 years", "6 months to 2 years" -> "0-4 years", "0-2 years"); "4 ~10 years" -> "4-10 years".
+NUM_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "fifteen": 15}
+_NUM = "|".join(NUM_WORDS)
+WORD_YEARS = re.compile(rf"\b({_NUM})\b(?:\s*\(\s*\d{{1,2}}\s*\))?(?=\s*(?:\+|plus\b|or\s+more\b)?\s*(?:(?:-|–|to)\s*(?:{_NUM}|\d{{1,2}})\s*\+?\s*)?(?:or\s+more\s+)?(?:years?|yrs?)\b)", re.I)
+YEARS_REWRITES = (
+    (re.compile(r"\b(\d{1,2})\s+or\s+more\s+(years?|yrs?)\b", re.I), r"\1+ \2"),
+    (re.compile(r"\bup\s*to\s+(\d{1,2})\s*\+?\s*(years?|yrs?)\b", re.I), r"0-\1 \2"),
+    (re.compile(r"\b\d{1,2}\s*\+?\s*months?\s*(?:-|–|to)\s*(\d{1,2})\s*\+?\s*(years?|yrs?)\b", re.I), r"0-\1 \2"),
+    (re.compile(r"\b(\d{1,2})\s*~\s*(\d{1,2})\s*(years?|yrs?)\b", re.I), r"\1-\2 \3"),
+)
+
+
+def years_text(text):
+    """The JD with its years figures in the one form the figure regexes read. Idempotent."""
+    if not text:
+        return text or ""
+    text = WORD_YEARS.sub(lambda m: str(NUM_WORDS[m.group(1).lower()]), text)
+    for rx, to in YEARS_REWRITES:
+        text = rx.sub(to, text)
+    return text
 
 
 # "Years of Experience: Minimum 6-8 years", "Experience: 2+ yrs", "Experience required - 3 to 5 years".
 # A bare dash is not a label: in bulleted JDs "...development experience\n- 2+ years of..." is the next bullet.
 EXP_LABEL_RE = re.compile(
-    r"(?:years?\s+of\s+)?(?:experience|\bexp\b\.?)(?:\s*(?:required|needed)\s*[:\-–]?|\s*:)\s*(?:minimum|min\.?|at\s*least)?\s*(\d{1,2})(?:\.\d+)?\s*(?:\+|plus)?\s*"
+    r"(?:years?\s+of\s+)?(?:experience|\bexp\b\.?)(?:\s*(?:required|needed|range)\s*[:\-–]?|\s*:|\s+of(?=\s+\d)|\s+is\s+(?:around\s+|about\s+|approximately\s+)?(?=\d))\s*(?:minimum|min\.?|at\s*least)?\s*(\d{1,2})(?:\.\d+)?\s*(?:\+|plus)?\s*"
     r"(?:(?:-|–|to)\s*\d{1,2}(?:\.\d+)?\s*)?(?:years?|yrs?)", re.I)
 
 
@@ -965,7 +1009,47 @@ SEGMENT_SPLIT = re.compile(r"\n+|(?<=[.;!?])\s+(?=\S)|\s*[•·▪●◦]\s*|(?<
 ALT_SPLIT = re.compile(r"(?-i:\bOR\b)|\bor\s+(?=(?:an?\s+)?(?:bachelor|master|ph\.?\s?d|b\.?\s?tech|m\.?\s?tech|diploma|\d))", re.I)
 # A clause that is only a preference, not a requirement.
 PREFERENCE = re.compile(r"\bpreferred\b|\bis\s+a\s+(?:big\s+)?plus\b|\ba\s+plus\b|\bideally\b|\bnice[- ]to[- ]have\b|\bgood[- ]to[- ]have\b"
-                        r"|\bbonus\b|\bdesir(?:ed|able)\b|\badvantage(?:ous)?\b", re.I)
+                        r"|\bbonus\b|\bdesir(?:ed|able)\b|\badvantage(?:ous)?\b|\brecommended\b", re.I)
+# A heading that opens a list of preferences ("PREFERRED EXPERIENCE", "Nice to have:").
+PREF_HEADING = re.compile(r"^(?:preferred|desired|desirable|nice[- ]to[- ]haves?|good[- ]to[- ]haves?|bonus)\b[^.]{0,40}$", re.I)
+# Years offered in place of a degree are an alternative path, not a requirement on top of it.
+IN_LIEU = re.compile(r"\bin\s+lieu\b|\bmay\s+be\s+(?:considered|substituted)\b|\bsubstitut\w+\s+for\b", re.I)
+PREF_REACH = 12  # lines to look back for the heading a figure sits under
+
+
+def _heading(line):
+    """A line that looks like a section heading: short, no full stop, and either ending in ':' or written in
+    capitals / Title Case ('Core Competencies', 'WHAT YOU BRING', 'About you:'). A bullet such as 'Strong skills in
+    HTML' is not one."""
+    t = re.sub(r"^[\s>*#•·▪●◦\-–]+", "", line).strip()
+    if not 3 <= len(t) <= 60 or t.endswith(".") or len(t.split()) > 7 or re.search(r"\d", t):
+        return ""
+    body = t.rstrip(":").strip()
+    words = [w for w in re.findall(r"[A-Za-z][A-Za-z'’]*", body) if len(w) > 3]
+    return body if t.endswith(":") or (words and all(w[0].isupper() for w in words)) else ""
+
+
+def _preferred(text, pos, nxt=None):
+    """True when the figure at `pos` is not a requirement: its own clause says it is a preference ('5-7 years of
+    experience preferred', 'Recommended: 4-6 years') or an alternative to the degree ('4 years related experience may
+    be considered in lieu of a degree'), or the nearest heading above it opens a preferences list ('PREFERRED
+    EXPERIENCE / 8+ years of software development experience'). Citi, Honeywell and Insurity roles were dropped on
+    such figures. The clause runs from the last sentence break or comma to the next sentence break or figure (`nxt`);
+    past a comma only a closing word counts, so 'at least 4 years in software development, ideally in media' is a
+    requirement and '5+ years of Java, Go or Rust experience preferred' is not."""
+    back = text[max(0, pos - 300): pos]
+    a = pos - len(back) + max((m.end() for m in re.finditer(r"[.;!?]\s|,|\n", back)), default=0)
+    ends = [pos + m.start() for m in re.finditer(r"[.;!?](?:\s|$)|\n", text[pos: pos + 300])] + ([nxt] if nxt is not None and nxt > pos else [])
+    end = min(ends) if ends else min(len(text), pos + 300)
+    before, after = text[a: pos], text[pos: end]
+    if PREFERENCE.search(before) or PREFERENCE.search(after.split(",")[0]) or IN_LIEU.search(after) \
+            or re.search(r"(?:%s)\W*$" % PREFERENCE.pattern, after, re.I):
+        return True
+    for line in reversed(text[:max(text.rfind("\n", 0, pos), 0)].split("\n")[-PREF_REACH:]):  # the nearest heading above decides
+        h = _heading(line)
+        if h:
+            return bool(PREF_HEADING.search(h))
+    return False
 
 
 def _raw_figures(text):
@@ -977,8 +1061,9 @@ def _raw_figures(text):
     return sorted(out)
 
 
-def _figures(text):
-    """(position, years, snippet) for each years-of-experience figure, leaving out the Master's/PhD branch of a
+def _figures(text, keep_preferred=False):
+    """(position, years, snippet) for each years-of-experience figure a Bachelor's holder is required to have
+    (`keep_preferred` adds the figures that are only preferences), leaving out the Master's/PhD branch of a
     degree alternative: 'Bachelor's with 8+ years or Master's with 6+ years or PhD and 3+' (the candidate holds a
     Bachelor's). A combined list ('Bachelors/Masters with 2-4 years', 'B.S., M.S., or PhD ... 3+ years') has no
     figure before its 'or', so it is not an alternative."""
@@ -993,7 +1078,11 @@ def _figures(text):
         if his and any(w0 + max(cut, 0) <= g[0] < w0 + his[-1].start() for g in raw if g is not f):
             continue  # an earlier figure in the sentence belongs to the Bachelor's (or first) branch
         out.append(f)
-    return out or raw
+    out = out or raw
+    if keep_preferred:
+        return out
+    starts = sorted(f[0] for f in raw)
+    return [f for f in out if not _preferred(text, f[0], next((x for x in starts if x > f[0]), None))]
 
 
 def _path_kind(body):
@@ -1084,27 +1173,37 @@ def _section_requirement(text, start, end, figs):
     return block_req(start, end)
 
 
+def _gate(text):
+    """(years, snippet, start of the required-qualifications section the answer came from, or None)."""
+    raw = _raw_figures(text)
+    if not raw:
+        return None, "", None
+    starts = list(REQ_START_HEADING.finditer(text)) or list(REQ_START.finditer(text))
+    for s in starts:  # a heading whose list states no requirement ('ideally 2+ years …') gives way to the next one
+        e = REQ_END.search(text, s.end())
+        end = min(e.start() if e else len(text), s.end() + REQ_MAX_CHARS)
+        r = _section_requirement(text, s.end(), end, raw)
+        if r and r[0] != "alone":
+            return r[1][1], r[1][2], s.start()
+        if r:  # the degree alone qualifies: the smallest figure anywhere counts, a preferred one included
+            best = min(_figures(text, keep_preferred=True), key=lambda f: f[1])
+            return best[1], best[2], None
+    found = _figures(text)
+    if not found:
+        return None, "", None  # every figure is a preference: no minimum is stated
+    best = min(found, key=lambda f: f[1])
+    return best[1], best[2], None
+
+
 def min_experience(text):
     """Minimum years the JD asks a Bachelor's holder, plus the snippet it came from.
     Inside a required-qualifications section: every requirement applies, so the largest counts; alternatives within
     one ('Bachelor's + 2 years, or 4 years', 'Option 1 / Option 2') count by their cheapest Bachelor's or no-degree
     path; Master's/PhD-only paths and preference clauses ('… preferred', 'a plus') are ignored; a Bachelor's path
     with no years means the degree alone qualifies, and then the smallest figure anywhere counts.
-    Elsewhere: the smallest figure, so a role is never dropped for a figure it doesn't require."""
-    found = _figures(text)
-    if not found:
-        return None, ""
-    starts = list(REQ_START_HEADING.finditer(text)) or list(REQ_START.finditer(text))
-    for s in starts:  # a heading whose list states no requirement ('ideally 2+ years …') gives way to the next one
-        e = REQ_END.search(text, s.end())
-        end = min(e.start() if e else len(text), s.end() + REQ_MAX_CHARS)
-        r = _section_requirement(text, s.end(), end, _raw_figures(text))
-        if r and r[0] != "alone":
-            return r[1][1], r[1][2]
-        if r:
-            break  # the degree alone qualifies
-    best = min(found, key=lambda f: f[1])
-    return best[1], best[2]
+    Elsewhere: the smallest required figure, so a role is never dropped for a figure it doesn't require; a figure
+    that is only a preference ('5-7 years preferred', under a 'Preferred experience' heading) is not a minimum."""
+    return _gate(years_text(text))[:2]
 
 
 # The words after a figure say it is about experience overall ("3+ years of professional software development
@@ -1113,7 +1212,11 @@ GENERAL_EXPERIENCE = re.compile(
     r"^\W*(?:of\s+)?(?:(?:non-internship|relevant|related|professional|industry|total|overall|full[- ]time|hands[- ]on|practical|work(?:ing)?|software|engineering|development|it)\W+){0,4}"
     r"experience\b(?!\s+(?:with an?\b|using|providing|leading|managing|deploying|designing|architecting|solving|collaborating))"
     r"(?:\s+(?:in|with|of|as an?|across)\s+(?:the\s+)?(?:software|it\b|engineering|programming|coding|application|full[- ]stack|back[- ]?end|web)|[\s.,;:)]*$|[.,;:)])"
-    r"|^\W*(?:of\s+|in\s+|as an?\s+)?(?:(?:non-internship|professional|hands[- ]on|full[- ]stack|back[- ]?end)\s+)*(?:software|application|web|back[- ]?end|full[- ]stack)\s+(?:engineer\w*|develop\w+)", re.I)
+    r"|^\W*(?:of\s+|in\s+|as an?\s+)?(?:(?:non-internship|professional|hands[- ]on|full[- ]stack|back[- ]?end)\s+)*(?:software|application|web|back[- ]?end|full[- ]stack)\s+(?:engineer\w*|develop\w+)"
+    # Amazon: "3+ years of full software development life cycle, including coding standards … experience"; Walmart:
+    # "5.5+ years of object-oriented programming experience in Java or Python" (programming experience is overall experience)
+    r"|^\W*(?:of\s+)?(?:the\s+)?(?:full\s+)?software\s+development\s+life[- ]?cycle"
+    r"|^\W*(?:of\s+)?(?:[\w-]+\s+){0,3}(?:programming|coding|software\s+development|software\s+engineering)\s+experience\b", re.I)
 
 
 def typical_experience(text):
@@ -1122,22 +1225,28 @@ def typical_experience(text):
     'Software Developer 4 … 1+ year using AI tooling' reads as 1. Here, when the gate fell back to that smallest figure, an
     'Experience: N years' label wins, else the first figure about experience overall ('3+ years of professional
     software development': the main requirement comes first, later ones are side skills); with none of those, the
-    first figure in the JD. Never below min_experience()."""
-    gate = min_experience(text)
-    found = _figures(text)
-    if not found or gate[0] is None:
-        return gate
-    if gate[0] != min(f[1] for f in found):
-        return gate  # a required-qualifications section was read: that answer is already the considered one
+    first figure in the JD. When a required-qualifications section was read, its answer stands unless the role states
+    a larger overall figure before it (Walmart: 'What you'll bring: 5-7 years of experience …' above the company-wide
+    'Minimum Qualifications … Option 1: Bachelor's and 2 years'). When every figure is a preference, the first of
+    them is what the role is pitched at ('5-7 years of experience preferred'). Never below min_experience()."""
+    text = years_text(text)
+    years, snippet, section = _gate(text)
+    required = _figures(text)
+    found = required or _figures(text, keep_preferred=True)
+    if not found:
+        return years, snippet
 
     def general(f):
         m = EXP_RE.match(text, f[0])
         return bool(m and GENERAL_EXPERIENCE.search(text[m.end(): m.end() + 90].split("\n")[0]))
 
+    if section is not None:  # that answer is already the considered one, unless the role's own pitch above it asks more
+        above = [f for f in required if f[0] < section and (EXP_LABEL_RE.match(text, f[0]) or general(f))]
+        return (above[0][1], above[0][2]) if above and above[0][1] > years else (years, snippet)
     # a header label ("Experience: 5-8 years") is the role's own statement and beats figures in the body
     pick = [f for f in found if EXP_LABEL_RE.match(text, f[0])] or [f for f in found if general(f)] or found
     best = min(pick, key=lambda f: f[0])
-    return (best[1], best[2]) if best[1] >= gate[0] else gate
+    return (best[1], best[2]) if best[1] >= (years or 0) else (years, snippet)
 
 
 # A rupee figure in a description counts as pay only next to salary wording, and never next to a benefit or a
@@ -1295,7 +1404,10 @@ def level_score(title, years):
     smaller figure passed the gate) scores 0. Stated years decide; a level-3/4 title only matters when none are stated."""
     t = re.sub(r"\s+", " ", title.lower())
     if years is None:
-        score = 17 if re.search(r"\b(i|1|associate|junior)\b", t) else 14 if re.search(r"\b(ii|2)\b", t) else 12
+        # 'Associate Software Engineer' is a junior title; '…-Associate-Software Engineering' (Goldman Sachs, MSCI, BlackRock) is
+        # the bank rank above Analyst, whose roles ask 3+ years when they say
+        junior = re.search(r"\b(?:i|1|junior)\b|\bassociate\s+(?:software|sde|swe|engineer|developer|programmer|member)", t)
+        score = 17 if junior else 14 if re.search(r"\b(ii|2)\b", t) else 12
         return min(score, 9) if stretch_title(title) else score
     return {0: 16, 1: 20, 2: 17, 3: 9}.get(years, 0)
 
@@ -1304,12 +1416,17 @@ def exp_band(years):
     return "not stated" if years is None else "0–1 yrs" if years <= 1 else f"{years} yrs"
 
 
-def fresh_score(posted):
+STALE_LISTING_DAYS = 180  # open this long on a company's board: an always-open posting, not a current opening
+
+
+def fresh_score(posted, own_link=True):
+    """0-10: up to 7 for a recent posting, plus 3 when the link is the company's own careers page (not an aggregator's).
+    A date years back (Lendingkart 2015, Squarepoint 2019) is an always-open posting and earns nothing for freshness."""
+    link = 3 if own_link else 0
     if posted is None:
-        return 3 + 3
+        return 3 + link
     age = (NOW - posted).days
-    base = 7 if age <= 7 else 6 if age <= 14 else 5 if age <= 21 else 2
-    return base + 3  # +3 for a company careers/ATS link; main() takes it back for aggregator links
+    return (7 if age <= 7 else 6 if age <= 14 else 5 if age <= 21 else 2 if age <= STALE_LISTING_DAYS else 0) + link
 
 
 # Points per part of the 0-100 score (profile.json "score_weights"). Pay and level come first: they decide whether a
@@ -1341,6 +1458,9 @@ def evaluate(job, company, max_age):
     # a generic title that merely says 'developer' gets that benefit only when the JD is too short to tell (truncated)
     if needs_software_jd(job.title, family) and not software_jd(job.text, strict=not lenient, allow_empty="always" if family == "core" else lenient):
         return None, f"title doesn't say software ({family}) and the JD doesn't show software work"
+    reviewed = REVIEWED.get(job.url, {})
+    if reviewed.get("drop"):
+        return None, f"read by hand: {reviewed['drop']}"
     track = off_profile_track(job.title, job.text, family, job.company)
     if track:
         return None, f"{track.replace('_', ' ')} role (outside the profile's development track)"
@@ -1355,9 +1475,13 @@ def evaluate(job, company, max_age):
     if m:  # "4 to 8 years" (or the range "3-6 Y") in the title beats boilerplate in the body
         years = asked = int(m.group(1) or m.group(2))
         snippet = job.title
+    if reviewed.get("years") is not None:
+        years = asked = reviewed["years"]
+        snippet = reviewed.get("evidence", snippet)
     if years is not None and years > PROFILE["max_min_years"]:
         return None, f"{years}+ yrs asked"
-    if re.search(PROFILE["title"].get("exclude_level", r"(?!)"), re.sub(r"\s+", " ", job.title.lower())) and years is None:
+    if stretch_title(job.title) and re.search(PROFILE["title"].get("exclude_level", r"(?!)"), re.sub(r"\s+", " ", job.title.lower())) \
+            and years is None and asked is None:  # 'Software Engineer II–III' is also a level-II opening
         return None, "title level (III / 3) with no years stated"  # Google's 'Software Engineer III' asking 1-2 yrs stays
     if company.get("below_title") and re.search(company["below_title"], job.title, re.I):
         return None, f"pay below bar at this level ({company['pay_note']})"
@@ -1381,13 +1505,13 @@ def evaluate(job, company, max_age):
     pay_frac = pay_fraction(pay_conf, pay_lpa)
     stale = job.posted is not None and (NOW - job.posted).days > max_age
     s_stack, hits, gaps = stack_score(job.text)
-    parts = score_parts(s_stack, level_score(job.title, asked), pay_frac, company["quality"], fresh_score(job.posted))
+    parts = score_parts(s_stack, level_score(job.title, asked), pay_frac, company["quality"], fresh_score(job.posted, own_link=not job.meta.get("source", "").startswith("LinkedIn")))
     score = round(sum(parts.values()))
     return {
         "score": score,
         "company": job.company,
         "type": company["type"] + (f"; {company['funding']}" if company.get("funding") else ""),
-        "title": job.title.strip(),
+        "title": TITLE_ID.sub("", job.title.strip()),
         "role_family": family,  # core = explicit development titles; generic / ai = no role word, JD-checked
         "location": mode,
         "exp_asked": f"{asked}+ yrs" if asked is not None else "not stated",
@@ -1410,6 +1534,13 @@ def evaluate(job, company, max_age):
         "older_than_window": "yes" if stale else "",
         "breakdown": ", ".join(f"{k} {v:.0f}/{WEIGHTS[k]}" for k, v in parts.items()),
     }, ""
+
+
+# Roles someone read in full where no rule can judge them (reviewed.json): the years really asked, or why the role is
+# not development work, each with the sentence it rests on. Like pay evidence in tiers.json: looked up once, reused every run.
+REVIEWED_FILE = ROOT / "reviewed.json"
+REVIEWED = {r["url"]: r for r in json.loads(REVIEWED_FILE.read_text())["roles"]} if REVIEWED_FILE.exists() else {}
+TITLE_ID = re.compile(r"\s*\|\s*[A-Z]{1,4}-\d{4}-\d{2,}\s*$|(?:_\d{3,}){2,}\s*$")  # 'SDE|NR-2026-0261' (Media.net), '…Kotak 811_0434_8147_1100743'
 
 
 # ---------------------------------------------------------------- main
@@ -1767,9 +1898,9 @@ def _evaluate_all(ctx, quiet=False):
 
     def resolve(name):
         n = norm(name)
-        if n in lookup:
-            return lookup[n]
-        hit = next((v for k, v in lookup.items() if same_or_alias(n, k)), None)
+        hit = lookup.get(n) or next((v for k, v in lookup.items() if same_or_alias(n, k)), None)
+        if hit and hit.get("alias_of"):  # the same employer under another name (tiers.json: Everpure = Pure Storage)
+            hit = lookup.get(norm(hit["alias_of"]), hit)
         return hit or {"name": name, "type": "Unknown — check stage/funding", "quality": 8, "pay": "unclear",
                        "pay_note": "company not in tiers.json"}
 
@@ -1778,15 +1909,23 @@ def _evaluate_all(ctx, quiet=False):
     title_rejects = []  # kept apart: title drops are many, but an audit must be able to see them
     activity = collections.defaultdict(lambda: {"seen": 0, "fitting": 0, "leads": 0})
     raw_counts, raw_urls, notes = {}, set(), {}  # for the changes report
-    for source in companies:
-        jobs, meta = load_raw(source["name"])
+    loaded = [(source, *load_raw(source["name"])) for source in companies]
+    # A LinkedIn posting can be in both LinkedIn files, once with its description and once without (the search pass
+    # was rate-limited): the fuller copy is the one judged, whichever file comes first.
+    best = {}
+    for _, jobs, _ in loaded:
+        for job in jobs:
+            if job.url not in best or len(job.text or "") > len(best[job.url].text or ""):
+                best[job.url] = job
+    for source, jobs, meta in loaded:
         raw_counts[source["name"]] = len(jobs)
         raw_urls.update(j.url for j in jobs)
         notes[source["name"]] = (meta or {}).get("note", "")
         if meta and meta.get("note"):
             errors.append(f"{source['name']}: {meta['note']} (fetched {meta['fetched_at']})")
         for job in jobs:
-            if job.url in seen_urls or not in_india(job.location + (" india" if job.remote and "india" in job.text.lower()[:400] else "")):
+            if job.url in seen_urls or best[job.url] is not job \
+                    or not in_india(job.location + (" india" if job.remote and "india" in job.text.lower()[:400] else "")):
                 continue
             seen_urls.add(job.url)
             company = source
@@ -1795,13 +1934,12 @@ def _evaluate_all(ctx, quiet=False):
                 if on_own_board(titles, company["name"], job.company, title=job.title) or is_excluded_company(job.company):
                     continue  # the company's own board lists this role, or a services/staffing firm
             row, why = evaluate(job, company, ctx["max_age"])
+            if row and source["ats"] == "linkedin" and (norm(job.company) == norm(company["name"]) or lookup.get(norm(job.company), {}).get("alias_of")):
+                row["company"] = company["name"]  # one spelling per employer ('JPMorganChase', 'apna'); a sub-brand keeps its own name
             act = activity[company["name"] if company.get("pay") != "unclear" or norm(company["name"]) in lookup else job.company]
             act["seen"] += 1
             act["fitting"] += bool(row) and row["pay_conf"] != "Unverified"
             act["leads"] += bool(row) and row["pay_conf"] == "Unverified"
-            if row and source["ats"] == "linkedin":  # both LinkedIn passes
-                row["score"] -= round(WEIGHTS["fresh"] * 3 / RAW_MAX["fresh"])  # aggregator link, not the company's own page
-                row["company"] = job.company
             if row and row["pay_conf"] == "Unverified":
                 leads.append(row)
             elif row:
@@ -1814,9 +1952,18 @@ def _evaluate_all(ctx, quiet=False):
     write_bank(companies, activity, direct, ctx["sweep"])
     keep.sort(key=lambda r: "" if r["posted"] == "unknown" else r["posted"], reverse=True)  # ties: newest first, unknown dates last
     keep.sort(key=lambda r: -r["score"])
+    def jd_key(url):
+        text = re.sub(r"[^a-z0-9]+", "", html.unescape(best[url].text or "").lower())  # '&nbsp;' in one copy is not a different job
+        return hashlib.md5(text[:1500].encode()).hexdigest() if len(text) >= 600 else None
+
+    # One row per requisition text. Postings merge when the same description sits under the same title in the same place,
+    # whatever company name is on it (a repost, HPE / Juniper listing one req twice, a LinkedIn copy). Until 30 Nov 2026
+    # the key was company + title + place, which folded 27 different Cisco 'Software Engineer' jobs (asks from 0 to 3
+    # years) into one row. Without a readable description: same company, title, place and years asked.
     groups = {}
     for r in keep:
-        key = (r["company"], re.sub(r"\W+", " ", r["title"].lower()).strip(), r["location"])
+        title, fp = re.sub(r"\W+", " ", r["title"].lower()).strip(), jd_key(r["url"])
+        key = (title, r["location"], fp) if fp else (r["company"], title, r["location"], r["exp_asked"])
         if key in groups:
             groups[key]["reqs"] += 1
             groups[key]["other_links"] += " " + r["url"]
@@ -1831,9 +1978,11 @@ def _evaluate_all(ctx, quiet=False):
     first_seen = json.loads(seen_file.read_text()) if seen_file.exists() else {}
     if isinstance(first_seen, list):  # older format: plain list of URLs
         first_seen = {u: "2026-11-05" for u in first_seen}
-    for r in keep + leads:
-        first_seen.setdefault(r["url"], stamp)
-        r["new"] = "NEW" if first_seen[r["url"]] == stamp and len(set(first_seen.values())) > 1 else ""
+    for r in keep + leads:  # a row is new when none of its links was seen before today (the head of a group can change)
+        links = [r["url"], *r.get("other_links", "").split()]
+        for u in links:
+            first_seen.setdefault(u, stamp)
+        r["new"] = "NEW" if min(first_seen[u] for u in links) == stamp and len(set(first_seen.values())) > 1 else ""
     write_atomic(seen_file, json.dumps(first_seen, indent=0))
 
     write_atomic(OUT / f"jobs-{stamp}.csv", csv_text(list(keep[0].keys()) if keep else [], keep))
@@ -1846,7 +1995,7 @@ def _evaluate_all(ctx, quiet=False):
           "| # | Company | Type / stage | Role | Location / mode | Exp asked | Pay + confidence | Key stack | Score | Gaps | Link | Posted |",
           "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for i, r in enumerate(keep, 1):
-        md.append(f"| {i} | {r['company']} | {r['type']} | {r['title']}{f" ({r['reqs']} reqs)" if r['reqs'] > 1 else ""} {r['new']} | {r['location']} | {r['exp_asked']} | {r['pay']} | {r['stack']} | {r['score']} | {r['gaps']} | [link]({r['url']}) | {r['posted']} |")
+        md.append(f"| {i} | {r['company']} | {r['type']} | {r['title'].replace('|', '/')}{f" ({r['reqs']} reqs)" if r['reqs'] > 1 else ""} {r['new']} | {r['location']} | {r['exp_asked']} | {r['pay']} | {r['stack']} | {r['score']} | {r['gaps']} | [link]({r['url']}) | {r['posted']} |")
     if errors:
         md += ["", "## Sources with problems", ""] + [f"- {e}" for e in errors]
     write_atomic(OUT / f"jobs-{stamp}.md", "\n".join(md) + "\n")

@@ -374,5 +374,39 @@ for text, want in (("SDE II || Work from office || 2.5–4 years of experience",
                    ("5-7.5 years of related experience", 5)):
     check(f"audit: years read: {text!r}", crawl.min_experience(text)[0] == want, crawl.min_experience(text))
 
+# --- 30 Nov 2026 audits (197 shortlist rows, 3,417 rejected rows)
+for t in ("Backend Interns", "Site Realibility Engineer", "SDE + Associate Instructor - Applied Cryptography", "SDE 1 + Instructor - Mobile Application Development",
+          "Technical Program Management/ Software Engineering/ Program Manager", "Response Engineer (Application & Network Security)"):
+    check(f"audit: not a development job: {t}", fam(t) is None, fam(t))
+for t in ("Engineer, IT Software", "AI Native Builder - Frontend", "Software Engineer, Internal Tools", "Software Development Engineer, Amazon International Seller Services"):
+    check(f"audit: development title kept: {t}", fam(t) == "core", fam(t))
+track = crawl.off_profile_track
+check("audit: years asked in embedded development make an embedded role (Google Datacenter Networking, Qualcomm Automotive Display)",
+      track("Software Engineer III, Datacenter Networking", "2 years of experience coding in the development of embedded systems using C/C++. Java.", "core") == "embedded"
+      and track("Automotive Display Software Engineer", "1-2 years of embedded software development experience. Java.", "core") == "embedded")
+check("audit: embedded experience as a plus does not", track("Software Engineer", "2 years of Java. 1+ years of embedded systems experience is a plus.", "core") is None)
+check("audit: a role statement makes an SRE / server-administration role under a development title",
+      track("Core Engineering - Associate - Software Engineering", "Build fault tolerant systems. As a SRE Engineer you will be filling a mission-critical role.", "core") == "ops"
+      and track("Platform Engineer 2", "Administer and maintain Windows and Linux servers, ensuring high availability.", "generic") == "ops")
+check("audit: working with SRE teams is not an SRE role", track("Software Engineer", "As a software engineer you will work with SRE and DevOps teams. Java services.", "core") is None)
+check("audit: company blurbs and documentation duties are not pre-sales",
+      track("Software Engineer", "Contribute to customer-facing technical documentation. Build Java services.", "core") is None
+      and track("Software Developer", "We partner with customers to drive innovation. Build Java services.", "core") is None
+      and track("Engineer", "You will partner with strategic customers to accelerate adoption. As a customer-facing solutions engineer you run demos.", "generic") == "presales")
+ev = lambda title, text: crawl.evaluate(crawl.Job("Acme", title, "Bengaluru, India", "u", None, text), {"name": "Acme", "type": "Product", "quality": 12, "pay": "likely", "pay_note": "Levels.fyi India SE1 25 LPA"}, 30)  # noqa: E731
+check("audit: a post for graduate students or a dated hiring drive is not an open role",
+      ev("Software Development Engineer 1-2", "We are seeking a highly motivated and talented graduate student in Computer Science. Java.")[1] == "contract/intern/temporary"
+      and ev("Software Engineer (SDE-1)", "Hiring drive: Wednesday 18 – Friday 20 November 2026. Java, Spring.")[1] == "contract/intern/temporary")
+check("audit: 'freshers welcome' on a 0-4 year role keeps it", ev("Software Engineer", "Experience: 0 to 4 years (freshers welcome). Java, Spring, REST APIs.")[0] is not None)
+check("audit: requisition ids are not part of the title shown",
+      ev("Software Development Engineer|NR-2026-0261", "1+ years of Java experience")[0]["title"] == "Software Development Engineer"
+      and ev("Software Developer Engineer 1_Digital Banking Kotak 811_0434_8147_1100743", "1+ years of Java experience")[0]["title"] == "Software Developer Engineer 1_Digital Banking Kotak 811")
+crawl.REVIEWED = {"u": {"years": 8, "evidence": "more than 8+ years in Java"}, "u2": {"drop": "operations role"}}
+row, why = ev("Software Engineer", "More than 2 years of experience with APIs. Java, Spring.")
+check("reviewed.json: years read by hand replace the parsed figure (and the usual limit applies)", row is None and why == "8+ yrs asked", (row, why))
+check("reviewed.json: a hand-read drop carries its reason",
+      crawl.evaluate(crawl.Job("Acme", "Software Engineer", "Bengaluru, India", "u2", None, "Java, Spring."), {"name": "Acme", "type": "Product", "quality": 12, "pay": "likely", "pay_note": "x"}, 30)[1] == "read by hand: operations role")
+crawl.REVIEWED = {}
+
 print(f"\n{'ALL PASSED' if not failures else str(len(failures)) + ' FAILED: ' + ', '.join(failures)}")
 sys.exit(1 if failures else 0)

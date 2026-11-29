@@ -38,6 +38,13 @@ check("same company, different title -> kept", not crawl.on_own_board(boards, "A
 check("short board names never prefix-match (Arc vs Arcesium)", not crawl.on_own_board(boards, "Arcesium", title="Software Engineer"))
 check("short prefix doesn't merge different companies (CRED vs Credgenics)", not crawl.same_or_alias(crawl.norm("Credgenics"), crawl.norm("CRED")))
 check("real aliases still merge (AWS -> Amazon, DeepMind -> Google)", crawl.same_or_alias(crawl.norm("Amazon Web Services (AWS)"), "amazon") and crawl.same_or_alias(crawl.norm("Google DeepMind"), "google"))
+for a, b in (("Optiv", "Optiver"), ("Intuitive", "Intuit"), ("Informatica", "Infor"), ("DigitalOcean", "digit"),
+             ("Simple Logic IT Private Limited", "Simpl"), ("Simplilearn", "Simpl"), ("Trellix", "Trell"), ("AgileEngine", "Agile Solutions")):
+    check(f"a prefix that splits a word is another company ({a} vs {b})",
+          not crawl.same_or_alias(crawl.norm(a), crawl.norm(b)) and not crawl.same_or_alias(crawl.norm(b), crawl.norm(a)))
+for a, b in (("Amazon Music", "Amazon"), ("Tesco Bengaluru", "Tesco"), ("Societe Generale Global Solution Centre", "Societe Generale"),
+             ("JPMorgan Chase & Co.", "JPMorganChase"), ("Disney+ Hotstar", "Disney"), ("Walmart Global Tech India", "Walmart")):
+    check(f"leading words still merge ({a} -> {b})", crawl.same_or_alias(crawl.norm(a), crawl.norm(b)))
 check("any of several names may match", crawl.on_own_board(boards, "Unknown Co", "ACME", title="Backend Engineer"))
 
 # ---------------------------------------------------------------- greenhouse: list then detail, failures skipped
@@ -197,6 +204,41 @@ check("evaluate: alias duplicate dropped", "li-alias" not in urls, sorted(urls))
 check("evaluate: staffing firm dropped", "li-staff" not in urls)
 check("evaluate: board roles present", {"acme-board-1", "amzn-1"} <= urls, sorted(urls))
 check("evaluate: shared holder updated for LinkedIn readers", "acme" in ctx["boards"]["titles"])
+
+# ---------------------------------------------------------------- evaluate_all: grouping, fullest copy, aliases, NEW (30 Nov 2026 review)
+long = lambda words, yrs: (f"{yrs}+ years of experience in Java, Spring, Kubernetes. " + words + " ") + "We build payment services in Java. " * 30  # noqa: E731
+mkt = lambda co, t, u, text: crawl.Job(co, t, "Bengaluru, India", u, now, text, meta={"source": "LinkedIn (aggregator)"} if u.startswith("li-") else {})  # noqa: E731
+crawl.TIERS = {"known": [{"name": "Acme", "type": "Product", "quality": 12, "pay": "likely", "pay_note": "Levels.fyi India SE1 25 LPA"},
+                         {"name": "Acme Renamed", "type": "Product", "quality": 12, "pay": "likely", "pay_note": "x", "alias_of": "Acme"},
+                         {"name": "Other Co", "type": "Product", "quality": 12, "pay": "likely", "pay_note": "Levels.fyi India SE1 25 LPA"}],
+               "services_and_staffing": []}
+companies = [companies[0],
+             {"name": "LinkedIn search", "ats": "linkedin", "type": "aggregator", "quality": 0, "pay": "unclear", "pay_note": ""},
+             {"name": "LinkedIn company sweep", "ats": "linkedin", "type": "aggregator", "quality": 0, "pay": "unclear", "pay_note": ""}]
+crawl.save_raw("Acme", [mkt("Acme", "Software Engineer", "g-1", long("Team Alpha.", 1)),      # same title and place, three different jobs …
+                        mkt("Acme", "Software Engineer", "g-2", long("Team Beta.", 2)),
+                        mkt("Acme", "Software Engineer", "g-3", long("Team Beta.", 2)),       # … and one true repost of g-2
+                        mkt("Acme", "Platform Developer", "g-4", long("Team Gamma.", 1))])
+crawl.save_raw("LinkedIn search", [mkt("ACME", "Backend Engineer", "li-case", long("Team Delta.", 1)),            # spelling variant of Acme
+                                   mkt("Other Co", "Software Engineer", "li-both", ""),                           # no description in this file …
+                                   mkt("Acme Renamed", "Platform Developer", "li-renamed", long("Team Gamma, reworded.", 1)),  # on Acme's board under its other name
+                                   mkt("Other Co", "Platform Developer", "li-same-jd", long("Team Gamma.", 1))])  # g-4's description under another company name
+crawl.save_raw("LinkedIn company sweep", [mkt("Other Co", "Software Engineer", "li-both", long("Team Omega.", 7))])  # … and 7+ years in this one
+ctx = {"companies": companies, "direct": {"acme"}, "boards": {"titles": {}}, "sweep": [],
+       "lookup": {crawl.norm(c["name"]): c for c in crawl.TIERS["known"] + companies}, "sweep_state": {}, "max_age": 30}
+(tmp / "output" / "seen.json").write_text(json.dumps({"old-url": "2026-01-01", "g-3": "2026-01-01"}))  # g-3 was shown in an earlier run
+crawl.evaluate_all(ctx, quiet=True)
+rows = list(csv.DictReader(open(tmp / "output" / f"jobs-{crawl.TODAY}.csv")))
+by = {r["url"]: r for r in rows}
+rejected = {r["url"]: r["reason"] for r in csv.DictReader(open(tmp / "output" / f"rejected-{crawl.TODAY}.csv"))}
+check("grouping: same title and place but different descriptions stay separate rows", "g-1" in by and ("g-2" in by or "g-3" in by), sorted(by))
+head = by.get("g-2") or by.get("g-3") or {}
+check("grouping: an identical description merges as one row with 2 reqs", head.get("reqs") == "2" and {head.get("url"), head.get("other_links", "").strip()} == {"g-2", "g-3"}, head)
+check("NEW: a row whose other link was seen in an earlier run is not new; a first-time row is", head.get("new") == "" and by["g-1"]["new"] == "NEW", (head.get("new"), by["g-1"]["new"]))
+check("grouping: the same description under another company name is one row", "li-same-jd" in by["g-4"]["other_links"] and "li-same-jd" not in by, by["g-4"])
+check("duplicates: the fuller copy of a LinkedIn posting is judged, whichever file comes first", rejected.get("li-both", "").startswith("7+ yrs"), rejected)
+check("names: a spelling variant shows under the bank's name", by.get("li-case", {}).get("company") == "Acme", by.get("li-case"))
+check("aliases: a posting under an employer's other name is a duplicate of its board's", "li-renamed" not in by and "li-renamed" not in rejected, sorted(by))
 
 # ---------------------------------------------------------------- LinkedIn sweep: unreadable boards every run
 import argparse  # noqa: E402

@@ -2572,7 +2572,8 @@
    "quality": 12,
    "pay": "likely",
    "pay_note": "Well-funded AI lab",
-   "site": "sarvam.ai"
+   "site": "sarvam.ai",
+   "alias_of": "Sarvam AI"
   },
   {
    "name": "TrueFoundry",
@@ -2784,14 +2785,16 @@
    "type": "Global bank tech centre",
    "quality": 11,
    "pay": "likely",
-   "pay_note": "Levels.fyi India 601 median TC 27.5, 602 42.4 LPA (502 is 18.2, below bar)"
+   "pay_note": "Levels.fyi India 601 median TC 27.5, 602 42.4 LPA (502 is 18.2, below bar)",
+   "alias_of": "JPMorgan Chase & Co."
   },
   {
    "name": "JPMorgan Chase",
    "type": "Global bank tech centre",
    "quality": 11,
    "pay": "likely",
-   "pay_note": "Levels.fyi India 601 median TC 27.5, 602 42.4 LPA (502 is 18.2, below bar)"
+   "pay_note": "Levels.fyi India 601 median TC 27.5, 602 42.4 LPA (502 is 18.2, below bar)",
+   "alias_of": "JPMorgan Chase & Co."
   },
   {
    "name": "J.P. Morgan",
@@ -2805,7 +2808,8 @@
    "type": "Global product MNC",
    "quality": 14,
    "pay": "likely",
-   "pay_note": "Levels.fyi L4 median TC 29.7 LPA"
+   "pay_note": "Levels.fyi L4 median TC 29.7 LPA",
+   "alias_of": "Amazon"
   },
   {
    "name": "Amazon Web Services (AWS)",
@@ -10858,7 +10862,8 @@
    "type": "",
    "quality": 10,
    "pay": "likely",
-   "pay_note": "Everpure = Pure Storage. Levels.fyi India MTS3 TC 50.6 LPA, MTS4 80.1 LPA, median ~48.8 LPA (no entry-level row); AmbitionBox SE 9.4–16 LPA from only 4 salaries (checked 21 Nov 2026)"
+   "pay_note": "Everpure = Pure Storage. Levels.fyi India MTS3 TC 50.6 LPA, MTS4 80.1 LPA, median ~48.8 LPA (no entry-level row); AmbitionBox SE 9.4–16 LPA from only 4 salaries (checked 21 Nov 2026)",
+   "alias_of": "Pure Storage"
   },
   {
    "name": "Binated",

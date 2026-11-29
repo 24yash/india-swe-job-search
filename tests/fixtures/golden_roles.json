@@ -807,5 +807,149 @@
   "why": "system test / hardware validation role under an MTS title; asks '2+ years of software system testing experience'",
   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210205",
   "reason": "qa role"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "Site Realibility Engineer",
+  "expect": "drop",
+  "why": "SRE with a typo in the title slipped past 'site reliab' (30 Nov audit)",
+  "url": "https://careers.hpe.com/us/en/job/1217623/Site-Realibility-Engineer",
+  "reason": "title"
+ },
+ {
+  "company": "Newton School",
+  "title": "SDE + Associate Instructor - Applied Cryptopraphy",
+  "expect": "drop",
+  "why": "teaching job under an SDE title (30 Nov audit)",
+  "url": "https://careers.newtonschool.co/newtonschool/job/sde-associate-instructor-applied-cryptopraphy-pune-maharashtra-india-2026102617162963",
+  "reason": "title"
+ },
+ {
+  "company": "TrueFoundry",
+  "title": "Backend Interns",
+  "expect": "drop",
+  "why": "plural 'Interns' slipped past the intern rule (30 Nov audit)",
+  "url": "https://app.careerpuck.com/job-board/truefoundry/job/5126892008?gh_jid=5126892008",
+  "reason": "title"
+ },
+ {
+  "company": "Cloudflare",
+  "title": "Response Engineer (Application & Network Security)",
+  "expect": "drop",
+  "why": "security-operations response role; was only caught by a pre-sales blurb pattern (30 Nov audit)",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8037628?gh_jid=8037628",
+  "reason": "title"
+ },
+ {
+  "company": "Google",
+  "title": "Software Engineer III, Datacenter Networking, Google Cloud",
+  "expect": "drop",
+  "why": "minimum qualification is 2 years of embedded systems development (30 Nov audit)",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/139822508172812998",
+  "reason": "embedded"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Automotive Display Software Engineer",
+  "expect": "drop",
+  "why": "asks 1-2 years of embedded software development (30 Nov audit)",
+  "url": "https://www.linkedin.com/jobs/view/4481696343/",
+  "reason": "embedded"
+ },
+ {
+  "company": "Goldman Sachs",
+  "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+  "expect": "drop",
+  "why": "'As a SRE Engineer you will…' under a software-engineering title (30 Nov audit)",
+  "url": "https://www.linkedin.com/jobs/view/4478435517/",
+  "reason": "ops"
+ },
+ {
+  "company": "PhonePe",
+  "title": "Platform Engineer 2",
+  "expect": "drop",
+  "why": "administers Windows and Linux servers (30 Nov audit)",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006617-platform-engineer-2",
+  "reason": "ops"
+ },
+ {
+  "company": "WEX",
+  "title": "Software Development Engineer 1-2",
+  "expect": "drop",
+  "why": "a post for graduate students (30 Nov audit)",
+  "url": "https://www.linkedin.com/jobs/view/4486857356/",
+  "reason": "contract/intern"
+ },
+ {
+  "company": "Pluang",
+  "title": "Software Engineer (SDE-1)",
+  "expect": "drop",
+  "why": "a dated in-person hiring drive (30 Nov audit)",
+  "url": "https://www.linkedin.com/jobs/view/4489341033/",
+  "reason": "contract/intern"
+ },
+ {
+  "company": "Workday",
+  "title": "AI Platforms Engineer",
+  "expect": "drop",
+  "why": "data engineering role, recorded in reviewed.json (30 Nov audit)",
+  "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
+  "reason": "read by hand"
+ },
+ {
+  "company": "Cisco",
+  "title": "UI Engineer",
+  "expect": "keep",
+  "why": "'Up to 4 years' is a ceiling; was dropped as 4+ (30 Nov audit)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/UI-Engineer_2030282-1"
+ },
+ {
+  "company": "Citi",
+  "title": "Java Developer",
+  "expect": "keep",
+  "why": "'5-7 years of experience preferred' is not a minimum (30 Nov audit)",
+  "url": "https://citi.eightfold.ai/careers/job/859038889097"
+ },
+ {
+  "company": "Honeywell",
+  "title": "Advanced Software Engr - Java Full stack developer",
+  "expect": "keep",
+  "why": "the only figure is under PREFERRED EXPERIENCE (30 Nov audit)",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158440"
+ },
+ {
+  "company": "Atlan",
+  "title": "AI Native Builder - Frontend",
+  "expect": "keep",
+  "why": "React/TypeScript frontend developer dropped by title (30 Nov audit)",
+  "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638"
+ },
+ {
+  "company": "Dexcom",
+  "title": "Software Engineer II–III, DevX & Platform (Atlassian & Workflow Engineering)",
+  "expect": "keep",
+  "why": "II–III is also a level-II opening (30 Nov audit)",
+  "url": "https://careers.dexcom.com/careers/job/45677247"
+ },
+ {
+  "company": "American Airlines",
+  "title": "Engineer, IT Software",
+  "expect": "keep",
+  "why": "'Engineer, IT Software' is a software title (30 Nov audit)",
+  "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-fullstack-hyderabad-T500-28958/"
+ },
+ {
+  "company": "VMware",
+  "title": "Software Engineer",
+  "expect": "keep",
+  "why": "'customer-facing technical documentation' is not pre-sales (30 Nov audit)",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-Panchshil/Software-Engineer_R027892"
+ },
+ {
+  "company": "Fresh Platter",
+  "title": "Software Engineer",
+  "expect": "keep",
+  "why": "'0 to 4 years (freshers welcome)' is an open role, not campus hiring (30 Nov audit)",
+  "url": "https://www.linkedin.com/jobs/view/4490735444/"
  }
 ]

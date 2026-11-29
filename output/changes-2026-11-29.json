@@ -4,29 +4,34 @@
  "source_baseline": "2026-11-21",
  "shortlist": {
   "before": 638,
-  "now": 662
+  "now": 709
  },
  "leads": {
   "before": 457,
-  "now": 471
+  "now": 477
  },
- "added": 212,
- "added_never_seen_before": 185,
- "added_seen_in_older_runs": 27,
+ "added": 236,
+ "added_never_seen_before": 206,
+ "added_seen_in_older_runs": 30,
  "moved_lead_to_shortlist": 2,
- "moved_shortlist_to_lead": 0,
+ "moved_shortlist_to_lead": 1,
  "left": {
   "closed: no longer on the company's board": 117,
   "closed on LinkedIn (checked)": 18,
-  "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 9,
-  "still listed, now filtered out: 5+ yrs asked": 8,
-  "still listed, now filtered out: 4+ yrs asked": 6,
+  "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 12,
+  "still listed, now filtered out: 5+ yrs asked": 11,
+  "still listed, now filtered out: 4+ yrs asked": 9,
+  "still listed, now filtered out: title/level": 5,
+  "still listed, now filtered out: 8+ yrs asked": 4,
+  "still listed, now filtered out: embedded role": 4,
   "still listed, now filtered out: pay below bar": 4,
-  "still listed, now filtered out: embedded role": 2,
-  "still listed, now filtered out: 6+ yrs asked": 2,
+  "still listed, now filtered out: contract/intern/temporary": 3,
+  "still listed, now filtered out: 6+ yrs asked": 3,
+  "still listed, now filtered out: ops role": 2,
   "still listed, now filtered out: posted pay 14 LPA below bar": 2,
+  "still listed, now filtered out: read by hand: embedded role": 1,
   "still listed, now filtered out: qa role": 1,
-  "still listed, now filtered out: 8+ yrs asked": 1,
+  "still listed, now filtered out: read by hand: data engineering role": 1,
   "still listed, now filtered out: posted pay 10 LPA below bar": 1,
   "still listed, now filtered out: posted pay 7 LPA below bar": 1,
   "still listed, now filtered out: posted pay 2 LPA below bar": 1
@@ -162,11 +167,15 @@
    1
   ],
   [
-   "CrowdStrike",
+   "Atlan",
    1
   ],
   [
    "DoorDash",
+   1
+  ],
+  [
+   "F5",
    1
   ],
   [
@@ -202,10 +211,6 @@
    2
   ],
   [
-   "Sarvam",
-   1
-  ],
-  [
    "ServiceNow",
    1
   ],
@@ -224,6 +229,10 @@
   [
    "UiPath",
    1
+  ],
+  [
+   "VMware",
+   1
   ]
  ],
  "companies_stopped_hiring": [
@@ -236,12 +245,32 @@
    2
   ],
   [
+   "Everpure",
+   1
+  ],
+  [
+   "JPMorgan Chase",
+   10
+  ],
+  [
    "Mindtickle",
    1
   ],
   [
    "Moneyview",
    2
+  ],
+  [
+   "Optiver",
+   1
+  ],
+  [
+   "Pluang",
+   2
+  ],
+  [
+   "Prime Video & Amazon MGM Studios",
+   4
   ],
   [
    "SAP",
@@ -256,11 +285,23 @@
    1
   ],
   [
+   "Squarepoint Capital",
+   2
+  ],
+  [
    "Sumo Logic",
    1
   ],
   [
    "Tekion",
+   1
+  ],
+  [
+   "TrueFoundry",
+   1
+  ],
+  [
+   "Workday",
    1
   ],
   [
@@ -2441,6 +2482,18 @@
     "was": "shortlist"
    },
    {
+    "company": "Squarepoint Capital",
+    "title": "Quant Developer (Python)",
+    "url": "https://www.squarepoint-capital.com/open-opportunities?id=1433622&gh_jid=1433622",
+    "was": "shortlist"
+   },
+   {
+    "company": "Apple",
+    "title": "Machine Learning Engineer, Apple Intelligence",
+    "url": "https://jobs.apple.com/en-in/details/200646177/machine-learning-engineer-apple-intelligence",
+    "was": "shortlist"
+   },
+   {
     "company": "NVIDIA",
     "title": "System Software Engineer - GPU Profiling",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625",
@@ -2450,6 +2503,12 @@
     "company": "Vertiv",
     "title": "Engineer II Software Engineering X",
     "url": "https://www.linkedin.com/jobs/view/4478541725/",
+    "was": "lead"
+   },
+   {
+    "company": "Nationwide",
+    "title": "Specialist, Software Engineer - Java Microservices",
+    "url": "https://www.linkedin.com/jobs/view/4461935532/",
     "was": "lead"
    }
   ],
@@ -2473,6 +2532,18 @@
     "was": "shortlist"
    },
    {
+    "company": "Millennium",
+    "title": "Full Stack Developer — Frontend (Angular) & Python",
+    "url": "https://mlp.eightfold.ai/careers/job/755959391703-full-stack-developer-%E2%80%94-frontend-angular-python-bangalore-karnataka-india?domain=mlp.com",
+    "was": "shortlist"
+   },
+   {
+    "company": "Arista Networks",
+    "title": "Software Engineer (Platform/EOS/Networking)",
+    "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000157964409-software-engineer-platform-eos-networking-",
+    "was": "shortlist"
+   },
+   {
     "company": "Mindtickle",
     "title": "AI Product Engineer",
     "url": "https://jobs.lever.co/mindtickle/864ac315-d7c5-4cd5-ab44-0e33d08f48f1",
@@ -2491,6 +2562,12 @@
     "was": "lead"
    },
    {
+    "company": "Brevan Howard",
+    "title": "Software Engineer - Middle Office Applications",
+    "url": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101661EXTERNALENGB/Software-Engineer-Middle-Office-Applications",
+    "was": "lead"
+   },
+   {
     "company": "Experity",
     "title": "Software Engineer II, EMR Platform",
     "url": "https://experity.wd108.myworkdayjobs.com/Experity_Careers/job/Bengaluru-Office/Senior-Software-Engineer--EMR-Platform_JR100201",
@@ -2503,11 +2580,57 @@
     "was": "lead"
    }
   ],
+  "still listed, now filtered out: 8+ yrs asked": [
+   {
+    "company": "Apple",
+    "title": "Integration Engineering - Software Engineer",
+    "url": "https://jobs.apple.com/en-in/details/200676516/integration-engineering-software-engineer",
+    "was": "shortlist"
+   },
+   {
+    "company": "Cisco",
+    "title": "Software Engineering Technical Leader | Enterprise AI Platforms, Infrastructure & Automation",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineering-Technical-Leader---Enterprise-AI-Platforms--Infrastructure---Automation_2029673-1",
+    "was": "shortlist"
+   },
+   {
+    "company": "Pure Storage",
+    "title": "Member Of Technical Staff, Datapath Engineering (C,C++)",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8345505",
+    "was": "shortlist"
+   },
+   {
+    "company": "Pure Storage",
+    "title": "Datapath Engineer, Portworx",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8186404",
+    "was": "shortlist"
+   }
+  ],
+  "still listed, now filtered out: read by hand: embedded role": [
+   {
+    "company": "Qualcomm",
+    "title": "CPU Software Engineer",
+    "url": "https://careers.qualcomm.com/careers/job/446722234783",
+    "was": "shortlist"
+   }
+  ],
   "still listed, now filtered out: embedded role": [
    {
     "company": "Qualcomm",
     "title": "CPU - Engineer",
     "url": "https://careers.qualcomm.com/careers/job/446722024119",
+    "was": "shortlist"
+   },
+   {
+    "company": "Google",
+    "title": "Software Engineer III, Datacenter Networking, Google Cloud",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139822508172812998",
+    "was": "shortlist"
+   },
+   {
+    "company": "Qualcomm",
+    "title": "Automotive Display Software Engineer",
+    "url": "https://careers.qualcomm.com/careers/job/446721164775",
     "was": "shortlist"
    },
    {
@@ -2543,6 +2666,24 @@
     "was": "shortlist"
    },
    {
+    "company": "Prime Video & Amazon MGM Studios",
+    "title": "Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video",
+    "url": "https://www.linkedin.com/jobs/view/4468136662/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Everpure",
+    "title": "Member of Technical Staff, Flash Array (Files)",
+    "url": "https://www.linkedin.com/jobs/view/4489086817/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Prime Video & Amazon MGM Studios",
+    "title": "Software Development Engineer, Prime Video Experience Tech",
+    "url": "https://www.linkedin.com/jobs/view/4483134141/",
+    "was": "shortlist"
+   },
+   {
     "company": "Amazon",
     "title": "Software Development Engineer II, Grocery In-store",
     "url": "https://www.linkedin.com/jobs/view/4476703916/",
@@ -2571,6 +2712,40 @@
     "title": "Software Engineer | R&D",
     "url": "https://www.linkedin.com/jobs/view/4481670770/",
     "was": "lead"
+   }
+  ],
+  "still listed, now filtered out: contract/intern/temporary": [
+   {
+    "company": "Pluang",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4489342033/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Pluang",
+    "title": "Software Engineer (SDE-1)",
+    "url": "https://www.linkedin.com/jobs/view/4489341033/",
+    "was": "shortlist"
+   },
+   {
+    "company": "WEX",
+    "title": "Software Development Engineer 1-2",
+    "url": "https://careers.wexinc.com/us/en/job/R22939/Software-Development-Engineer-1-2",
+    "was": "shortlist"
+   }
+  ],
+  "still listed, now filtered out: ops role": [
+   {
+    "company": "Goldman Sachs",
+    "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+    "url": "https://higher.gs.com/roles/186814",
+    "was": "shortlist"
+   },
+   {
+    "company": "McAfee",
+    "title": "Golang / Python Platform Engineer",
+    "url": "https://careers.mcafee.com/jobs/1956?lang=en-us",
+    "was": "shortlist"
    }
   ],
   "still listed, now filtered out: qa role": [
@@ -2691,11 +2866,43 @@
     "was": "lead"
    }
   ],
-  "still listed, now filtered out: 8+ yrs asked": [
+  "still listed, now filtered out: title/level": [
    {
-    "company": "Cisco",
-    "title": "Software Engineering Technical Leader | Enterprise AI Platforms, Infrastructure & Automation",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineering-Technical-Leader---Enterprise-AI-Platforms--Infrastructure---Automation_2029673-1",
+    "company": "Newton School",
+    "title": "SDE 1 + Associate Instructor - Software Development & System Designs",
+    "url": "https://careers.newtonschool.co/newtonschool/job/sde-1-associate-instructor-software-development-system-designs-pune-maharashtra-india-202609241322299",
+    "was": "shortlist"
+   },
+   {
+    "company": "Newton School",
+    "title": "SDE + Associate Instructor - Applied Cryptopraphy",
+    "url": "https://careers.newtonschool.co/newtonschool/job/sde-associate-instructor-applied-cryptopraphy-pune-maharashtra-india-2026102617162963",
+    "was": "shortlist"
+   },
+   {
+    "company": "Newton School",
+    "title": "SDE + Instructor - Mobile Application Development",
+    "url": "https://careers.newtonschool.co/newtonschool/job/sde-instructor-mobile-application-development-bengaluru-karnataka-india-2026020417002029",
+    "was": "shortlist"
+   },
+   {
+    "company": "Newton School",
+    "title": "SDE + Associate Instructor - Mobile Application Development",
+    "url": "https://careers.newtonschool.co/newtonschool/job/sde-associate-instructor-mobile-application-development-pune-maharashtra-india-2026020416575013",
+    "was": "shortlist"
+   },
+   {
+    "company": "TrueFoundry",
+    "title": "Backend Interns",
+    "url": "https://app.careerpuck.com/job-board/truefoundry/job/5126892008?gh_jid=5126892008",
+    "was": "shortlist"
+   }
+  ],
+  "still listed, now filtered out: read by hand: data engineering role": [
+   {
+    "company": "Workday",
+    "title": "AI Platforms Engineer",
+    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
     "was": "shortlist"
    }
   ],
@@ -2710,6 +2917,12 @@
     "company": "Northern Trust",
     "title": "AxiomSL/Adenza ControllerView Developer | Pune/ Bangalore",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/AxiomSL---Adenza-ControllerView-Developer-Pune--Bangalore_R158443",
+    "was": "lead"
+   },
+   {
+    "company": "Employ",
+    "title": "Java Developer",
+    "url": "https://www.linkedin.com/jobs/view/4484190457/",
     "was": "lead"
    }
   ],
@@ -2864,13 +3077,6 @@
    "score": 75
   },
   {
-   "company": "MSCI",
-   "title": "Associate - Index Dividend Java developer",
-   "url": "https://careers.msci.com/job/technology/mumbai/associate-index-dividend-java-developer/2026-5864",
-   "pay_conf": "Strong evidence",
-   "score": 75
-  },
-  {
    "company": "Zepto",
    "title": "Mobile Application Developer",
    "url": "https://www.linkedin.com/jobs/view/4488285476/",
@@ -2923,6 +3129,13 @@
    "company": "Delta Technology Hub",
    "title": "Associate Software Developer",
    "url": "https://www.linkedin.com/jobs/view/4493537404/",
+   "pay_conf": "Strong evidence",
+   "score": 71
+  },
+  {
+   "company": "Cisco",
+   "title": "UI Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/UI-Engineer_2030282-1",
    "pay_conf": "Strong evidence",
    "score": 71
   },
@@ -2983,9 +3196,9 @@
    "score": 68
   },
   {
-   "company": "PhonePe",
-   "title": "Platform Engineer 2",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006617-platform-engineer-2",
+   "company": "Qualcomm",
+   "title": "Engineer-PPAT",
+   "url": "https://careers.qualcomm.com/careers/job/446717343308",
    "pay_conf": "Strong evidence",
    "score": 68
   },
@@ -3004,11 +3217,11 @@
    "score": 67
   },
   {
-   "company": "Hewlett Packard Enterprise",
-   "title": "Backend Cloud Application Engineer",
-   "url": "https://careers.hpe.com/us/en/job/1218444/Backend-Cloud-Application-Engineer",
+   "company": "MSCI",
+   "title": "Associate - Index Dividend Java developer",
+   "url": "https://careers.msci.com/job/technology/mumbai/associate-index-dividend-java-developer/2026-5864",
    "pay_conf": "Strong evidence",
-   "score": 66
+   "score": 67
   },
   {
    "company": "Amazon",
@@ -3039,13 +3252,6 @@
    "score": 66
   },
   {
-   "company": "Visa",
-   "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
-   "pay_conf": "Likely",
-   "score": 66
-  },
-  {
    "company": "Mastercard",
    "title": "Software Engineer II – Integrations & API Connectivity",
    "url": "https://www.linkedin.com/jobs/view/4459987115/",
@@ -3060,13 +3266,6 @@
    "score": 65
   },
   {
-   "company": "Citi",
-   "title": "Java Spark Developer",
-   "url": "https://citi.eightfold.ai/careers/job/859039194556",
-   "pay_conf": "Strong evidence",
-   "score": 65
-  },
-  {
    "company": "American Express",
    "title": "AI Engineer II",
    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016952",
@@ -3074,9 +3273,23 @@
    "score": 65
   },
   {
+   "company": "Visa",
+   "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
+   "pay_conf": "Likely",
+   "score": 65
+  },
+  {
    "company": "JPMorgan Chase & Co.",
    "title": "Software Engineer III - Java Backend, AWS, Kafka",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789749",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "PayU",
+   "title": "Software Engineer",
+   "url": "https://careers.payu.in/PayU/job/Bengaluru-Software-Engineer/53362180/",
    "pay_conf": "Strong evidence",
    "score": 65
   },
@@ -3095,16 +3308,16 @@
    "score": 64
   },
   {
-   "company": "Juniper Networks",
-   "title": "Software Engineer II",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer-II_1217744-2",
-   "pay_conf": "Likely",
-   "score": 64
-  },
-  {
    "company": "Siemens",
    "title": "Software Developer/Engineer",
    "url": "https://www.linkedin.com/jobs/view/4493405445/",
+   "pay_conf": "Strong evidence",
+   "score": 64
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "url": "https://www.amazon.jobs/en/jobs/10613545/software-development-engineer-ii",
    "pay_conf": "Strong evidence",
    "score": 64
   },
@@ -3154,6 +3367,13 @@
    "company": "BlackRock",
    "title": "AI Engineer, RQA, Associate",
    "url": "https://careers.blackrock.com/job/gurgaon/ai-engineer-rqa-associate/45831/103817108560",
+   "pay_conf": "Strong evidence",
+   "score": 63
+  },
+  {
+   "company": "Delta Technology Hub",
+   "title": "Software Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495022021/",
    "pay_conf": "Strong evidence",
    "score": 63
   },
@@ -3263,9 +3483,23 @@
    "score": 62
   },
   {
+   "company": "Clearwater Analytics",
+   "title": "Software Development Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4491301019/",
+   "pay_conf": "Strong evidence",
+   "score": 62
+  },
+  {
    "company": "StarTree",
    "title": "Software Engineer, Data Platform",
    "url": "https://job-boards.greenhouse.io/startree/jobs/6142775004",
+   "pay_conf": "Strong evidence",
+   "score": 62
+  },
+  {
+   "company": "Applied Materials India",
+   "title": "Python Cloud Developer",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/MumbaiIND/Python-Cloud-Developer_R2610414",
    "pay_conf": "Strong evidence",
    "score": 62
   },
@@ -3280,6 +3514,13 @@
    "company": "Wayfair",
    "title": "Software Engineer II, Platforms",
    "url": "https://www.linkedin.com/jobs/view/4495592142/",
+   "pay_conf": "Strong evidence",
+   "score": 61
+  },
+  {
+   "company": "Tesco",
+   "title": "Software Development Engineer II",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-II/220511",
    "pay_conf": "Strong evidence",
    "score": 61
   },
@@ -3301,6 +3542,13 @@
    "company": "Amazon",
    "title": "Software Dev Engineer II - Advertising",
    "url": "https://www.amazon.jobs/en/jobs/10607231/software-dev-engineer-ii-advertising",
+   "pay_conf": "Strong evidence",
+   "score": 61
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10610616/software-development-engineer",
    "pay_conf": "Strong evidence",
    "score": 61
   },
@@ -3368,6 +3616,13 @@
    "score": 59
   },
   {
+   "company": "Tesco",
+   "title": "Software development Engineer II",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Software-development-Engineer-II/205276",
+   "pay_conf": "Strong evidence",
+   "score": 59
+  },
+  {
    "company": "Abnormal AI",
    "title": "Software Engineer 2 - Product Essentials",
    "url": "https://abnormal.ai/careers/jobs/8002097003?gh_jid=8002097003",
@@ -3382,13 +3637,6 @@
    "score": 59
   },
   {
-   "company": "Hewlett Packard Enterprise",
-   "title": "Site Realibility Engineer",
-   "url": "https://careers.hpe.com/ca/fr/job/1217623/Site-Realibility-Engineer",
-   "pay_conf": "Strong evidence",
-   "score": 58
-  },
-  {
    "company": "Autodesk",
    "title": "Software Engineer (Python/Node.JS,AWS)",
    "url": "https://jobs.autodesk.com/careers/job/1443154578110",
@@ -3399,13 +3647,6 @@
    "company": "Kotak Mahindra Bank",
    "title": "Application Developer-II_SUPPORT SERVICES-CTO - In House Engineering_Thane",
    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/276773",
-   "pay_conf": "Strong evidence",
-   "score": 58
-  },
-  {
-   "company": "Ericsson",
-   "title": "Integration Engineer -ELK",
-   "url": "https://jobs.ericsson.com/careers/job/563121777597781",
    "pay_conf": "Strong evidence",
    "score": 58
   },
@@ -3445,6 +3686,13 @@
    "score": 57
   },
   {
+   "company": "Honeywell",
+   "title": "Advanced Software Engr",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161357",
+   "pay_conf": "Strong evidence",
+   "score": 57
+  },
+  {
    "company": "LSEG",
    "title": "Software Engineer",
    "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-BLR-Divyasree-Technopolis/Software-Engineer_R0121252",
@@ -3464,6 +3712,13 @@
    "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-A-RMZ-Infinity/Software-Engineer_R0122852",
    "pay_conf": "Strong evidence",
    "score": 57
+  },
+  {
+   "company": "Atlan",
+   "title": "AI Native Builder - Frontend",
+   "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
+   "pay_conf": "Likely",
+   "score": 56
   },
   {
    "company": "Citi",
@@ -3487,13 +3742,6 @@
    "score": 56
   },
   {
-   "company": "CrowdStrike",
-   "title": "Backend Engineer II (Pune, Hybrid)",
-   "url": "https://www.linkedin.com/jobs/view/4480030639/",
-   "pay_conf": "Strong evidence",
-   "score": 56
-  },
-  {
    "company": "Amazon",
    "title": "Software Development Engineer, FBA",
    "url": "https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba",
@@ -3505,6 +3753,13 @@
    "title": "Linux Engineer - L2/ L3",
    "url": "https://www.quadeye.com/jobs/5/linux-engineer-l2-l3",
    "pay_conf": "Likely",
+   "score": 55
+  },
+  {
+   "company": "Honeywell",
+   "title": "Software Engr II",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162787",
+   "pay_conf": "Strong evidence",
    "score": 55
   },
   {
@@ -3536,7 +3791,7 @@
    "score": 54
   },
   {
-   "company": "Standard Chartered India",
+   "company": "Standard Chartered",
    "title": "Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4486997034/",
    "pay_conf": "Strong evidence",
@@ -3553,6 +3808,13 @@
    "company": "LSEG",
    "title": "Observability Platform Engineer",
    "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-BLR-Divyasree-Technopolis/Observability-Platform-Engineer_R0121185-1",
+   "pay_conf": "Strong evidence",
+   "score": 54
+  },
+  {
+   "company": "DocuSign",
+   "title": "Software Engineer - Android",
+   "url": "https://careers.docusign.com/jobs/30324?lang=en-us",
    "pay_conf": "Strong evidence",
    "score": 54
   },
@@ -3585,9 +3847,16 @@
    "score": 52
   },
   {
-   "company": "Agoda",
-   "title": "Agoda Tech - Software Engineering & Engineering Management roles (Sushmi)",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/7737436",
+   "company": "DocuSign",
+   "title": "Software Engineer - IOS",
+   "url": "https://careers.docusign.com/jobs/30326?lang=en-us",
+   "pay_conf": "Strong evidence",
+   "score": 52
+  },
+  {
+   "company": "F5",
+   "title": "Software Development Engineer III - Gainsight",
+   "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Software-Development-Engineer-III_RP1038184",
    "pay_conf": "Likely",
    "score": 51
   },
@@ -3599,23 +3868,23 @@
    "score": 50
   },
   {
-   "company": "Standard Chartered",
-   "title": "ML Engineer AI OPS (B6)",
-   "url": "https://jobs.standardchartered.com/job/Bangalore-ML-Engineer-AI-OPS-%28B6%29/1378665857/",
-   "pay_conf": "Strong evidence",
-   "score": 50
-  },
-  {
-   "company": "Standard Chartered",
-   "title": "ML Engineer AI OPS (B5)",
-   "url": "https://jobs.standardchartered.com/job/Bangalore-ML-Engineer-AI-OPS-%28B5%29/1378665957/",
-   "pay_conf": "Strong evidence",
-   "score": 50
+   "company": "Agoda",
+   "title": "Agoda Tech - Software Engineering & Engineering Management roles (Sushmi)",
+   "url": "https://job-boards.greenhouse.io/agoda/jobs/7737436",
+   "pay_conf": "Likely",
+   "score": 49
   },
   {
    "company": "Oracle",
    "title": "Software Developer 3",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/336144",
+   "pay_conf": "Strong evidence",
+   "score": 48
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10613775/software-development-engineer",
    "pay_conf": "Strong evidence",
    "score": 48
   },
@@ -3627,7 +3896,7 @@
    "score": 46
   },
   {
-   "company": "Sarvam",
+   "company": "Sarvam AI",
    "title": "Software Development Engineer - Tejas",
    "url": "https://www.linkedin.com/jobs/view/4481900346/",
    "pay_conf": "Likely",
@@ -3639,6 +3908,62 @@
    "url": "https://join.disneycareers.com/global/en/job/10163777/Software-Engineer-II",
    "pay_conf": "Strong evidence",
    "score": 43
+  },
+  {
+   "company": "Citi",
+   "title": "Java Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859039193682",
+   "pay_conf": "Strong evidence",
+   "score": 43
+  },
+  {
+   "company": "Honeywell",
+   "title": "Advanced Software Engr - Java Full stack developer",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158440",
+   "pay_conf": "Strong evidence",
+   "score": 43
+  },
+  {
+   "company": "Citi",
+   "title": "Java Fullstack Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859038415921",
+   "pay_conf": "Strong evidence",
+   "score": 42
+  },
+  {
+   "company": "Citi",
+   "title": "Java Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859038889097",
+   "pay_conf": "Strong evidence",
+   "score": 41
+  },
+  {
+   "company": "LSEG",
+   "title": "Artificial Intelligence Solutions Developer",
+   "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-BLR-Divyasree-Technopolis/Artificial-Intelligence-Solutions-Developer_R0124975",
+   "pay_conf": "Strong evidence",
+   "score": 41
+  },
+  {
+   "company": "VMware",
+   "title": "Software Engineer",
+   "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-Panchshil/Software-Engineer_R027892",
+   "pay_conf": "Likely",
+   "score": 40
+  },
+  {
+   "company": "Ericsson",
+   "title": "BSCS Provisioning Engineer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777429134",
+   "pay_conf": "Strong evidence",
+   "score": 37
+  },
+  {
+   "company": "Fynd",
+   "title": "Android Developer | TMS",
+   "url": "https://fynd.keka.com/careers/jobdetails/137760",
+   "pay_conf": "Strong evidence",
+   "score": 33
   },
   {
    "company": "Light & Wonder",
@@ -3746,13 +4071,6 @@
    "score": 49
   },
   {
-   "company": "Yulu Bikes",
-   "title": "Full Stack Engineer",
-   "url": "https://yulu.mynexthire.com/employer/jobs/careers#req8",
-   "pay_conf": "Unverified",
-   "score": 48
-  },
-  {
    "company": "Bolna",
    "title": "Product Engineer, Backend",
    "url": "https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
@@ -3802,13 +4120,6 @@
    "score": 47
   },
   {
-   "company": "AI Accountant",
-   "title": "Software Development Engineer II - Backend",
-   "url": "https://www.linkedin.com/jobs/view/4494122160/",
-   "pay_conf": "Unverified",
-   "score": 47
-  },
-  {
    "company": "Curefit",
    "title": "SDE 2",
    "url": "https://www.linkedin.com/jobs/view/4492602288/",
@@ -3823,9 +4134,23 @@
    "score": 47
   },
   {
+   "company": "Experity",
+   "title": "Software Engineer III, EMR Platform",
+   "url": "https://experity.wd108.myworkdayjobs.com/Experity_Careers/job/Bengaluru-Office/Software-Engineer-III--EMR-Platform_JR100348",
+   "pay_conf": "Unverified",
+   "score": 47
+  },
+  {
    "company": "ABC Fitness",
    "title": "Software Developer II (Front-End)",
    "url": "https://abcfinancial.wd5.myworkdayjobs.com/ABCFinancialServices/job/Hyderabad-Office-India/Software-Developer-II--Front-End-_REQ-1592",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
+   "company": "Yulu Bikes",
+   "title": "Full Stack Engineer",
+   "url": "https://yulu.mynexthire.com/employer/jobs/careers#req8",
    "pay_conf": "Unverified",
    "score": 46
   },
@@ -3840,6 +4165,13 @@
    "company": "Keel",
    "title": "Software Development Engineer (SDE 1) - Remote",
    "url": "https://www.linkedin.com/jobs/view/4495360362/",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
+   "company": "AI Accountant",
+   "title": "Software Development Engineer II - Backend",
+   "url": "https://www.linkedin.com/jobs/view/4494122160/",
    "pay_conf": "Unverified",
    "score": 46
   },
@@ -3893,13 +4225,6 @@
    "score": 45
   },
   {
-   "company": "Stealth Indian Startup",
-   "title": "Forward Deployed Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4493714955/",
-   "pay_conf": "Unverified",
-   "score": 45
-  },
-  {
    "company": "SupplyHouse",
    "title": "Flutter Developer",
    "url": "https://boards.greenhouse.io/supplyhouse/jobs/6254221004?gh_jid=6254221004",
@@ -3917,6 +4242,13 @@
    "company": "LuLu Group India",
    "title": "Junior Backend Developer",
    "url": "https://www.linkedin.com/jobs/view/4494320680/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
+   "company": "Stealth Indian Startup",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4493714955/",
    "pay_conf": "Unverified",
    "score": 44
   },
@@ -3949,6 +4281,13 @@
    "score": 43
   },
   {
+   "company": "Experity",
+   "title": "Software Engineer III, EMR Platform",
+   "url": "https://experity.wd108.myworkdayjobs.com/Experity_Careers/job/Bengaluru-Office/Software-Engineer-II--EMR-Platform_JR100202-1",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
    "company": "Patch Line Technologies",
    "title": "MERN Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4495211492/",
@@ -3959,6 +4298,13 @@
    "company": "Adrta Technologies Private Limited",
    "title": "Full Stack Engineer (Angular, .Net Core, MSSQL)",
    "url": "https://www.linkedin.com/jobs/view/4494280464/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "ABC Fitness",
+   "title": "Software Developer II (Back-End)",
+   "url": "https://www.linkedin.com/jobs/view/4479162140/",
    "pay_conf": "Unverified",
    "score": 42
   },
@@ -3977,16 +4323,16 @@
    "score": 41
   },
   {
-   "company": "ABC Fitness",
-   "title": "Software Developer II (Back-End)",
-   "url": "https://www.linkedin.com/jobs/view/4479162140/",
+   "company": "PUMA Group",
+   "title": "Software Engineer II (Full Stack) - CONSUMER INTELLIGENCE & ENGAGEMENT",
+   "url": "https://about.puma.com/en/jobs/software-engineer-ii-full-stack-consumer-intelligence-engagement-r43552",
    "pay_conf": "Unverified",
    "score": 41
   },
   {
-   "company": "PUMA Group",
-   "title": "Software Engineer II (Full Stack) - CONSUMER INTELLIGENCE & ENGAGEMENT",
-   "url": "https://about.puma.com/en/jobs/software-engineer-ii-full-stack-consumer-intelligence-engagement-r43552",
+   "company": "Dexcom",
+   "title": "Software Engineer II–III, DevX & Platform (Atlassian & Workflow Engineering)",
+   "url": "https://careers.dexcom.com/careers/job/45677247",
    "pay_conf": "Unverified",
    "score": 41
   },
@@ -4064,13 +4410,6 @@
    "company": "Linde",
    "title": "Software Engineer - AI Hub",
    "url": "https://linde.csod.com/ux/ats/careersite/25/home/requisition/33782?c=linde",
-   "pay_conf": "Unverified",
-   "score": 38
-  },
-  {
-   "company": "U.S. Bank",
-   "title": "Software Engineer",
-   "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260017386EXTERNALENGLOBAL/Software-Engineer",
    "pay_conf": "Unverified",
    "score": 38
   },
@@ -4173,13 +4512,6 @@
    "score": 35
   },
   {
-   "company": "RX Global",
-   "title": "Software Engineer III",
-   "url": "https://www.linkedin.com/jobs/view/4494012539/",
-   "pay_conf": "Unverified",
-   "score": 35
-  },
-  {
    "company": "Vashishtha Research Private Limited",
    "title": "Scientific Programmer (C++ / Qt / OpenGL)",
    "url": "https://www.linkedin.com/jobs/view/4495020168/",
@@ -4187,16 +4519,23 @@
    "score": 35
   },
   {
+   "company": "RX Global",
+   "title": "Software Engineer III",
+   "url": "https://www.linkedin.com/jobs/view/4494012539/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "Bosch",
+   "title": "HMI Developer - EPS1",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161220364-hmi-developer-eps1",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
    "company": "Paytm",
    "title": "Forward Deployed Engineer",
    "url": "https://jobs.lever.co/paytm/7e33e30e-af1e-4f21-ae0c-b91881731bb7",
-   "pay_conf": "Unverified",
-   "score": 33
-  },
-  {
-   "company": "Enterpret",
-   "title": "Applied AI Research Engineer",
-   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7580532003",
    "pay_conf": "Unverified",
    "score": 33
   },
@@ -4215,6 +4554,13 @@
    "score": 32
   },
   {
+   "company": "Enterpret",
+   "title": "Applied AI Research Engineer",
+   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7580532003",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
    "company": "Vanguard",
    "title": "Application Engineer III / Senior Full-Stack Software Engineer, Cloud & AI",
    "url": "https://www.linkedin.com/jobs/view/4490743741/",
@@ -4229,7 +4575,7 @@
    "score": 31
   },
   {
-   "company": "GHX",
+   "company": "GHX India",
    "title": "Software Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4465510219/",
    "pay_conf": "Unverified",
@@ -4250,6 +4596,20 @@
    "score": 30
   },
   {
+   "company": "American Airlines",
+   "title": "Engineer, IT Software",
+   "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-fullstack-hyderabad-T500-28958/",
+   "pay_conf": "Unverified",
+   "score": 28
+  },
+  {
+   "company": "American Airlines",
+   "title": "Engineer, IT Software",
+   "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-quantum-metrics-hyderabad-T500-27446/",
+   "pay_conf": "Unverified",
+   "score": 28
+  },
+  {
    "company": "Amagi",
    "title": "Machine Learning Engineer",
    "url": "https://www.amagi.com/job-description?src%3Dcareers%26p%3DeyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjUwOCwicmVxdWVzdGVyIjp7ImlkIjoiIiwiY29kZSI6IiIsIm5hbWUiOiIifSwicGFnZSI6ImNhcmVlcnMiLCJidWZpbHRlciI6LTEsImN1c3RvbUZpZWxkcyI6e319",
@@ -4262,6 +4622,27 @@
    "url": "https://www.linkedin.com/jobs/view/4482591700/",
    "pay_conf": "Unverified",
    "score": 24
+  },
+  {
+   "company": "X-Rite",
+   "title": "Software Engineer II - C++",
+   "url": "https://jobs.veralto.com/de/de/job/R10268989/Software-Engineer-II-C",
+   "pay_conf": "Unverified",
+   "score": 20
+  },
+  {
+   "company": "Insurity",
+   "title": "Software Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4475477420/",
+   "pay_conf": "Unverified",
+   "score": 10
+  },
+  {
+   "company": "Insurity",
+   "title": "Software Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4475487031/",
+   "pay_conf": "Unverified",
+   "score": 10
   }
  ]
 }

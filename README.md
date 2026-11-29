@@ -112,10 +112,11 @@ Add a company: `python3 discover_ats.py <slug> …` finds its board (Workday: `-
    - `exclude_unless_core`: drops a *non*-core title that names non-development work (data engineering, data science, sales, security operations, network, electrical…): "Security Engineer" goes, "Software Engineer - Security" stays;
    - `families` + `families_enabled`: titles with no role word ("Engineer - Target India", "AI Engineer") pass only if their family is enabled **and** the job description shows development work (`software_jd`: at least two development terms, more than hardware/ops penalty terms, and at least one term that means building software). A disabled family keeps its titles out even when `generic` would match.
    Every row carries `role_family`, and the dashboard tags non-core rows. `tests/test_titles.py` holds the audited cases.
-3. Profile fit (`profile.json` `fit`): development tracks that don't transfer from your profile are dropped. The shipped example drops embedded/firmware and CRM/low-code platform roles (Salesforce, ServiceNow, Guidewire configuration, SAP ABAP…). A track drops a role when the title names it, when the job description names the role ("As a QA Engineer…"), or when the track's terms outnumber application-stack terms (`fit.app_terms`); a title saying backend / full stack / web / Java overrides it. The shipped example also drops QA and pre-sales work. Remove a track from `exclude_tracks` to keep those roles. Job descriptions for titles with no role word must show at least one term that means building software, not just Python or C.
-4. Contract, contract-to-hire or intern wording.
+3. Profile fit (`profile.json` `fit`): development tracks that don't transfer from your profile are dropped. The shipped example drops embedded/firmware and CRM/low-code platform roles (Salesforce, ServiceNow, Guidewire configuration, SAP ABAP…). A track drops a role when the title names it, when the job description names the role ("As a QA Engineer…"), or when the track's terms outnumber application-stack terms (`fit.app_terms`); a title saying backend / full stack / web / Java overrides it. The shipped example also drops QA and pre-sales work, and SRE or server administration when the description names that role under a development title (the `ops` track). Remove a track from `exclude_tracks` to keep those roles. Job descriptions for titles with no role word must show at least one term that means building software, not just Python or C.
+4. Contract, contract-to-hire, intern or campus wording, a post for graduate students, or a dated hiring drive.
+   A role someone read in full and recorded in `reviewed.json` as not development work is dropped here too, with its reason.
 5. Company pay below the bar, including per-level floors (`below_title`).
-6. Experience asked: the years a Bachelor's holder must have. Inside a "Basic / Minimum / Required qualifications" section every requirement applies, so its largest figure counts, while preferred / good-to-have clauses don't; for alternative paths ("Option 1 / Option 2", "… OR …") the cheapest Bachelor's or no-degree path counts, and Master's/PhD-only paths are ignored. Elsewhere the smallest "N+ years" or "N–M years" counts. Years in the title override it.
+6. Experience asked: the years a Bachelor's holder must have. Inside a "Basic / Minimum / Required qualifications" section every requirement applies, so its largest figure counts, while preferred / good-to-have clauses don't; for alternative paths ("Option 1 / Option 2", "… OR …") the cheapest Bachelor's or no-degree path counts, and Master's/PhD-only paths are ignored. Elsewhere the smallest required "N+ years" or "N–M years" counts. Figures are read however they are written ("Five or more years", "4 or more years", "experience of 2 years"); a ceiling ("up to 4 years") or a span starting in months asks for no minimum; a figure that is only a preference ("5–7 years preferred", or under a "Preferred experience" heading) is not a minimum. Years in the title override it, and so do years recorded in `reviewed.json` for a posting read by hand. The years shown and scored are the ones the role is pitched at, which can be higher than this gate: such a role stays listed, scores nothing on level fit, and is hidden on the dashboard unless you tick *Show 4+ yr asks*.
 7. A posted INR pay range below the floor.
 8. Pay confidence: **Posted** (stated in the JD) › **Strong** (levels.fyi evidence in `tiers.json`) › **Likely** (tier judgement) › **Unverified** (goes to leads, not the shortlist).
 
@@ -126,7 +127,7 @@ Add a company: `python3 discover_ats.py <slug> …` finds its board (Workday: `-
 | Level fit | 30 | 1 year asked scores best, then 2, then 0; 3 years is a stretch and more scores nothing; title signals when years aren't stated |
 | Company quality | 15 | from the bank, 0–15 |
 | Stack match | 10 | weighted keywords; reduced if the JD centres on a language you don't list |
-| Freshness and link | 10 | newer is better; the company's own careers link beats LinkedIn |
+| Freshness and link | 10 | newer is better, and a posting open for more than 180 days earns nothing for freshness; the company's own careers link beats LinkedIn |
 
 Pay and years asked are prerequisites, while a stack can be learned, so stack weighs less than company quality and pay is scored by how much it is. A *sweet spot* role asks at most 1 year, has no level-3/4 title, and has pay backed by salary data. Change the weights in `profile.json` → `score_weights`.
 
@@ -144,12 +145,15 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
   - Company bank.
 - **Filters:**
   - search (it also searches your comments), city, pay confidence, status, **experience asked** (≤1 / ≤2 / ≤3 yrs / not stated), minimum score;
-  - hide applied/skipped, new only, show no-longer-listed.
-- **Per role:** a status (Not applied → Applied → Interviewing → Offer / Rejected / Skipped), a comment box, an expandable details row, and an apply link. Companies get a notes box.
+  - hide applied/skipped, sweet spot only, new only, show no-longer-listed, show 4+ yr asks (hidden by default), and **top 1 / 3 / 5 per company** to keep one employer's long list short;
+  - filters, sort and tab are remembered in the browser; *Reset filters* clears them, and the bar always says how many rows are shown.
+- **Per role:** the title links to the posting; a status (Not applied → Applied → Interviewing → Offer / Rejected / Skipped), a notes box, and an expandable details row with the pay evidence, the experience sentence, the score breakdown and how the listing is known to be open. Hover the pay or the score for the short version. Companies get a notes box.
+- **One row per requisition:** postings with the same description, title and place are one row with its other links in the details; different jobs that share a title stay separate rows.
+- **Phones:** one card per role.
 - **Your marks live in the browser's localStorage, keyed by job link.** Rebuilding the page after a new crawl keeps them:
   - **Closed roles you marked** stay visible, tagged "no longer listed".
-  - **Reposts** (same company, title and exact location under a new link) inherit your mark, labelled "carried over".
-  - **Back up** with *Export marks* / *Import marks* (JSON). Clearing browser data or switching browsers otherwise loses them.
+  - **Reposts** (same company, title and exact location under a new link) inherit your mark, labelled "carried over", when the old link is gone and only one open role matches; marking one of several same-titled roles never marks the others.
+  - **Back up** with *Export marks* / *Import marks* (JSON); importing keeps the more recent mark per role. Clearing browser data or switching browsers otherwise loses them.
 
 ## Limits and etiquette
 - **Read-only.** Public endpoints only; no logins, no applications, no personal data sent anywhere.
@@ -176,7 +180,8 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
 |---|---|
 | `profile.json` | Your requirements and scoring weights |
 | `companies.json` | Boards crawled directly (+ the two LinkedIn sources) |
-| `tiers.json` | Company bank: type, quality, pay status and evidence; services/staffing exclusion list |
+| `tiers.json` | Company bank: type, quality, pay status and evidence (`alias_of` links an employer's second name to its main entry); services/staffing exclusion list |
+| `reviewed.json` | Postings read by hand that no rule can judge: the years really asked, or why the role isn't development work, each with the sentence it rests on |
 | `crawl.py` | The pipeline (`--sources fast\|linkedin\|all`, `--rescore`, `--only "A,B"`, `--max-age 30`) |
 | `discover_ats.py` | Find a company's Greenhouse/Lever/Ashby/SmartRecruiters/Workday board |
 | `find_careers.py` | Find each company's careers site (Clearbit domains, `--linkedin-companies`) and the job platform behind it; `--more` and `--lists` second and third passes ([CAREERS_DISCOVERY.md](CAREERS_DISCOVERY.md)) |
@@ -187,5 +192,5 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
 | `refresh.sh` | Fast crawl + dashboard now, then LinkedIn in the background |
 | `import_lists.py` | Grow the company bank from public company lists |
 | `DESIGN.md` | Design decisions, what was rejected and why, improvement backlog |
-| `tests/` | Fixture tests (`python3 tests/<file>.py .`); they never touch real data |
+| `tests/` | Fixture tests (`python3 tests/<file>.py .`, and `node tests/test_dashboard.js .` for the dashboard's marks); they never touch real data |
 | `.claude/skills/job-search/SKILL.md` | Agent instructions |
