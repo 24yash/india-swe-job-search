@@ -799,5 +799,13 @@
   "why": "customer-facing applications engineering",
   "url": "https://www.linkedin.com/jobs/view/4478612360/",
   "reason": "embedded role"
+ },
+ {
+  "company": "Pure Storage",
+  "title": "Member of Technical Staff, DFS",
+  "expect": "drop",
+  "why": "system test / hardware validation role under an MTS title; asks '2+ years of software system testing experience'",
+  "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210205",
+  "reason": "qa role"
  }
 ]

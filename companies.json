@@ -590,8 +590,8 @@
    "site": "CX_1",
    "type": "",
    "quality": 10,
-   "pay": "unclear",
-   "pay_note": "",
+   "pay": "below",
+   "pay_note": "Role is MS Dynamics Associate Systems Engineer: AmbitionBox AutoZone India Associate Systems Engineer ₹11-16 LPA for 2-5 yrs (10+ salaries); levels.fyi no India data (AmbitionBox 'Software Engineer' estimate ₹29.5-37.7 LPA is a different, senior-ish title) (checked 29 Nov 2026)",
    "found_by": "discovery cache (board found, never added)"
   },
   {
@@ -1108,7 +1108,7 @@
    "type": "moreThanFAANGM (product companies list)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay_note": "no levels.fyi data; AmbitionBox Yulu Software Engineer 12-25 LPA across 0-6 yrs (4 salaries, Feb 2024); Yulu Bikes SE 11.7-15 LPA low confidence (checked 29 Nov 2026)",
    "found_by": "MyNextHire reader (hand check)"
   },
   {
@@ -1170,7 +1170,7 @@
    "type": "",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "",
+   "pay_note": "levels.fyi India SWE all-levels median ₹34.0 LPA (no per-level split); AmbitionBox SWE ₹15-35 LPA for 2-3 yrs (dated 2023) - range crosses 20, leans likely (checked 29 Nov 2026)",
    "found_by": "job-list pass (custom careers pages)"
   },
   {
@@ -2368,8 +2368,8 @@
    "slug": "signoz",
    "type": "SaaS",
    "quality": 10,
-   "pay": "unclear",
-   "pay_note": "not yet checked"
+   "pay": "likely",
+   "pay_note": "Employer-posted India ranges: Founding Technical Support Engineer ₹20-30 LPA + equity (WaaS), Sr Backend Engineer ₹40-70 LPA; no India figure for the Growth Engineer post itself (US Growth Engineer $100-150K); levels.fyi has no India data (checked 29 Nov 2026)"
   },
   {
    "name": "Tower Research Capital",
@@ -2459,7 +2459,7 @@
    "type": "SaaS",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "not yet checked"
+   "pay_note": "no levels.fyi data; AmbitionBox Enterpret Software Developer/Bengaluru 16-22 LPA for 1-3 yrs (8 salaries, May 2023) - range crosses 20; one SE entry 34-44 LPA (1 salary) (checked 29 Nov 2026)"
   },
   {
    "name": "Bolna",
@@ -2468,7 +2468,7 @@
    "type": "AI startups",
    "quality": 9,
    "pay": "unclear",
-   "pay_note": "not yet checked"
+   "pay_note": "YC F25 voice-AI startup; no levels.fyi data; job posts (General Catalyst board, Simplify) say only 'competitive salary + ESOP', no figures (checked 29 Nov 2026)"
   },
   {
    "name": "Continental",
@@ -3291,8 +3291,8 @@
    "site": "Search",
    "type": "moreThanFAANGM (product companies list)",
    "quality": 10,
-   "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay": "likely",
+   "pay_note": "levels.fyi KLA India SWE P1 median 25.2 LPA, P2 36.4 LPA TC (checked 29 Nov 2026)",
    "found_by": "find_careers.py"
   },
   {
@@ -9128,8 +9128,8 @@
    "site": "teladochealth_is_hiring",
    "type": "Discovered via LinkedIn — add to tiers.json",
    "quality": 10,
-   "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay": "likely",
+   "pay_note": "levels.fyi India Software Engineer III (the posted level) median 33.0 LPA TC; all-levels 34.2 LPA (checked 29 Nov 2026)",
    "found_by": "pending-companies round (21 Nov 2026)"
   },
   {
@@ -9321,7 +9321,7 @@
    "type": "",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "",
+   "pay_note": "levels.fyi India SWE all-levels median 24.7 LPA TC (no per-level data); AmbitionBox SDE 11.7-15 LPA (low confidence) - sources conflict (checked 29 Nov 2026)",
    "found_by": "pending-companies round (21 Nov 2026)"
   },
   {
@@ -9368,8 +9368,8 @@
    "detail": "div > p.margin-b-0, div.panel-body",
    "type": "Indian fintech",
    "quality": 8,
-   "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay": "below",
+   "pay_note": "AmbitionBox: Indifi Technologies Software Engineer ₹4-15 LPA for 0-8 yrs (21 salaries); levels.fyi has no India data (checked 29 Nov 2026)",
    "found_by": "round eleven (21 Nov 2026)"
   },
   {
@@ -9382,8 +9382,8 @@
    "location": "div.text-gray-500 span",
    "type": "Bessemer-backed startup (ISJB)",
    "quality": 11,
-   "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay": "below",
+   "pay_note": "AmbitionBox TransBnk Software Developer ₹2.5-3.2 LPA at <1 yr (1 salary, low confidence); role is 'Junior java developer' (checked 29 Nov 2026)",
    "found_by": "round eleven (21 Nov 2026)",
    "require": "•\\s*(?:Full|Part)[ -]?Time\\b|•\\s*(?:Contract|Internship)\\b"
   },
@@ -9399,7 +9399,7 @@
    "type": "Bessemer-backed startup (ISJB)",
    "quality": 11,
    "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay_note": "Hyderabad/California pharmacovigilance AI startup, $3M Bessemer seed (Inc42, 2026); no salary on its Full-stack Developer listing or elsewhere (checked 29 Nov 2026)",
    "found_by": "round eleven (21 Nov 2026)"
   },
   {
@@ -9462,8 +9462,8 @@
    },
    "type": "Nexus-backed startup (ISJB)",
    "quality": 11,
-   "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay": "likely",
+   "pay_note": "Weekday (64 salaries): SWE median fixed ₹17 LPA at <2 yrs, ₹26 LPA at 2-3 yrs (SDE-II band), overall ₹23 LPA; levels.fyi India SWE all-levels median ₹30.0 LPA (checked 29 Nov 2026)",
    "found_by": "round eleven (21 Nov 2026)"
   },
   {
