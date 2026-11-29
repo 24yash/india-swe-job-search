@@ -151,8 +151,21 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
   - **Reposts** (same company, title and exact location under a new link) inherit your mark, labelled "carried over".
   - **Back up** with *Export marks* / *Import marks* (JSON). Clearing browser data or switching browsers otherwise loses them.
 
+## Applying (optional, agent-driven)
+
+An agent that can drive your own signed-in browser can also fill the applications. With Claude Code that means the Claude in Chrome extension; the instructions are in **`.claude/skills/apply/SKILL.md`** (the `/apply` skill).
+
+1. Run `./refresh.sh` with your own `profile.json` first: the queue is built from the latest refresh, and a fresh clone holds someone else's snapshot.
+2. Copy `applicant.example.json` to `applicant.json` and fill in your contact details, pay, notice period, eligibility and CV path. It is git-ignored; keep the CV outside the repo or in `private/`. The agent answers only from this file and your CV, and asks you when a form wants something else.
+3. `python3 apply_queue.py build --max-years 2` queues the shortlist roles asking up to 2 years, easiest application system first. Tell the agent which roles you have already applied to or want skipped; the queue cannot see your dashboard marks.
+4. Ask the agent to apply. It opens each role, uploads your CV, fills the form, and submits only under the rule you agree for that session. Every role is recorded in `output/applications.json`; `python3 apply_queue.py next --held` lists the ones waiting on you.
+
+What stays with you: signing in and creating accounts (the agent never types or stores a password), CAPTCHAs and verification codes, ID numbers, and any legal agreement beyond acknowledging the privacy notice. Single-page forms (Greenhouse, Lever, Ashby, SmartRecruiters, Workable and similar) need no login, but many add required screening questions that come back to you, and some end in a CAPTCHA. Workday, Oracle and the big-company portals need you to sign in first. LinkedIn Easy Apply is not automated.
+
+This costs model usage per application and is only as careful as the agent following the skill, so start with a few roles and read the ledger.
+
 ## Limits and etiquette
-- **Read-only.** Public endpoints only; no logins, no applications, no personal data sent anywhere.
+- **The search is read-only.** Public endpoints only; no logins, no applications, no personal data sent anywhere. Only the optional apply step above sends your details, and only to the companies you apply to.
 - **LinkedIn limits unsigned clients** (HTTP 429), which is why it runs separately and slowly:
   - All LinkedIn calls share one throttle (`seconds_between_requests`).
   - The run stops LinkedIn after four 429s in a row.
@@ -189,3 +202,4 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
 | `DESIGN.md` | Design decisions, what was rejected and why, improvement backlog |
 | `tests/` | Fixture tests (`python3 tests/<file>.py .`); they never touch real data |
 | `.claude/skills/job-search/SKILL.md` | Agent instructions |
+| `apply_queue.py`, `applicant.example.json`, `.claude/skills/apply/SKILL.md` | Optional: queue, ledger, answers template and agent instructions for filling applications |

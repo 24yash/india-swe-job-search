@@ -9,3 +9,12 @@ output/sitemap-cache/
 output/.rebuild.lock
 output/.*.tmp
 output/raw/.*.tmp
+# private application answers and ledger: never commit
+applicant.json
+output/applications.json
+output/apply-queue.json
+output/apply-slice-*.json
+output/.applications.lock
+output/.*.json.tmp
+private/
+*.pdf
