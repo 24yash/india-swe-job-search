@@ -37,6 +37,7 @@
   .btn { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
   .btn:hover { border-color: var(--accent); }
   .wrap { padding: 8px 24px 40px; }  /* no overflow here: a scrolling wrapper would stop the sticky header sticking to the page */
+  @media (max-width: 1100px) { .wrap { overflow-x: auto; } }  /* narrow windows: scroll the table, not the whole page (the header then scrolls with it) */
   table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { font-size: 12px; color: var(--muted); font-weight: 600; cursor: pointer; white-space: nowrap; position: sticky; top: 0; background: var(--panel); z-index: 1; }

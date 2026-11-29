@@ -77,32 +77,44 @@ stack_first = sum(crawl.score_parts(stack=35, level=20, pay_frac=0.5, quality=12
 check("evidenced pay with a weak stack match outranks a full stack match with pay only judged likely", pay_first > stack_first,
       (pay_first, stack_first))
 
-# Years a Bachelor's holder must have (29 Nov 2026: Cisco, Amazon ICON, Google and Microsoft roles ranked high on a
-# smaller figure the JD doesn't require; Walmart's and Visa's degree paths must not be read as the no-degree path)
+# Years a Bachelor's holder must have (29 Nov 2026: roles ranked high on a smaller figure the JD doesn't require
+# (Cisco, Amazon, Google, Microsoft); a degree path must not be read as the no-degree path (Walmart, Visa); the
+# review's misreads: 'be' read as a B.E., preferred/benefit text inside the section, lowercase ', or' paths,
+# 'Scrum Master' / 'MS SQL' as degrees, a bare 'OR' line, '2 - 3 years', 'or 1 year with an advanced degree')
 for text, want in [
-    ("Minimum Qualifications... Option 1: Bachelor's degree in computer science and 2 years’ experience in software engineering. "
-     "Option 2: 4 years’ experience in software engineering or related area. Preferred Qualifications... Master’s degree", 2),
-    ("Minimum Qualifications Bachelors 4+ years related experience or Masters 2+ years of related experience. Proficiency in Go", 4),
-    ("BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experience - 2+ years of non-internship "
-     "design or architecture experience PREFERRED QUALIFICATIONS - 1+ years of experience with AWS", 3),
-    ("Minimum qualifications: Bachelor's degree. 5 years of experience programming in C++. 3 years of experience testing software "
-     "products, and 1 year of experience with software design. Preferred qualifications: 4 years of experience with databases", 5),
-    ("We want someone with 2+ years of Java experience; 5+ years of experience in fintech is a plus", 2),
-    ("BASIC QUALIFICATIONS Master or PhD in CS and 2 years of Software Engineering work experience, or 4 years Software Engineering "
-     "work experience. PREFERRED", 4),
-    ("Basic Qualifications: Bachelor's degree in a technical discipline and 1+ years of software experience, OR 3+ years of relevant "
-     "work experience. Preferred Qualifications", 1),
-    ("Basic Qualifications: Bachelor's degree in a technical discipline, OR 3+ years of relevant work experience. "
-     "Preferred Qualifications: 1+ years of experience with React", 1),
-    ("Education and experience: Bachelors/Masters in Computer Science or a related field with 2-4 years of experience in backend development", 2),
-    ("B.S., M.S., or PhD. in Computer Science or equivalent 3+ years of industry experience working with backend systems", 3),
-    ("Basic Qualifications: Master’s degree OR Bachelor’s degree and 0 to 3 years of Computer Science experience OR Diploma and "
-     "4 to 7 years of experience in software. Preferred Qualifications", 0),
-    ("Minimum Qualifications: Bachelor's degree in CS and 2+ years of Software Engineering experience. OR Master's degree and 1+ year "
-     "of Software Engineering experience. OR PhD in CS", 2),
-    ("Required Qualifications: Bachelor's Degree in CS AND 4+ years technical engineering experience with coding. OR equivalent "
-     "experience. 1+ years of experience in systems analysis", 4),
-    ("B.Tech or equivalent with 4+ years of experience, or M.Tech. with 2+ years of experience in system software", 4),
+("Minimum Qualifications... Option 1: Bachelor's degree in computer science and 2 years’ experience in software engineering. Option 2: 4 years’ experience in software engineering or related area. Preferred Qualifications... Master’s degree", 2),
+("Minimum Qualifications Bachelors 4+ years related experience or Masters 2+ years of related experience. Proficiency in Go", 4),
+("BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture experience PREFERRED QUALIFICATIONS - 1+ years of experience with AWS", 3),
+("Minimum qualifications: Bachelor's degree. 5 years of experience programming in C++. 3 years of experience testing software products, and 1 year of experience with software design. Preferred qualifications: 4 years of experience with databases", 5),
+("We want someone with 2+ years of Java experience; 5+ years of experience in fintech is a plus", 2),
+("BASIC QUALIFICATIONS Master or PhD in CS and 2 years of Software Engineering work experience, or 4 years Software Engineering work experience. PREFERRED", 4),
+("Basic Qualifications: Bachelor's degree in a technical discipline and 1+ years of software experience, OR 3+ years of relevant work experience. Preferred Qualifications", 1),
+("Basic Qualifications: Bachelor's degree in a technical discipline, OR 3+ years of relevant work experience. Preferred Qualifications: 1+ years of experience with React", 1),
+("Education and experience: Bachelors/Masters in Computer Science or a related field with 2-4 years of experience in backend development", 2),
+("B.S., M.S., or PhD. in Computer Science or equivalent 3+ years of industry experience working with backend systems", 3),
+("Basic Qualifications: Master’s degree OR Bachelor’s degree and 0 to 3 years of Computer Science experience OR Diploma and 4 to 7 years of experience in software. Preferred Qualifications", 0),
+("Minimum Qualifications: Bachelor's degree in CS and 2+ years of Software Engineering experience. OR Master's degree and 1+ year of Software Engineering experience. OR PhD in CS", 2),
+("Required Qualifications: Bachelor's Degree in CS AND 4+ years technical engineering experience with coding. OR equivalent experience. 1+ years of experience in systems analysis", 4),
+("B.Tech or equivalent with 4+ years of experience, or M.Tech. with 2+ years of experience in system software", 4),
+("Minimum qualifications: 2+ years of software development experience. Good to have: 5+ years of experience in distributed systems", 2),
+("Minimum qualifications: 2+ years of software development experience. Nice to haves: 5+ years of software engineering experience", 2),
+("Minimum qualifications: 2+ years of software development experience. Desirable: 5+ years of software engineering experience", 2),
+("Basic Qualifications: 2+ years of software development experience; 5+ years of software development experience preferred.", 2),
+("Minimum Qualification: B.Tech/B.E in CS\nExperience: 2-4 years of backend development experience\nWhy join us: our founders have 12 years of software industry experience", 2),
+("Minimum Qualifications: 2+ years of software development experience. What we offer: mentoring by engineers with 10+ years of software experience", 2),
+("Basic Qualifications: Bachelor's degree in Computer Science and 2 years of software engineering experience, or 4 years of software engineering experience in lieu of a degree.", 2),
+("Minimum Qualifications: Option 1: Bachelor's degree and 4 years of software engineering experience. Option 2: 3 years of software engineering experience.", 3),
+("Required Qualifications: 2+ years of software development experience with MS SQL OR 5+ years of experience in IT software support.", 2),
+("Required Qualifications: Bachelor's degree in Computer Science OR equivalent experience. 5+ years of professional software engineering experience. 1+ year of experience with Kubernetes", 5),
+("Required Qualifications: Proficiency in Java OR Python. 4+ years of experience building distributed software systems", 4),
+("REQUIRED QUALIFICATIONS: BACHELOR'S DEGREE IN CS OR EQUIVALENT EXPERIENCE. 4+ YEARS OF SOFTWARE DEVELOPMENT EXPERIENCE", 4),
+("Applicants must meet the minimum qualifications below to be considered. 1+ years of software development experience is great.\nMinimum Qualifications:\n- 4+ years of software engineering experience", 4),
+("Required Qualifications:\nBachelor's Degree in Computer Science or related technical field AND 4+ years technical engineering experience with coding in languages including C, C#, Java, JavaScript, or Python. OR equivalent experience.\n1+ years of experience in systems analysis, debugging, performance engineering.\nWe are an equal opportunity employer; candidates must be able to work with teams of 10+ years experience", 4),
+("Minimum Qualifications:\n• Bachelor's degree in Engineering, Information Systems, Computer Science, or related field and 3+ years of Systems Engineering or related work experience.\nOR\nMaster's degree in Engineering, Computer Science, or related field and 2+ years of Systems Engineering or related work experience.\nOR\nPhD in Engineering, Computer Science, or related field and 1+ year of Systems Engineering or related work experience.\nApplicants: Qualcomm is an equal opportunity employer. To be able to apply", 3),
+("Basic Qualifications and Experience:\nBachelor’s degree with 2 - 3 years of experience in Computer Science, IT or related field OR\nDiploma with 3 - 4 years of experience in Computer Science, IT or related field\nMust-Have Skills:\n2+ years of hands on experience developing applications", 2),
+("Minimum qualifications: Bachelor's degree or equivalent practical experience. 2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.", 2),
+("Educational qualification & Experience Level: Bachelor’s degree with 8+ years of relevant experience or Master’s degree with 6+ years of relevant experience or PhD and 3+ years of related experience", 8),
+("Required Qualifications: Scrum Master certification. 2+ years of software development experience. Latency under 10 ms", 2),
 ]:
     check(f"years a Bachelor's holder needs: {text[:70]!r}… -> {want}", crawl.min_experience(text)[0] == want, crawl.min_experience(text))
 
@@ -178,6 +190,53 @@ jd = "1-2 years of software development experience with Java"
 a, b = crawl.evaluate(job("Software Engineer", jd), g, 30)[0], crawl.evaluate(job("Software Engineer", jd), o, 30)[0]
 check("same role, same evidence class: the company that pays more ranks higher and shows its estimate",
       a["score"] > b["score"] and a["pay_lpa"] == 44.8 and b["pay_lpa"] == 22.0, (a["score"], b["score"], a["pay_lpa"], b["pay_lpa"]))
+
+# --- 29 Nov 2026, independent review of the PR: pay parts and units, first overall figure, notes without salary data
+PP = crawl.posted_pay
+for text, free, want in [
+    ("₹1.5 Lakh per month", False, (18.0, None)), ("₹10 Lakh per month", False, (120.0, None)), ("₹3 Lakh Crore", False, (None, None)),
+    ("₹1,50,000 - ₹2,50,000 per month", False, (18.0, None)), ("CTC: INR 2,00,000 per month", True, (24.0, None)),
+    ("CTC 25 LPA (22 fixed + 3 variable)", True, (25.0, None)), ("CTC 25 LPA (22 LPA fixed + 3 LPA variable)", True, (22.0, None)),
+    ("Salary 30 LPA plus 5 lakh joining bonus and ₹10L ESOPs", True, (30.0, None)),
+    ("Salary: 28 LPA. We also give 5 lakh family health insurance", True, (28.0, None)),
+    ("CTC ₹ 28 LPA + joining bonus", True, (28.0, None)),
+    ("18-24 LPA", False, (24.0, 18.0)), ("₹ 18-24 LPA", False, (24.0, 18.0)), ("₹25L - ₹40L", False, (25.0, None)),
+    ("INR 12,00,000.", False, (12.0, None)), ("inr 25 lakh", False, (25.0, None)), ("has empowered 5 lakhs+ businesses", True, (None, None)),
+]:
+    check(f"posted pay: {text!r} -> {want}", PP(text, free_text=free) == want, PP(text, free_text=free))
+jd1 = "1-2 years of software development experience with Java. "
+row, why = crawl.evaluate(job("Software Engineer", jd1 + "Salary: 18-24 LPA"), company, 30)
+check("a posted range that reaches the bar is kept, shown as a range and scored on its low end",
+      row is not None and row["pay_conf"] == "Posted" and row["pay"].startswith("18–24") and row["pay_lpa"] == 18.0, (row and (row["pay"], row["pay_lpa"]), why))
+row, why = crawl.evaluate(job("Software Engineer", jd1 + "Salary: 12-16 LPA"), company, 30)
+check("a posted range wholly below the bar is still dropped", row is None and "below bar" in why, why)
+row, why = crawl.evaluate(job("Software Engineer", jd1 + "CTC 25 LPA (22 fixed + 3 variable)"), company, 30)
+check("the variable part of a package is not the package", row is not None and row["pay_lpa"] == 25.0, (row and row["pay_lpa"], why))
+
+for text, want in [
+    ("- 3+ years of non-internship professional software development experience\n- 1+ years of professional experience in design", 3),
+    ("1+ years of solving low-level design problems. B.Tech with 2-4 years of professional experience as an Android developer", 2),
+    ("2+ years of relevant experience. 5+ years of professional experience is a plus", 2),
+]:
+    check(f"typical years take the first overall figure: {text[:50]!r}… -> {want}", typ(text)[0] == want, typ(text))
+check("typical years are never below the gate's figure, on any text",
+      all(typ(t)[0] is None or typ(t)[0] >= crawl.min_experience(t)[0] for t in
+          ("Experience: 1-2 years. Minimum Qualifications: Bachelor's degree and 4+ years of experience.", "", "Build things.",
+           "Bachelor's OR equivalent experience. 5+ years of software development experience. 1+ year of Go")))
+
+check("an all-level 'median' after level figures is not a level figure",
+      N("Levels.fyi India MTS3 TC 50.6 LPA, MTS4 80.1 LPA, median ~48.8 LPA (no entry-level row)") == 50.6
+      and N("India L2 14.0 (below), L3 28.9 LPA; median 22.0 LPA (levels.fyi)") == 28.9)
+strong = {"name": "S", "type": "Startup", "quality": 10, "pay": "likely"}
+for note, conf in [("LeetCode SDE-2 Bangalore offer TC 53 LPA (1 report, Nov 2023); no Levels.fyi India data", "Likely"),
+                   ("Weekday (thin, 6 salaries): SDE-2 median 21.3 LPA. No levels.fyi data (checked 10 Nov 2026)", "Likely"),
+                   ("India SE median TC 40.9 LPA, no level split (levels.fyi, Nov 2026)", "Strong evidence"),
+                   ("Levels.fyi India L3 44.8, L4 71.8 LPA median TC", "Strong evidence")]:
+    r, _ = crawl.evaluate(job("Software Engineer", jd1), strong | {"pay_note": note}, 30)
+    check(f"salary data means levels.fyi figures, not a note saying there are none: {note[:45]!r} -> {conf}", r and r["pay_conf"] == conf, r and r["pay_conf"])
+
+check("a tier judgement that quotes a figure scores above one that doesn't, and below the same figure from salary data",
+      F("Likely", None) == 0.45 < F("Likely", 53) <= 0.7 < F("Strong evidence", 53) and F("Likely", 20) == 0.45)
 
 print(f"\n{'ALL PASSED' if not failures else str(len(failures)) + ' FAILED: ' + ', '.join(failures)}")
 sys.exit(1 if failures else 0)

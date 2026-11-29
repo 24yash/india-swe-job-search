@@ -115,14 +115,14 @@ Add a company: `python3 discover_ats.py <slug> …` finds its board (Workday: `-
 3. Profile fit (`profile.json` `fit`): development tracks that don't transfer from your profile are dropped. The shipped example drops embedded/firmware and CRM/low-code platform roles (Salesforce, ServiceNow, Guidewire configuration, SAP ABAP…). A track drops a role when the title names it, when the job description names the role ("As a QA Engineer…"), or when the track's terms outnumber application-stack terms (`fit.app_terms`); a title saying backend / full stack / web / Java overrides it. The shipped example also drops QA and pre-sales work. Remove a track from `exclude_tracks` to keep those roles. Job descriptions for titles with no role word must show at least one term that means building software, not just Python or C.
 4. Contract, contract-to-hire or intern wording.
 5. Company pay below the bar, including per-level floors (`below_title`).
-6. Experience asked: the years a Bachelor's holder must have. Inside a "Basic / Minimum / Required qualifications" section every item is required, so its largest figure counts; for alternative paths ("Option 1 / Option 2", "… OR …") the cheapest Bachelor's path counts, and Master's-only paths are ignored. Elsewhere the smallest "N+ years" or "N–M years" counts. Years in the title override it.
+6. Experience asked: the years a Bachelor's holder must have. Inside a "Basic / Minimum / Required qualifications" section every requirement applies, so its largest figure counts, while preferred / good-to-have clauses don't; for alternative paths ("Option 1 / Option 2", "… OR …") the cheapest Bachelor's or no-degree path counts, and Master's/PhD-only paths are ignored. Elsewhere the smallest "N+ years" or "N–M years" counts. Years in the title override it.
 7. A posted INR pay range below the floor.
 8. Pay confidence: **Posted** (stated in the JD) › **Strong** (levels.fyi evidence in `tiers.json`) › **Likely** (tier judgement) › **Unverified** (goes to leads, not the shortlist).
 
 ### Score (0–100)
 | Part | Points | How |
 |---|---|---|
-| Pay | 35 | by amount: the 20 LPA bar earns half, 50 LPA or more all; posted pay slightly above the same figure from salary data; salary data with no usable figure half; a tier judgement 0.45; unverified 0 |
+| Pay | 35 | by amount: the 20 LPA bar earns half, 50 LPA or more all; posted pay slightly above the same figure from salary data; salary data with no usable figure half; a tier judgement 0.45–0.7 (more when its note quotes a figure); unverified 0. "Strong" needs real salary figures in the note, not just a mention of levels.fyi |
 | Level fit | 30 | 1 year asked scores best, then 2, then 0; 3 years is a stretch and more scores nothing; title signals when years aren't stated |
 | Company quality | 15 | from the bank, 0–15 |
 | Stack match | 10 | weighted keywords; reduced if the JD centres on a language you don't list |

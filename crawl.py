@@ -944,12 +944,28 @@ EXP_LABEL_RE = re.compile(
 
 # A JD's required-qualifications list: every item in it is required, so its largest figure is the minimum asked
 # (Amazon "Basic qualifications": 3+ years SDE and 2+ years design = 3; Google "Minimum qualifications": 5, 3 and 1 = 5).
+# A heading followed by ':' or a line break wins over a mention in running text ("must meet the minimum qualifications below").
+REQ_START_HEADING = re.compile(r"\b(?:basic|minimum|required)\s+qualifications?\b(?=\s*(?::|\.\.\.|…|\n|[-–]\s))", re.I)
 REQ_START = re.compile(r"\b(?:basic|minimum|required)\s+qualifications?\b", re.I)
-REQ_END = re.compile(r"\b(?:preferred|desired|additional|bonus)\s+(?:qualifications?|skills?)\b|\bnice[- ]to[- ]have\b"
-                     r"|\babout\s+(?:us|the\s+(?:team|company|role))\b|\bresponsibilities\b|\bwhat\s+you(?:'|’)?ll\s+do\b", re.I)
-HIGHER_DEGREE = re.compile(r"master|\bm\.?\s?s\.?\b|m\.?\s?tech|ph\.?\s?d|\bmba\b", re.I)
-BACHELOR = re.compile(r"bachelor|b\.?\s?tech|\bb\.?\s?e\.?\b|\bb\.?\s?s\.?\b", re.I)
+REQ_END = re.compile(r"\b(?:preferred|desired|desirable|additional|bonus)\s+(?:qualifications?|skills?|experience)\b"
+                     r"|\b(?:preferred|desirable|bonus(?:\s+points)?|good[- ]to[- ]have|nice[- ]to[- ]haves?|plus)\s*:"
+                     r"|\bnice[- ]to[- ]haves?\b|\bgood[- ]to[- ]have\b|\babout\s+(?:us|the\s+(?:team|company|role))\b"
+                     r"|\bresponsibilities\b|\bwhat\s+you(?:'|’)?ll\s+do\b|\bwhat\s+we\s+offer\b|\bwhy\s+join\b|\bbenefits\b"
+                     r"|\bperks\b|\bequal\s+(?:employment\s+)?opportunit", re.I)
+REQ_MAX_CHARS = 2000  # a section with no closing heading must not run on into the company blurb or EEO text
+# Degrees. Case matters for the bare abbreviations: 'be' and 'BS' in running text, 'MS SQL', 'Scrum Master', '10 ms'.
+HIGHER_DEGREE = re.compile(r"\bmasters?(?:'s|’s)?\s+(?:degree|of|in)\b|\bmaster(?:'s|’s)|\bmasters\b|(?-i:\bM\.?\s?S\b\.?)(?!\s*(?:office|sql|excel|teams|azure|word|dynamics|access|project))"
+                           r"|\bm\.?\s?tech\b|\bph\.?\s?d\b|\bmba\b|\bm\.?\s?sc\b|\b(?:advanced|graduate|post-?graduate)\s+degree", re.I)
+BACHELOR = re.compile(r"\bbachelor|\bb\.?\s?tech\b|\bb\.\s?[es]\.?|(?-i:\bB\.?\s?[ES]\b)|\bb\.?\s?sc\b|\bundergraduate\s+degree", re.I)
 OPTION = re.compile(r"\boption\s*\d+\s*[:\-–)]", re.I)
+# One requirement per sentence, line, bullet or ';' clause.
+SEGMENT_SPLIT = re.compile(r"\n+|(?<=[.;!?])\s+(?=\S)|\s*[•·▪●◦]\s*|(?<!\d)\s+[-–*]\s+(?=\S)")  # '2 - 3 years' stays one range
+# Alternatives inside a requirement: a capitalised OR, ', or' / '; or', or 'or' right before a degree or a figure.
+# ('Computer Science, or related field' is not an alternative; ', or 4 years of …' is.)
+ALT_SPLIT = re.compile(r"(?-i:\bOR\b)|\bor\s+(?=(?:an?\s+)?(?:bachelor|master|ph\.?\s?d|b\.?\s?tech|m\.?\s?tech|diploma|\d))", re.I)
+# A clause that is only a preference, not a requirement.
+PREFERENCE = re.compile(r"\bpreferred\b|\bis\s+a\s+(?:big\s+)?plus\b|\ba\s+plus\b|\bideally\b|\bnice[- ]to[- ]have\b|\bgood[- ]to[- ]have\b"
+                        r"|\bbonus\b|\bdesir(?:ed|able)\b|\badvantage(?:ous)?\b", re.I)
 
 
 def _raw_figures(text):
@@ -963,19 +979,19 @@ def _raw_figures(text):
 
 def _figures(text):
     """(position, years, snippet) for each years-of-experience figure, leaving out the Master's/PhD branch of a
-    degree alternative: 'Bachelors 4+ years ... or Masters 2+ years' (the candidate holds a Bachelor's). A combined
-    list ('Bachelors/Masters with 2-4 years', 'B.S., M.S., or PhD ... 3+ years') is not an alternative."""
+    degree alternative: 'Bachelor's with 8+ years or Master's with 6+ years or PhD and 3+' (the candidate holds a
+    Bachelor's). A combined list ('Bachelors/Masters with 2-4 years', 'B.S., M.S., or PhD ... 3+ years') has no
+    figure before its 'or', so it is not an alternative."""
     raw = _raw_figures(text)
     out = []
     for f in raw:
-        w0 = max(0, f[0] - 80)
+        w0 = max(0, f[0] - 200)
         pre = text[w0: f[0]]
-        his = [x for x in HIGHER_DEGREE.finditer(pre) if re.search(r"\bor\s+(?:an?\s+)?$", pre[:x.start()], re.I)]
-        bas = list(BACHELOR.finditer(pre))
-        if his and bas and bas[-1].start() < his[-1].start():
-            between = [g for g in raw if w0 + bas[-1].start() < g[0] < w0 + his[-1].start()]
-            if between:  # the Bachelor's clause carries its own figure: this one belongs to the Master's branch
-                continue
+        ends = [m.end() for m in re.finditer(r"[.!?]\s+(?=[A-Z])|\n\s*\n", pre)]  # 'M.Tech. with' is not a sentence end
+        cut = ends[-1] - 1 if ends else -1  # same sentence only
+        his = [x for x in HIGHER_DEGREE.finditer(pre) if x.start() > cut and re.search(r"\bor\s+(?:an?\s+)?$", pre[:x.start()], re.I)]
+        if his and any(w0 + max(cut, 0) <= g[0] < w0 + his[-1].start() for g in raw if g is not f):
+            continue  # an earlier figure in the sentence belongs to the Bachelor's (or first) branch
         out.append(f)
     return out or raw
 
@@ -984,42 +1000,109 @@ def _path_kind(body):
     return "bachelor" if BACHELOR.search(body) else "higher" if HIGHER_DEGREE.search(body) else "none"
 
 
+def _requirement(text, a, b, figs):
+    """Years one requirement (a span of `text`) asks a Bachelor's holder: (years, figure), ('alone', None) when a
+    Bachelor's path needs no years, or None when it states nothing that applies. Alternatives ('… OR …') count by
+    their cheapest Bachelor's or no-degree path; Master's/PhD-only paths are ignored."""
+    mine = [f for f in figs if a <= f[0] < b]
+    cuts = [m.start() for m in ALT_SPLIT.finditer(text, a, b) if m.start() > a]
+    if not cuts:
+        return (max(mine, key=lambda f: f[1])[1], max(mine, key=lambda f: f[1])) if mine else None
+    bounds = [a] + cuts + [b]
+    best, alone, only_higher = None, False, []
+    for x, y in zip(bounds, bounds[1:]):
+        part = [f for f in mine if x <= f[0] < y]
+        kind = _path_kind(text[x:y])
+        if kind == "higher":
+            only_higher += part
+            continue
+        if part:
+            top = max(part, key=lambda f: f[1])
+            if best is None or top[1] < best[1]:
+                best = top
+        elif kind == "bachelor":
+            alone = True  # 'Bachelor's degree OR 3+ years': the degree alone qualifies
+    if alone and (best is None or best[1] > 0):
+        return ("alone", None)
+    if best:
+        return (best[1], best)
+    return (min(only_higher, key=lambda f: f[1])[1], min(only_higher, key=lambda f: f[1])) if only_higher else None
+
+
+def _section_requirement(text, start, end, figs):
+    """The required-qualifications section's minimum for a Bachelor's holder, or None if it states none.
+    Each sentence / bullet is one requirement (a line starting with 'OR' joins the one before it as an alternative);
+    preference clauses don't count; all requirements apply, so the largest counts; 'Option N:' blocks are
+    alternative paths, so the cheapest applicable block counts."""
+    spans, pos = [], start
+    for m in SEGMENT_SPLIT.finditer(text, start, end):
+        if m.start() > pos:
+            spans.append([pos, m.start()])
+        pos = m.end()
+    if pos < end:
+        spans.append([pos, end])
+    groups, join_next = [], False
+    for sp in spans:  # 'OR Master's degree and 2+ years …' continues the previous requirement, as does a line after a bare 'OR'
+        seg = text[sp[0]:sp[1]]
+        if groups and (join_next or re.match(r"\s*(?:OR\b|or\s)", seg)):
+            groups[-1][1] = sp[1]
+        else:
+            groups.append(sp)
+        join_next = bool(re.search(r"(?:^|\s)(?:OR|or)\s*$", seg))  # a bare 'OR' line, or a line ending in 'OR
+
+    def block_req(a, b):
+        reqs = []
+        for ga, gb in groups:
+            if ga >= b or gb <= a:
+                continue
+            ga, gb = max(ga, a), min(gb, b)
+            if PREFERENCE.search(text[ga:gb]):
+                continue
+            r = _requirement(text, ga, gb, figs)
+            if r:
+                reqs.append(r)
+        nums = [r for r in reqs if r[0] != "alone"]
+        if nums:
+            return max(nums, key=lambda r: r[0])
+        return ("alone", None) if reqs else None
+
+    marks = [m.start() for m in OPTION.finditer(text, start, end)]
+    if len(marks) >= 2:  # Walmart: 'Option 1: Bachelor's + 2 years. Option 2: 4 years.'
+        bounds = marks + [end]
+        paths = []
+        for x, y in zip(bounds, bounds[1:]):
+            if _path_kind(text[x:y]) == "higher":
+                continue
+            r = block_req(x, y)
+            if r:
+                paths.append(r)
+        nums = [r for r in paths if r[0] != "alone"]
+        if any(r[0] == "alone" for r in paths):
+            return ("alone", None)
+        if nums:
+            return min(nums, key=lambda r: r[0])
+    return block_req(start, end)
+
+
 def min_experience(text):
     """Minimum years the JD asks a Bachelor's holder, plus the snippet it came from.
-    In a required-qualifications section every item is required, so its largest figure counts; when the section
-    lists alternative paths ('Option 1: … Option 2: …', or clauses joined by a capitalised 'OR'), the cheapest
-    Bachelor's path counts, else the cheapest path without a degree; Master's/PhD-only paths are ignored
-    (Walmart: Bachelor's + 2 years, or 4 years = 2; Visa: Bachelor's + 1 year, OR 3+ years = 1).
+    Inside a required-qualifications section: every requirement applies, so the largest counts; alternatives within
+    one ('Bachelor's + 2 years, or 4 years', 'Option 1 / Option 2') count by their cheapest Bachelor's or no-degree
+    path; Master's/PhD-only paths and preference clauses ('… preferred', 'a plus') are ignored; a Bachelor's path
+    with no years means the degree alone qualifies, and then the smallest figure anywhere counts.
     Elsewhere: the smallest figure, so a role is never dropped for a figure it doesn't require."""
     found = _figures(text)
     if not found:
         return None, ""
-    s = REQ_START.search(text)
-    if s:
+    starts = list(REQ_START_HEADING.finditer(text)) or list(REQ_START.finditer(text))
+    for s in starts:  # a heading whose list states no requirement ('ideally 2+ years …') gives way to the next one
         e = REQ_END.search(text, s.end())
-        end = e.start() if e else len(text)
-        sec = [f for f in found if s.end() <= f[0] < end]
-        if sec:
-            cuts = sorted({m.start() for m in OPTION.finditer(text, s.end(), end)}
-                          | {s.end() + m.start() for m in re.finditer(r"\bOR\b", text[s.end():end])})
-            if cuts:
-                bounds = [s.end()] + cuts + [end]
-                paths, degree_alone = {"bachelor": [], "none": []}, False
-                for a, b in zip(bounds, bounds[1:]):
-                    part = [f for f in sec if a <= f[0] < b]
-                    kind = _path_kind(text[a:b])
-                    if part and kind in paths:
-                        paths[kind].append(max(part, key=lambda f: f[1]))
-                    degree_alone |= kind == "bachelor" and not part
-                pick = paths["bachelor"] or ([] if degree_alone else paths["none"])
-                if degree_alone and not paths["bachelor"]:  # 'Bachelor's degree, OR 3+ years': the degree alone qualifies
-                    best = min(found, key=lambda f: f[1])
-                    return best[1], best[2]
-                if pick:
-                    best = min(pick, key=lambda f: f[1])
-                    return best[1], best[2]
-            best = max(sec, key=lambda f: f[1])
-            return best[1], best[2]
+        end = min(e.start() if e else len(text), s.end() + REQ_MAX_CHARS)
+        r = _section_requirement(text, s.end(), end, _raw_figures(text))
+        if r and r[0] != "alone":
+            return r[1][1], r[1][2]
+        if r:
+            break  # the degree alone qualifies
     best = min(found, key=lambda f: f[1])
     return best[1], best[2]
 
@@ -1036,27 +1119,25 @@ GENERAL_EXPERIENCE = re.compile(
 def typical_experience(text):
     """The years the role is pitched at, plus the snippet: for ranking and display only, never to drop a role.
     min_experience() stays lenient outside a required-qualifications section (the smallest figure anywhere), so
-    'Software Developer 4 … 1+ year using AI tooling' reads as 1. Here, when there is no such section, an
-    'Experience: N years' label wins, else the smallest figure about experience overall ('3+ years of professional
-    software development'); with none of those, the first figure in the JD, where the main requirement nearly always sits. Never below min_experience()."""
+    'Software Developer 4 … 1+ year using AI tooling' reads as 1. Here, when the gate fell back to that smallest figure, an
+    'Experience: N years' label wins, else the first figure about experience overall ('3+ years of professional
+    software development': the main requirement comes first, later ones are side skills); with none of those, the
+    first figure in the JD. Never below min_experience()."""
     gate = min_experience(text)
     found = _figures(text)
-    s = REQ_START.search(text)
-    if s:
-        e = REQ_END.search(text, s.end())
-        if any(s.end() <= f[0] < (e.start() if e else len(text)) for f in found):
-            return gate  # a required-qualifications section was read: that answer is already the considered one
+    if not found or gate[0] is None:
+        return gate
+    if gate[0] != min(f[1] for f in found):
+        return gate  # a required-qualifications section was read: that answer is already the considered one
 
     def general(f):
         m = EXP_RE.match(text, f[0])
         return bool(m and GENERAL_EXPERIENCE.search(text[m.end(): m.end() + 90].split("\n")[0]))
 
-    if not found:
-        return gate
     # a header label ("Experience: 5-8 years") is the role's own statement and beats figures in the body
-    pick = [f for f in found if EXP_LABEL_RE.match(text, f[0])] or [f for f in found if general(f)]
-    best = min(pick, key=lambda f: (f[1], f[0])) if pick else found[0]
-    return best[1], best[2]
+    pick = [f for f in found if EXP_LABEL_RE.match(text, f[0])] or [f for f in found if general(f)] or found
+    best = min(pick, key=lambda f: f[0])
+    return (best[1], best[2]) if best[1] >= gate[0] else gate
 
 
 # A rupee figure in a description counts as pay only next to salary wording, and never next to a benefit or a
@@ -1066,40 +1147,66 @@ PAY_CONTEXT = re.compile(r"salary|\bctc\b|compensation|\bpay\b|package|stipend|r
 NOT_PAY_CONTEXT = re.compile(r"insur|mediclaim|medical|health|\bcover|reimburs|allowance|budget|learning|upskill|growth|\bfund|bonus|referr|relocat"
                              r"|raised|revenue|turnover|valuation|customers|businesses|merchants|\busers\b|\bloans?\b|disburs|\baum\b|\bgmv\b|transactions"
                              r"|crore|students|learners|sellers|drivers|employees|members|partners|downloads|volume", re.I)
+PAY_UNIT = r"(?:(?i:lakhs?|lacs?|lpa|crores?|cr)\b|[KkLM]\b)"
+PAY_MONTHLY = re.compile(r"^\s*(?:(?:-|–|to)\s*(?:₹|INR)?\s*[\d,.]+\s*" + PAY_UNIT + r"?\s*)?(?:per month|a month|monthly|/\s*month|p\.?\s?m\b)", re.I)
+# one part of a package, not the package: "25 LPA (22 fixed + 3 variable)", "5 lakh joining bonus", "₹10L ESOPs"
+PAY_PART = re.compile(r"^\s*(?:(?:lpa|lakhs?|lacs?)\s+)?(?:(?:in|of|as|worth of)\s+)?(?:variable|bonus|esops?|stocks?|equity|rsus?|joining|sign[- ]?on|retention|buy[- ]?out|relocation|notice)", re.I)
 
 
-def posted_pay_lpa(s, free_text=False):
-    """Lowest INR figure in a posted range, as LPA. None if no INR amount.
+def posted_pay(s, free_text=False):
+    """(LPA, range_low) for a posted INR amount, or (None, None). LPA is the lowest figure that carries a unit, as
+    before: a range written '18-24 LPA' reads as 24, so the keep/drop gate never drops a role whose range reaches
+    the bar; range_low is then 18, for display and scoring. A range with units on both ends ('₹25L - ₹40L') reads as 25.
     free_text=True is for a whole job description rather than a pay field: only figures in a pay context count."""
-    if not s or not re.search(r"₹|INR|LPA|lakh", s, re.I):
-        return None
-    found = []  # (LPA, start, end)
+    if not s or not re.search(r"₹|INR|LPA|lakh|lac", s, re.I):
+        return None, None
+    found = []  # (LPA, start, end, range_low)
 
-    def add(value, m):
-        after = s[m.end(): m.end() + 18]
-        if re.match(r"\s*(?:lakhs?\s*)?(?:crores?|cr\b)|\s*\+\s*[a-z]", after, re.I):
+    def add(value, m, low=None):
+        after = s[m.end(): m.end() + 45]
+        if re.match(r"\s*(?:lakhs?\s*)?(?:crores?|cr\b)|\+\s*[a-z]", after, re.I):
             return  # "₹3 lakh crore" is a business volume; "5 lakhs+ businesses" is a count
-        if re.match(r"\s*(?:per month|a month|monthly|/\s*month|p\.?\s?m\b)", after, re.I):
-            value *= 12  # "INR 2,00,000 per month"
-        found.append((value, m.start(), m.end()))
-    for m in re.finditer(r"(?:₹|INR)\s*([\d,.]+)\s*([KkLM]|lakhs?|lpa)?", s):
+        if PAY_PART.match(after) or (free_text and re.search(r"insur|mediclaim", re.split(r"[.;\n]", after)[0], re.I)):
+            return  # a pay component, or "5 lakh family health insurance" (same sentence only)
+        if PAY_MONTHLY.match(after):  # "INR 2,00,000 per month", "₹1,50,000 - ₹2,50,000 per month"
+            value, low = value * 12, low and low * 12
+        found.append((value, m.start(), m.end(), low))
+
+    for m in re.finditer(r"(?:₹|INR)\s*([\d,.]+)\s*(" + PAY_UNIT + r")?", s):
         try:
             n = float(m.group(1).replace(",", "").rstrip("."))
         except ValueError:
             continue
         unit = (m.group(2) or "").lower()
-        n *= {"k": 1e3, "m": 1e6, "l": 1e5, "lakh": 1e5, "lakhs": 1e5, "lpa": 1e5}.get(unit, 1)
+        if unit.startswith("cr"):
+            continue
+        n *= {"k": 1e3, "m": 1e6}.get(unit, 1e5 if unit else 1)
         add(n / 1e5, m)
-    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(?:LPA|lakhs?)", s, re.I):
-        add(float(m.group(1)), m)
+    for m in re.finditer(r"(?:(\d+(?:\.\d+)?)\s*(?:-|–|to)\s*)?(\d+(?:\.\d+)?)\s*(?:LPA|lakhs?|lacs?)\b", s, re.I):
+        add(float(m.group(2)), m, float(m.group(1)) if m.group(1) else None)
     if free_text:  # benefit wording counts before the figure or right after it: "₹28 LPA + joining bonus" is still pay
         found = [f for f in found if PAY_CONTEXT.search(s[max(0, f[1] - 60): f[2] + 30])
                  and not NOT_PAY_CONTEXT.search(s[max(0, f[1] - 50): f[2] + 14])]
-    vals = [v for v, _, _ in found if 1 <= v <= 500]
-    return min(vals) if vals else None
+    found = [f for f in found if 1 <= f[0] <= 500]
+    if not found:
+        return None, None
+    value, _, _, low = min(found, key=lambda f: f[0])
+    return value, (low if low is not None and 1 <= low < value else None)
 
 
-WHOLE_LADDER = re.compile(r"overall|all[- ]levels|no level split|(?<!associate )(?<!senior )(?<!junior )\b(?:SW?E|software engineer)\s+(?:overall\s+)?(?:median|tc range)", re.I)
+def posted_pay_lpa(s, free_text=False):
+    """Lowest INR figure in a posted range, as LPA. None if no INR amount. See posted_pay()."""
+    return posted_pay(s, free_text)[0]
+
+
+WHOLE_LADDER = re.compile(r"overall|all[- ]levels|no level split|^\W*median\b|(?<!associate )(?<!senior )(?<!junior )\b(?:SW?E|software engineer)\s+(?:overall\s+)?(?:median|tc range)", re.I)
+NO_SALARY_DATA = re.compile(r"\b(?:no|not on|absent from|without|not listed on|missing from)\s+(?:\w+\s+){0,3}levels\.fyi"
+                            r"|levels\.fyi[^;.]{0,40}\b(?:has no|no data|none|no india|not listed|no entry)\b", re.I)
+
+
+def has_salary_data(note):
+    """The pay note cites levels.fyi figures, rather than saying levels.fyi has none ('no Levels.fyi India data')."""
+    return "levels.fyi" in note.lower() and not NO_SALARY_DATA.search(note)
 
 
 def note_pay_lpa(note):
@@ -1134,11 +1241,12 @@ def note_pay_lpa(note):
 def pay_fraction(conf, lpa):
     """Share of the pay points (0-1). By amount when there is one: the bar earns half, 30 LPA above the bar earns all.
     Posted pay is fixed and certain, so it gets 0.1 more than the same figure from salary data (total comp).
-    Salary data with no usable figure 0.5, as at the bar; a tier judgement 0.45, below any evidenced figure; unverified 0."""
+    Salary data with no usable figure 0.5, as at the bar; a tier judgement 0.45, up to 0.7 when its note quotes a figure
+    (always below the same figure from salary data); unverified 0."""
     if conf == "Unverified":
         return 0.0
-    if conf == "Likely":
-        return 0.45
+    if conf == "Likely":  # a tier judgement; a figure from a thin source (one offer report) lifts it, but never to salary-data level
+        return 0.45 if lpa is None else 0.45 + 0.25 * min(1.0, max(0.0, (lpa - PROFILE["min_pay_lpa"]) / 30))
     if lpa is None:
         return 0.5  # same as a figure at the bar: an unreadable note must not outrank a known one
     f = 0.5 + 0.5 * min(1.0, max(0.0, (lpa - PROFILE["min_pay_lpa"]) / 30))
@@ -1255,16 +1363,19 @@ def evaluate(job, company, max_age):
         return None, f"pay below bar at this level ({company['pay_note']})"
     if company["pay"] == "below":
         return None, f"pay below bar ({company['pay_note']})"
-    pay_lpa = posted_pay_lpa(job.pay_posted) if job.pay_posted else posted_pay_lpa(job.text, free_text=True)
+    pay_lpa, pay_low = posted_pay(job.pay_posted) if job.pay_posted else posted_pay(job.text, free_text=True)
     if pay_lpa is not None and pay_lpa < PROFILE["min_pay_lpa"]:
         return None, f"posted pay {pay_lpa:.0f} LPA below bar"
     if pay_lpa is not None:
-        pay_conf, pay_txt = "Posted", f"≥{pay_lpa:.0f} (Posted: {job.pay_posted[:60] or 'JD'})"
-    elif company["pay"] == "likely" and "levels.fyi" in company["pay_note"].lower():
+        # a range written "18-24 LPA" passes the gate on its top; it is shown as a range and scored on its low end
+        pay_conf, pay_txt = "Posted", (f"{pay_low:g}–{pay_lpa:g}" if pay_low else f"≥{pay_lpa:.0f}") + f" (Posted: {job.pay_posted[:60] or 'JD'})"
+        pay_lpa = pay_low or pay_lpa
+    elif company["pay"] == "likely" and has_salary_data(company["pay_note"]):
         pay_conf, pay_txt = "Strong evidence", f"Strong — {company['pay_note']} (total comp, not fixed CTC)"
         pay_lpa = note_pay_lpa(company["pay_note"])
     elif company["pay"] == "likely":
         pay_conf, pay_txt = "Likely", f"Likely ≥20 — {company['pay_note']} (tier judgement, no direct data)"
+        pay_lpa = note_pay_lpa(company["pay_note"])  # scored at a discount (pay_fraction); not shown as an estimate
     else:  # no evidence either way: goes to the leads file, not the shortlist
         pay_conf, pay_txt = "Unverified", f"Unverified — {company['pay_note']}"
     pay_frac = pay_fraction(pay_conf, pay_lpa)

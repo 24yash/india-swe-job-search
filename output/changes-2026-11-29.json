@@ -4,11 +4,11 @@
  "source_baseline": "2026-11-21",
  "shortlist": {
   "before": 638,
-  "now": 665
+  "now": 662
  },
  "leads": {
   "before": 457,
-  "now": 473
+  "now": 471
  },
  "added": 212,
  "added_never_seen_before": 185,
@@ -20,13 +20,16 @@
   "closed on LinkedIn (checked)": 18,
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 9,
   "still listed, now filtered out: 5+ yrs asked": 8,
-  "still listed, now filtered out: 4+ yrs asked": 5,
+  "still listed, now filtered out: 4+ yrs asked": 6,
   "still listed, now filtered out: pay below bar": 4,
   "still listed, now filtered out: embedded role": 2,
   "still listed, now filtered out: 6+ yrs asked": 2,
+  "still listed, now filtered out: posted pay 14 LPA below bar": 2,
+  "still listed, now filtered out: qa role": 1,
   "still listed, now filtered out: 8+ yrs asked": 1,
+  "still listed, now filtered out: posted pay 10 LPA below bar": 1,
   "still listed, now filtered out: posted pay 7 LPA below bar": 1,
-  "still listed, now filtered out: posted pay 4 LPA below bar": 1
+  "still listed, now filtered out: posted pay 2 LPA below bar": 1
  },
  "sources_failing": [],
  "sources_suspect": [
@@ -1128,6 +1131,12 @@
    "source": "Nike",
    "before": 2,
    "now": 3,
+   "delta": 1
+  },
+  {
+   "source": "Northern Trust",
+   "before": 3,
+   "now": 4,
    "delta": 1
   },
   {
@@ -2420,6 +2429,12 @@
     "was": "shortlist"
    },
    {
+    "company": "Microsoft",
+    "title": "Software Engineer - II - Windows Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556971410",
+    "was": "shortlist"
+   },
+   {
     "company": "Squarepoint Capital",
     "title": "Software Developer - Data Reliability",
     "url": "https://www.squarepoint-capital.com/open-opportunities?id=8092644&gh_jid=8092644",
@@ -2558,6 +2573,14 @@
     "was": "lead"
    }
   ],
+  "still listed, now filtered out: qa role": [
+   {
+    "company": "Pure Storage",
+    "title": "Member of Technical Staff, DFS",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210205",
+    "was": "shortlist"
+   }
+  ],
   "closed on LinkedIn (checked)": [
    {
     "company": "Media.net",
@@ -2690,6 +2713,28 @@
     "was": "lead"
    }
   ],
+  "still listed, now filtered out: posted pay 14 LPA below bar": [
+   {
+    "company": "The Alter Office",
+    "title": "SDE II",
+    "url": "https://www.linkedin.com/jobs/view/4490735612/",
+    "was": "lead"
+   },
+   {
+    "company": "The Alter Office",
+    "title": "SDE II",
+    "url": "https://www.linkedin.com/jobs/view/4484088354/",
+    "was": "lead"
+   }
+  ],
+  "still listed, now filtered out: posted pay 10 LPA below bar": [
+   {
+    "company": "The Alter Office",
+    "title": "SDE 1",
+    "url": "https://www.linkedin.com/jobs/view/4484491307/",
+    "was": "lead"
+   }
+  ],
   "still listed, now filtered out: posted pay 7 LPA below bar": [
    {
     "company": "EnglishYaari: English For Professionals",
@@ -2724,7 +2769,7 @@
     "was": "lead"
    }
   ],
-  "still listed, now filtered out: posted pay 4 LPA below bar": [
+  "still listed, now filtered out: posted pay 2 LPA below bar": [
    {
     "company": "SyncMyStudio",
     "title": "Full Stack Engineer",
@@ -2777,20 +2822,6 @@
    "score": 80
   },
   {
-   "company": "Abnormal AI",
-   "title": "Software Engineer 1 - Platform & Infrastructure",
-   "url": "https://www.linkedin.com/jobs/view/4480450380/",
-   "pay_conf": "Strong evidence",
-   "score": 80
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
-   "pay_conf": "Strong evidence",
-   "score": 79
-  },
-  {
    "company": "Goldman Sachs",
    "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
    "url": "https://higher.gs.com/roles/188638",
@@ -2833,13 +2864,6 @@
    "score": 75
   },
   {
-   "company": "WEX",
-   "title": "Software Development Engineer 3",
-   "url": "https://careers.wexinc.com/us/en/job/R22993/Software-Development-Engineer-3",
-   "pay_conf": "Strong evidence",
-   "score": 75
-  },
-  {
    "company": "MSCI",
    "title": "Associate - Index Dividend Java developer",
    "url": "https://careers.msci.com/job/technology/mumbai/associate-index-dividend-java-developer/2026-5864",
@@ -2852,6 +2876,13 @@
    "url": "https://www.linkedin.com/jobs/view/4488285476/",
    "pay_conf": "Strong evidence",
    "score": 75
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
+   "pay_conf": "Strong evidence",
+   "score": 74
   },
   {
    "company": "BCG",
@@ -2903,6 +2934,13 @@
    "score": 70
   },
   {
+   "company": "Abnormal AI",
+   "title": "Software Engineer 1 - Platform & Infrastructure",
+   "url": "https://www.linkedin.com/jobs/view/4480450380/",
+   "pay_conf": "Likely",
+   "score": 70
+  },
+  {
    "company": "Meesho",
    "title": "Software Engineer II — Backend (Kirana Club)",
    "url": "https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223",
@@ -2913,13 +2951,6 @@
    "company": "HPE Aruba Networking",
    "title": "AIML Cloud Developer",
    "url": "https://www.linkedin.com/jobs/view/4490616145/",
-   "pay_conf": "Strong evidence",
-   "score": 69
-  },
-  {
-   "company": "Abnormal AI",
-   "title": "Software Engineer 2 - Product Essentials",
-   "url": "https://abnormal.ai/careers/jobs/8002097003?gh_jid=8002097003",
    "pay_conf": "Strong evidence",
    "score": 69
   },
@@ -3183,6 +3214,13 @@
    "score": 62
   },
   {
+   "company": "Hevo Data",
+   "title": "Associate SDE- Pune",
+   "url": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
+   "pay_conf": "Likely",
+   "score": 62
+  },
+  {
    "company": "JPMorgan Chase & Co.",
    "title": "Software Engineer III - Java, SpringBoot, AWS",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811522",
@@ -3243,13 +3281,6 @@
    "title": "Software Engineer II, Platforms",
    "url": "https://www.linkedin.com/jobs/view/4495592142/",
    "pay_conf": "Strong evidence",
-   "score": 61
-  },
-  {
-   "company": "Hevo Data",
-   "title": "Associate SDE- Pune",
-   "url": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
-   "pay_conf": "Likely",
    "score": 61
   },
   {
@@ -3334,6 +3365,13 @@
    "title": "Software Engineer, Precision Instrumentation",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--Precision-Instrumentation_2643505",
    "pay_conf": "Strong evidence",
+   "score": 59
+  },
+  {
+   "company": "Abnormal AI",
+   "title": "Software Engineer 2 - Product Essentials",
+   "url": "https://abnormal.ai/careers/jobs/8002097003?gh_jid=8002097003",
+   "pay_conf": "Likely",
    "score": 59
   },
   {
@@ -3428,13 +3466,6 @@
    "score": 57
   },
   {
-   "company": "SigNoz",
-   "title": "Growth Engineer, Open Source",
-   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
-   "pay_conf": "Strong evidence",
-   "score": 56
-  },
-  {
    "company": "Citi",
    "title": "Backend Java Developer",
    "url": "https://citi.eightfold.ai/careers/job/859038721876",
@@ -3489,6 +3520,13 @@
    "url": "https://www.linkedin.com/jobs/view/4480686197/",
    "pay_conf": "Strong evidence",
    "score": 55
+  },
+  {
+   "company": "SigNoz",
+   "title": "Growth Engineer, Open Source",
+   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
+   "pay_conf": "Likely",
+   "score": 54
   },
   {
    "company": "NVIDIA",
@@ -3692,13 +3730,6 @@
    "url": "https://www.linkedin.com/jobs/view/4495379890/",
    "pay_conf": "Unverified",
    "score": 50
-  },
-  {
-   "company": "Amagi",
-   "title": "Machine Learning Engineer",
-   "url": "https://www.amagi.com/job-description?src%3Dcareers%26p%3DeyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjUwOCwicmVxdWVzdGVyIjp7ImlkIjoiIiwiY29kZSI6IiIsIm5hbWUiOiIifSwicGFnZSI6ImNhcmVlcnMiLCJidWZpbHRlciI6LTEsImN1c3RvbUZpZWxkcyI6e319",
-   "pay_conf": "Unverified",
-   "score": 49
   },
   {
    "company": "GoKwik",
@@ -4086,6 +4117,13 @@
    "score": 38
   },
   {
+   "company": "Northern Trust",
+   "title": "Full Stack Software Developer, React + .NET",
+   "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Full-Stack-Software-Developer--React---NET_R164279",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
    "company": "DHL",
    "title": "Software Engineer",
    "url": "https://careers.dhl.com/africa/ar/job/DPDHGLOBALAV389706ARAFRICAEXTERNAL/Software-Engineer",
@@ -4210,6 +4248,13 @@
    "url": "https://www.linkedin.com/jobs/view/4489097994/",
    "pay_conf": "Unverified",
    "score": 30
+  },
+  {
+   "company": "Amagi",
+   "title": "Machine Learning Engineer",
+   "url": "https://www.amagi.com/job-description?src%3Dcareers%26p%3DeyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjUwOCwicmVxdWVzdGVyIjp7ImlkIjoiIiwiY29kZSI6IiIsIm5hbWUiOiIifSwicGFnZSI6ImNhcmVlcnMiLCJidWZpbHRlciI6LTEsImN1c3RvbUZpZWxkcyI6e319",
+   "pay_conf": "Unverified",
+   "score": 24
   },
   {
    "company": "Brevo",
