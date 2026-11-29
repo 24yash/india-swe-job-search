@@ -42,7 +42,8 @@ check("a 2025 graduate with 1 year of experience is not treated as campus hiring
 row, _ = crawl.evaluate(job("Software Engineer I", "1-2 years of experience with Java and Spring"), company, 30)
 check("1-year role: band 0-1 yrs and sweet spot", row and row["exp_band"] == "0–1 yrs" and row["sweet_spot"] == "yes", row and (row["exp_band"], row["sweet_spot"]))
 row, _ = crawl.evaluate(job("Software Engineer II", "2+ years of software engineering experience"), company, 30)
-check("2-year role: band 2 yrs and sweet spot", row and row["exp_band"] == "2 yrs" and row["sweet_spot"] == "yes")
+check("2-year role: band 2 yrs, kept, but not the sweet spot (user, 29 Nov 2026: '2+ yrs doesn't help much, 1-2 is best')",
+      row and row["exp_band"] == "2 yrs" and row["sweet_spot"] == "")
 row, _ = crawl.evaluate(job("Software Engineer II", "3+ years of software engineering experience"), company, 30)
 check("3-year role: kept, band 3 yrs, not sweet spot", row and row["exp_band"] == "3 yrs" and row["sweet_spot"] == "")
 row, why = crawl.evaluate(job("Software Engineer II", "4+ years of software engineering experience"), company, 30)
@@ -75,6 +76,108 @@ pay_first = sum(crawl.score_parts(stack=5, level=20, pay_frac=0.8, quality=12, f
 stack_first = sum(crawl.score_parts(stack=35, level=20, pay_frac=0.5, quality=12, fresh=8).values())  # full stack match, pay only a guess
 check("evidenced pay with a weak stack match outranks a full stack match with pay only judged likely", pay_first > stack_first,
       (pay_first, stack_first))
+
+# Years a Bachelor's holder must have (29 Nov 2026: Cisco, Amazon ICON, Google and Microsoft roles ranked high on a
+# smaller figure the JD doesn't require; Walmart's and Visa's degree paths must not be read as the no-degree path)
+for text, want in [
+    ("Minimum Qualifications... Option 1: Bachelor's degree in computer science and 2 years’ experience in software engineering. "
+     "Option 2: 4 years’ experience in software engineering or related area. Preferred Qualifications... Master’s degree", 2),
+    ("Minimum Qualifications Bachelors 4+ years related experience or Masters 2+ years of related experience. Proficiency in Go", 4),
+    ("BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experience - 2+ years of non-internship "
+     "design or architecture experience PREFERRED QUALIFICATIONS - 1+ years of experience with AWS", 3),
+    ("Minimum qualifications: Bachelor's degree. 5 years of experience programming in C++. 3 years of experience testing software "
+     "products, and 1 year of experience with software design. Preferred qualifications: 4 years of experience with databases", 5),
+    ("We want someone with 2+ years of Java experience; 5+ years of experience in fintech is a plus", 2),
+    ("BASIC QUALIFICATIONS Master or PhD in CS and 2 years of Software Engineering work experience, or 4 years Software Engineering "
+     "work experience. PREFERRED", 4),
+    ("Basic Qualifications: Bachelor's degree in a technical discipline and 1+ years of software experience, OR 3+ years of relevant "
+     "work experience. Preferred Qualifications", 1),
+    ("Basic Qualifications: Bachelor's degree in a technical discipline, OR 3+ years of relevant work experience. "
+     "Preferred Qualifications: 1+ years of experience with React", 1),
+    ("Education and experience: Bachelors/Masters in Computer Science or a related field with 2-4 years of experience in backend development", 2),
+    ("B.S., M.S., or PhD. in Computer Science or equivalent 3+ years of industry experience working with backend systems", 3),
+    ("Basic Qualifications: Master’s degree OR Bachelor’s degree and 0 to 3 years of Computer Science experience OR Diploma and "
+     "4 to 7 years of experience in software. Preferred Qualifications", 0),
+    ("Minimum Qualifications: Bachelor's degree in CS and 2+ years of Software Engineering experience. OR Master's degree and 1+ year "
+     "of Software Engineering experience. OR PhD in CS", 2),
+    ("Required Qualifications: Bachelor's Degree in CS AND 4+ years technical engineering experience with coding. OR equivalent "
+     "experience. 1+ years of experience in systems analysis", 4),
+    ("B.Tech or equivalent with 4+ years of experience, or M.Tech. with 2+ years of experience in system software", 4),
+]:
+    check(f"years a Bachelor's holder needs: {text[:70]!r}… -> {want}", crawl.min_experience(text)[0] == want, crawl.min_experience(text))
+
+# --- 29 Nov 2026 review: ranking by typical years, level fit, pay by amount, rupee figures that are not pay
+typ = crawl.typical_experience
+for text, want in [
+    # no required-qualifications section: the figure about experience overall wins over a tool/duty figure
+    ("Lead design reviews. 1+ year of experience using AI tooling across the lifecycle. 7+ years of professional software development experience.", 7),
+    ("1+ years of solving low-level design problems in mobile apps. B.Tech with 2-4 years of professional experience as an Android developer", 2),
+    ("Having 3+ years of software development experience, including at least 2 years in AWS cloud-native application development", 3),
+    ("3+ years of Java development. 1+ years of service oriented architecture development", 3),
+    ("4+ years of production experience with React JS and Next. 1+ year with GraphQL experience", 4),  # no overall figure: the first one
+    ("1-2 years of software development experience. Good understanding of data structures", 1),
+    ("Experience: 4-6 years\nAbout us: we have 3 years of experience building payments", 4),
+    ("Build services.", None),
+    # a required-qualifications section was read: same answer as the gate
+    ("BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experience - 2+ years of non-internship "
+     "design or architecture experience PREFERRED QUALIFICATIONS - 1+ years of experience with AWS", 3),
+]:
+    check(f"typical years: {text[:60]!r}… -> {want}", typ(text)[0] == want, typ(text))
+gate_text = "Lead design reviews. 1+ year of experience using AI tooling. 7+ years of professional software development experience."
+row, why = crawl.evaluate(job("Software Developer 4", gate_text), company, 30)
+check("typical years never drop a role the lenient gate keeps; they rank and label it", row is not None and row["exp_asked"] == "7+ yrs"
+      and row["sweet_spot"] == "" and crawl.min_experience(gate_text)[0] == 1, (row and row["exp_asked"], why))
+row, _ = crawl.evaluate(job("Full Stack Dev (Angular + C#) 3-6 Y", "at least 2 years of experience in AWS"), company, 30)
+check("'3-6 Y' in the title is read as 3 years", row and row["exp_asked"] == "3+ yrs", row and row["exp_asked"])
+L = crawl.level_score
+check("level fit: 1 year asked is best, then 2, then 0, then 3 well behind; above 3 scores nothing",
+      L("x", 1) == 20 > L("x", 2) > L("x", 0) > L("x", 3) > L("x", 5) == 0 and L("x", 2) - L("x", 3) > 5, [L("x", y) for y in (0, 1, 2, 3, 5)])
+check("stated years decide the level score even under a level-3 title (Google 'Software Engineer III' asking 2 years)",
+      L("Software Engineer III", 2) == L("x", 2) and L("Software Developer 4", 5) == 0)
+check("a level-3/4 title with no years stated is scored as a stretch", L("Software Developer 4", None) == L("x", 3) and L("SDE 1", None) > L("x", None))
+check("a title that also names level 2 is not a stretch title; nor is a stray trailing 4",
+      not crawl.stretch_title("Java Springboot Backend SDE 2 / SDE 3") and not crawl.stretch_title("Software Engineer - Pod 4")
+      and crawl.stretch_title("SDE-3 Backend") and crawl.stretch_title("Software Developer 4") and not crawl.stretch_title("Web3 Engineer"))
+check("an 'Experience:' label beats a smaller figure in the body",
+      typ("Experience: 5-8 years\nYou have 1-5 years of dedicated experience in application security")[0] == 5)
+row, why = crawl.evaluate(job("Software Engineer 2 - Y Combinator startup", "1+ years of experience in Java"), company, 30)
+check("a lone number before 'Y' in a title is not years ('Y Combinator')", row is not None and row["exp_asked"] == "1+ yrs", (row and row["exp_asked"], why))
+row, _ = crawl.evaluate(job("Software Engineer III", "1 year of experience with software development."), company, 30)
+check("a level-III title asking 1 year is kept but is not a sweet spot", row and row["sweet_spot"] == "", row and row["sweet_spot"])
+
+P = crawl.posted_pay_lpa
+for text in ["Wellbeing that works: INR 10 Lakh medical insurance fully covered by the company",
+             "Group Mediclaim insurance coverage of INR 500,000 for employee + spouse",
+             "has empowered 5 lakhs+ businesses, including India's leading enterprises",
+             "Professional Development: We fund up to INR 1L annually, for your personal growth. What is your expected CTC (in LPA)?"]:
+    check(f"a rupee figure that is not pay is ignored in a description: {text[:45]!r}", P(text, free_text=True) is None, P(text, free_text=True))
+    r, why = crawl.evaluate(job("Software Engineer", text + ". 1+ years of experience in Java"), company, 30)
+    check(f"…and the role is kept: {text[:30]!r}", r is not None and r["pay_conf"] == "Strong evidence", why)
+# (a range written "5.5 - 6.5 LPA" reads as its top, as before: reading the low end would drop "15-25 LPA" roles)
+for text, want in [("Salary Range  5.5 - 6.5 LPA", 6.5), ("CTC / Compensation : ₹3.4 LPA", 3.4), ("Pay is ₹10 lakh to ₹18 lakh a year", 10),
+                   ("Salary Scale   INR 5,00,000 – 16,00,000 per year", 5), ("Full-time · ₹4–6 LPA · 1–2 years", 6), ("CTC: 28 LPA fixed", 28)]:
+    check(f"pay stated in a description is still read: {text!r} -> {want}", P(text, free_text=True) == want, P(text, free_text=True))
+check("a pay field is read as before, with no context needed", P("INR 700000 - INR 1000000 per year") == 7 and P("₹25L - ₹40L") == 25)
+
+N = crawl.note_pay_lpa
+for note, want in [("Levels.fyi India L3 44.8, L4 71.8 LPA median TC", 44.8), ("Levels.fyi India L1 18.6, L2 32.3 LPA — benchmark", 32.3),
+                   ("India L2 14.0 (below), L3 28.9 LPA; median 22.0 (levels.fyi, Nov 2026)", 28.9),
+                   ("Levels.fyi India 601 median TC 27.5, 602 42.4 LPA (502 is 18.2, below bar)", 27.5),
+                   ("Levels.fyi Grade 6 median TC 24.7 LPA", 24.7), ("Levels.fyi India IC-2 median TC 26.5 LPA", 26.5),
+                   ("Levels.fyi India overall median TC 80.2 LPA (all levels)", 48.1), ("Levels.fyi India SE median TC 21.7 LPA", 20),
+                   ("Levels.fyi India SE median TC 67.0 LPA; Grade 2 (entry) 21.9, Grade 3 32.0 LPA (Nov 2026)", 21.9),
+                   ("Global bands", None), ("tier judgement", None)]:
+    check(f"entry pay from a pay note: {note[:50]!r} -> {want}", N(note) == want, N(note))
+F = crawl.pay_fraction
+check("pay points grow with the amount; the bar earns half, 50 LPA all; posted beats the same figure from salary data",
+      F("Strong evidence", 20) == 0.5 and F("Strong evidence", 50) == 1 and F("Strong evidence", 44.8) > F("Strong evidence", 26.5)
+      and F("Posted", 25) > F("Strong evidence", 25) and F("Likely", None) < F("Strong evidence", 20) and F("Unverified", None) == 0)
+g, o = ({"name": "G", "type": "MNC", "quality": 12, "pay": "likely", "pay_note": n} for n in
+        ("Levels.fyi India L3 44.8, L4 71.8 LPA median TC", "Levels.fyi India IC-2 median TC 22.0 LPA"))
+jd = "1-2 years of software development experience with Java"
+a, b = crawl.evaluate(job("Software Engineer", jd), g, 30)[0], crawl.evaluate(job("Software Engineer", jd), o, 30)[0]
+check("same role, same evidence class: the company that pays more ranks higher and shows its estimate",
+      a["score"] > b["score"] and a["pay_lpa"] == 44.8 and b["pay_lpa"] == 22.0, (a["score"], b["score"], a["pay_lpa"], b["pay_lpa"]))
 
 print(f"\n{'ALL PASSED' if not failures else str(len(failures)) + ' FAILED: ' + ', '.join(failures)}")
 sys.exit(1 if failures else 0)

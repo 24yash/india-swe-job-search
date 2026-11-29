@@ -36,7 +36,7 @@
   label.chk { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; }
   .btn { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
   .btn:hover { border-color: var(--accent); }
-  .wrap { padding: 8px 24px 40px; overflow-x: auto; }
+  .wrap { padding: 8px 24px 40px; }  /* no overflow here: a scrolling wrapper would stop the sticky header sticking to the page */
   table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { font-size: 12px; color: var(--muted); font-weight: 600; cursor: pointer; white-space: nowrap; position: sticky; top: 0; background: var(--panel); z-index: 1; }
@@ -87,7 +87,7 @@
   </select>
   <label class="chk">Min score <input type="number" id="min" value="0" min="0" max="100"></label>
   <label class="chk"><input type="checkbox" id="hide"> Hide applied/skipped</label>
-  <label class="chk" title="Asks 0–2 years (no campus hiring) and pay is backed by salary data"><input type="checkbox" id="sweet"> Sweet spot only</label>
+  <label class="chk" title="Asks 0–1 years as its minimum, e.g. 1+, 1–2 or 1–3 years (no campus hiring, no level-3 titles) and pay is backed by salary data"><input type="checkbox" id="sweet"> Sweet spot only</label>
   <label class="chk"><input type="checkbox" id="onlyNew"> New only</label>
   <label class="chk"><input type="checkbox" id="showOld"> Show no-longer-listed</label>
   <span style="flex:1"></span>
@@ -167,8 +167,12 @@ function jobRows() {
     if (expF && expF !== "none" && (isNaN(yrs) || yrs > +expF)) return false;
     return !q || [j.company, j.title, j.stack, j.location, j.type, m.comment].join(" ").toLowerCase().includes(q);
   });
+  const payRank = { "Posted": 3, "Strong evidence": 2, "Likely": 1, "Unverified": 0 };
   const val = j => sortKey === "status" ? mark(j.url).status
-                 : sortKey === "exp" ? (isNaN(parseInt(j.exp)) ? 99 : parseInt(j.exp)) : j[sortKey];
+                 : sortKey === "exp" ? (isNaN(parseInt(j.exp)) ? 99 : parseInt(j.exp))
+                 : sortKey === "payConf" ? (j.payLpa ?? 0) * 100 + (payRank[j.payConf] ?? -1)  // by amount where one is known, then by confidence
+                 : sortKey === "posted" ? (j.posted === "unknown" ? "" : j.posted)  // unknown dates sort as oldest
+                 : j[sortKey];
   rows.sort((a, b) => { const x = val(a), y = val(b); return (x > y ? 1 : x < y ? -1 : 0) * (sortAsc ? 1 : -1); });
   return rows;
 }
@@ -187,10 +191,10 @@ function renderJobs() {
         <td><button class="toggle" data-open="${id}" title="Details">${isOpen ? "▾" : "▸"}</button></td>
         <td class="score">${j.score}</td>
         <td><div class="co">${esc(j.company)}</div><div class="muted">${esc(j.type)}</div></td>
-        <td>${esc(j.title)}${j.sweet ? '<span class="badge b-sweet" title="Asks 0–2 years and pay is backed by salary data">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">no longer listed · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}</td>
+        <td>${esc(j.title)}${j.sweet ? '<span class="badge b-sweet" title="Asks 0–1 years as its minimum (1+, 1–2, 1–3) and pay is backed by salary data">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">no longer listed · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}</td>
         <td>${esc(j.city)}<div class="muted">${esc(j.location)}</div></td>
         <td>${esc(j.exp)}</td>
-        <td><span class="badge b-${conf}">${esc(j.payConf)}</span><div class="muted">${esc(j.pay.replace(/^(Strong|Likely ≥20|Unverified) — /, ""))}</div></td>
+        <td><span class="badge b-${conf}">${esc(j.payConf)}</span>${j.payLpa ? `<span class="muted" title="${j.payConf === "Posted" ? "Lowest posted figure" : "Entry-level estimate from the salary data below (total comp); all-level medians count at 60%"}"> ${j.payConf === "Posted" ? "≥" : "~"}${j.payLpa} LPA</span>` : ""}<div class="muted">${esc(j.pay.replace(/^(Strong|Likely ≥20|Unverified) — /, ""))}</div></td>
         <td>${chips(j.stack)}</td>
         <td class="muted">${esc(j.posted)}</td>
         <td><select class="status" data-url="${id}">${STATUSES.map(s => `<option ${s === m.status ? "selected" : ""}>${s}</option>`).join("")}</select>
@@ -251,11 +255,10 @@ document.getElementById("table").addEventListener("click", e => {
 document.getElementById("table").addEventListener("change", e => {
   if (e.target.matches("select.status")) { setMark(decodeURIComponent(e.target.dataset.url), { status: e.target.value }); render(); }
 });
-let timer;
 document.getElementById("table").addEventListener("input", e => {
   const t = e.target; if (t.tagName !== "TEXTAREA") return;
-  clearTimeout(timer);
-  timer = setTimeout(() => {
+  clearTimeout(t.saveTimer);  // one timer per box: typing in a second box must not cancel the first box's save
+  t.saveTimer = setTimeout(() => {
     let ok;
     if (t.dataset.company) { notes[t.dataset.company] = t.value; ok = save(CKEY, notes); }
     else { ok = setMark(decodeURIComponent(t.dataset.url), { comment: t.value }); }
