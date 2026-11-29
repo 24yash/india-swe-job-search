@@ -15,3 +15,6 @@ output/applications.json
 output/apply-queue.json
 output/apply-slice-*.json
 output/.applications.lock
+output/.*.json.tmp
+private/
+*.pdf

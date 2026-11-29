@@ -2,6 +2,7 @@
 
 Usage: python3 tests/test_apply_queue.py <path to the job-search folder>
 """
+import json
 import sys
 import tempfile
 from pathlib import Path
@@ -44,20 +45,60 @@ many = [{"company": c, "url": f"u{n}"} for n, c in enumerate("AAABBCDE")]
 slices = aq.split(many, 3)
 check("slices keep a company together", all(len({i for i, s in enumerate(slices) if any(x["company"] == c for x in s)}) == 1 for c in "ABCDE"))
 check("slices cover every role once", sorted(x["url"] for s in slices for x in s) == sorted(x["url"] for x in many))
+check("slices are balanced", sorted(len(s) for s in slices) == [2, 3, 3], [len(s) for s in slices])
+
+hosts = {"https://boards.greenhouse.io/a/1": "simple", "https://jobs.eu.lever.co/a/1": "simple", "https://jobs.ashbyhq.com/a/1": "simple",
+         "https://jobs.smartrecruiters.com/A/1": "simple", "https://a.keka.com/careers/1": "user_captcha",
+         "https://a.freshteam.com/jobs/1": "user_captcha", "https://www.amazon.jobs/en/jobs/1": "one_account",
+         "https://www.google.com/about/careers/applications/jobs/results/1": "one_account", "https://jobs.apple.com/en-in/details/1": "one_account",
+         "https://apply.careers.microsoft.com/careers/job/1": "one_account", "https://wd1.myworkdaysite.com/recruiting/a/1": "account_per_company",
+         "https://a.fa.us2.oraclecloud.com/hcmUI/1": "account_per_company", "https://a.eightfold.ai/careers/1": "account_per_company",
+         # look-alike hosts must not be taken for a known system
+         "https://docs.google.com/forms/d/1": "own_site", "https://jobs.clever.com/1": "own_site", "https://careers.pineapple.com/1": "own_site",
+         "https://microsoftjobs.example.com/1": "own_site"}
+wrong = {u: aq.group_of(u)[0] for u, g in hosts.items() if aq.group_of(u)[0] != g}
+check("each host lands in its application-system group", not wrong, wrong)
+check("groups are worked in the documented order", aq.ORDER == ["simple", "user_captcha", "one_account", "account_per_company", "own_site", "linkedin"])
+q_own = aq.build_queue(jobs + [job("https://careers.delta.com/2", "Delta2", "2 yrs", 10)], 2)
+check("company-own sites come before LinkedIn links", [x["group"] for x in q_own][-2:] == ["own_site", "linkedin"])
+
+
+def exits(argv):
+    try:
+        aq.main(argv)
+        return False
+    except SystemExit as e:
+        return e.code not in (0, None)
+
 
 with tempfile.TemporaryDirectory() as tmp:
     aq.OUT = Path(tmp)
     aq.QUEUE, aq.LEDGER = aq.OUT / "apply-queue.json", aq.OUT / "applications.json"
-    aq.write(aq.QUEUE, q)
-    aq.mark(q[0]["url"], "filled", "waiting")
-    aq.mark(q[0]["url"], "submitted", "thank you page")
+    (aq.OUT / "job-archive.json").write_text(json.dumps({j["url"]: j for j in jobs}))
+    aq.main(["build"])
+    check("build reads the refresh archive with the default 2-year cut-off", [x["company"] for x in aq.read(aq.QUEUE)] == ["Gamma", "Beta", "Acme", "Eta"])
+    aq.main(["build", "--max-years=3", "--include-unstated", "--include-leads"])
+    check("build flags widen the queue", {"Delta", "Epsilon", "Zed"} <= {x["company"] for x in aq.read(aq.QUEUE)})
+    aq.main(["build", "--include-unstated"])
+    names = {x["company"] for x in aq.read(aq.QUEUE)}
+    check("each build flag does its own job", "Epsilon" in names and "Zed" not in names, names)
+    check("an unknown flag is refused", exits(["build", "--include-lead"]))
+    check("mark without arguments is refused", exits(["mark"]))
+    check("split 0 is refused", exits(["split", "0"]))
+    aq.main(["build"])
+    q = aq.read(aq.QUEUE)
+    lever = next(x for x in q if x["company"] == "Gamma")
+    aq.mark(lever["url"] + "/apply", "filled", "waiting")
+    check("a page under the role's link is recorded against the role", aq.read(aq.LEDGER)[0]["url"] == lever["url"] and aq.read(aq.LEDGER)[0]["company"] == "Gamma")
+    check("a held role leaves `next` but shows under --held", "Gamma" not in [x["company"] for x in aq.pending()] and [x["company"] for x in aq.pending(held=True)] == ["Gamma"])
+    aq.mark(lever["url"], "submitted", "thank you page")
     ledger = aq.read(aq.LEDGER)
-    check("marking twice keeps one entry with the latest status", len(ledger) == 1 and ledger[0]["status"] == "submitted" and ledger[0]["company"] == "Gamma")
-    check("pending skips roles in the ledger", [x["company"] for x in aq.pending()] == ["Beta", "Acme", "Eta"])
-    try:
-        aq.mark(q[1]["url"], "done")
-        check("an unknown status is refused", False)
-    except SystemExit:
-        check("an unknown status is refused", True)
+    check("marking twice keeps one entry with the latest status", len(ledger) == 1 and ledger[0]["status"] == "submitted")
+    check("a submitted role is not held and not pending", not aq.pending(held=True) and [x["company"] for x in aq.pending()] == ["Beta", "Acme", "Eta"])
+    check("a URL that is not in the queue is refused", exits(["mark", "https://jobs.lever.co/other/9/apply", "submitted"]) and len(aq.read(aq.LEDGER)) == 1)
+    check("an unknown status is refused", exits(["mark", lever["url"], "done"]))
+    aq.main(["split", "3"])
+    aq.main(["split", "2"])
+    check("a smaller split removes the old slice files", sorted(p.name for p in aq.OUT.glob("apply-slice-*.json")) == ["apply-slice-1.json", "apply-slice-2.json"])
 
 sys.exit(1 if failures else 0)
