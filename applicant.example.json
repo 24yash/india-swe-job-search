@@ -1,0 +1,66 @@
+{
+  "_comment": "Template. Copy to applicant.json (git-ignored) and fill in. null = not answered: the apply agent asks instead of guessing.",
+  "cv_pdf": "/absolute/path/to/your/cv.pdf",
+  "identity": {
+    "first_name": null,
+    "last_name": null,
+    "email": null,
+    "phone": null,
+    "city": null,
+    "state": null,
+    "country": null,
+    "pincode": null,
+    "linkedin": null,
+    "github": null,
+    "website": null,
+    "leetcode": null
+  },
+  "work": {
+    "current_company": null,
+    "current_title": null,
+    "start_date": null,
+    "internship": null,
+    "total_experience_text": null,
+    "notice_period_days": null,
+    "notice_negotiable": null,
+    "current_ctc_lpa": null,
+    "current_ctc_split": null,
+    "expected_ctc_lpa": null,
+    "total_experience_rule": "How to answer when a form wants a whole number, a decimal or months. Example: 'Decimal fields: 1.5. Whole-number fields: 2. Never more.'"
+  },
+  "education": [
+    {
+      "school": null,
+      "degree": null,
+      "field": null,
+      "years": null,
+      "gpa": null
+    }
+  ],
+  "eligibility": {
+    "citizenship": null,
+    "needs_sponsorship_india": null,
+    "willing_to_relocate_within_india": null,
+    "work_mode_ok": null
+  },
+  "self_id": {
+    "_comment": "Voluntary diversity questions. null = choose 'prefer not to say' / decline.",
+    "gender": null,
+    "disability": null,
+    "veteran": null
+  },
+  "never_fill": [
+    "PAN",
+    "Aadhaar",
+    "passport number",
+    "bank details",
+    "passwords",
+    "date of birth unless set here"
+  ],
+  "date_of_birth": null,
+  "answers": {
+    "_comment": "Recurring screening questions. Key = normalised question, value = answer. The agent adds entries only after the user answers in chat.",
+    "how did you hear about this job": null
+  },
+  "submit_mode": "Submit when every required answer came from this file. Hold for review when an answer was drafted or a question has no answer on file."
+}

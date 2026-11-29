@@ -5,7 +5,7 @@ description: Find software-engineering openings in India that match the user's r
 
 # Job search
 
-Work from the repo root. **Read-only:** never apply, sign in, message recruiters or submit forms, and never send the user's personal details to any site.
+Work from the repo root. **Read-only:** never apply, sign in, message recruiters or submit forms, and never send the user's personal details to any site. Applying is a separate skill (`/apply`, `.claude/skills/apply/SKILL.md`) that runs only when the user asks for it.
 
 ## 1. Requirements → `profile.json`
 

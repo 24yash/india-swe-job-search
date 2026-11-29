@@ -151,6 +151,18 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
   - **Reposts** (same company, title and exact location under a new link) inherit your mark, labelled "carried over".
   - **Back up** with *Export marks* / *Import marks* (JSON). Clearing browser data or switching browsers otherwise loses them.
 
+## Applying (optional, agent-driven)
+
+An agent that can drive your own signed-in browser can also fill the applications. With Claude Code that means the Claude in Chrome extension; the instructions are in **`.claude/skills/apply/SKILL.md`** (the `/apply` skill).
+
+1. Copy `applicant.example.json` to `applicant.json` and fill in your contact details, pay, notice period, eligibility and CV path. It is git-ignored. The agent answers only from this file and asks you when a form wants something it doesn't have.
+2. `python3 apply_queue.py build --max-years 2` queues the shortlist roles asking up to 2 years, easiest application system first.
+3. Ask the agent to apply. It opens each role, uploads your CV, fills the form, and submits only under the rule you agree for that session. Every role is recorded in `output/applications.json`.
+
+What stays with you: signing in and creating accounts (the agent never types or stores a password), CAPTCHAs and verification codes, ID numbers, and any legal agreement beyond the usual privacy consent. Single-page forms (Greenhouse, Lever, Ashby, SmartRecruiters) need none of these; Workday, Oracle and the big-company portals need you to sign in first. LinkedIn Easy Apply is not automated.
+
+This costs model usage per application and is only as careful as the agent following the skill, so start with a few roles and read the ledger.
+
 ## Limits and etiquette
 - **Read-only.** Public endpoints only; no logins, no applications, no personal data sent anywhere.
 - **LinkedIn limits unsigned clients** (HTTP 429), which is why it runs separately and slowly:
@@ -189,3 +201,4 @@ Pay and years asked are prerequisites, while a stack can be learned, so stack we
 | `DESIGN.md` | Design decisions, what was rejected and why, improvement backlog |
 | `tests/` | Fixture tests (`python3 tests/<file>.py .`); they never touch real data |
 | `.claude/skills/job-search/SKILL.md` | Agent instructions |
+| `apply_queue.py`, `applicant.example.json`, `.claude/skills/apply/SKILL.md` | Optional: queue, ledger, answers template and agent instructions for filling applications |
