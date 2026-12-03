@@ -11300,6 +11300,412 @@
    "quality": 10,
    "pay": "below",
    "pay_note": "No AmbitionBox SWE page; TVH India tech roles all low: Technical Data Engineer ₹5-8 LPA (1-9 yrs), DevOps Engineer ₹4.5-5.8 LPA, Bengaluru all roles ₹4.5-5.8 LPA (checked 29 Nov 2026)"
+  },
+  {
+   "name": "Parspec",
+   "type": "Startup (VC-funded, B2B construction SaaS)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 30.2 LPA, no level split (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Rockwell Automation",
+   "type": "Global industrial-automation MNC (public)",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall median TC 24.8 LPA, no level split: borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "FM",
+   "type": "Global commercial insurer (mutual, private)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India data; AmbitionBox has no SE figure (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Dexcom",
+   "type": "Global medtech MNC (public)",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Blue Machines AI",
+   "type": "Startup (voice-AI platform from Apna)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Refold AI",
+   "type": "Startup (early-stage AI integrations)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Cornerstone OnDemand",
+   "type": "HR/learning SaaS (PE-owned)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall median TC 23.5 LPA, no level split: borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Transak C-Corp",
+   "type": "Startup (VC-funded crypto on/off-ramp)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi data; AmbitionBox SE 22.5-28.8 LPA on 1 report (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Experity",
+   "type": "US healthcare SaaS (PE-backed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Liquidity Services",
+   "type": "US e-commerce marketplace (public)",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi has US data only (checked 4 Dec 2026)"
+  },
+  {
+   "name": "RedSeal",
+   "type": "US network-security software (private)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi data; AmbitionBox has no entry/SDE-II figure (checked 4 Dec 2026)"
+  },
+  {
+   "name": "ABC Fitness",
+   "type": "US fitness-management SaaS (PE-owned)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 30.2 LPA, no level split (checked 4 Dec 2026)"
+  },
+  {
+   "name": "AssetMark Global Wealth",
+   "type": "US wealth-management platform (PE-owned)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Keysight Technologies",
+   "type": "Global test & measurement MNC (public)",
+   "quality": 10,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India median TC L1 11.6, L2 20.1, L3 27.8 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Secfix",
+   "type": "Startup (seed, EU security-compliance SaaS)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Navera Ventures Pvt. Ltd.",
+   "type": "Small Indian private company",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no salary data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Pearson",
+   "type": "Global education MNC (public)",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India Senior SWE 29.3, overall 27.3 LPA median TC; no entry level: borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Thales",
+   "type": "Global aerospace/defence MNC (public)",
+   "quality": 10,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India median TC LR7 25.4, LR8 29.2 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Diagrid",
+   "type": "Startup (VC-funded, Dapr platform)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Akku",
+   "type": "Small company (identity unconfirmed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no salary data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "IBEE Solutions",
+   "type": "Small Indian software firm",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi data; AmbitionBox match unconfirmed (checked 4 Dec 2026)"
+  },
+  {
+   "name": "CertifyOS",
+   "type": "Startup (VC-funded US healthtech, Pune)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Software Developer 3.6-4.6 LPA; thin data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "The Citco Group Limited",
+   "type": "Fund administration (private)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "AmbitionBox Software Developer 18.0-20.9 LPA, SWE 19.9-25.5 (1 salary): borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Orvera AI",
+   "type": "Startup (early-stage AI)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "OpenFX",
+   "type": "Startup (VC-funded FX/stablecoin payments)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "MEDFAR",
+   "type": "Canadian healthcare software (private)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi data; AmbitionBox match unconfirmed (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Tradl AI",
+   "type": "Startup (seed, AI trading intelligence)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi or AmbitionBox data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Brevo",
+   "type": "European marketing-automation SaaS (private)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall median TC 27.9 LPA, no level split: borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "X-Rite",
+   "type": "Colour-measurement hardware/software (Veralto)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Software Developer 8.6-10.9 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Insurity",
+   "type": "US insurance SaaS (PE-owned)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Software Engineer 2 16.6-21.2 LPA, midpoint ~18.9 (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Moody's Corporation",
+   "type": "Global financial-data MNC (public)",
+   "quality": 10,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India Software Engineer 27.6, Associate SE 18.7 LPA median TC (checked 4 Dec 2026)"
+  },
+  {
+   "name": "CloudLIMS",
+   "type": "LIMS SaaS (private, small)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi page; no AmbitionBox SE figure (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Sysfort Inc.",
+   "type": "Unknown (no company info found)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no company or pay data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "CloudBees",
+   "type": "DevOps software (private)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 8-13.8 LPA at 2-3 yrs (3 salaries) (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Seclore",
+   "type": "Data-security product (India HQ)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall median TC 21.0 LPA, no level split: borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Blue Yonder",
+   "type": "Supply-chain software MNC (Panasonic)",
+   "quality": 10,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India SE1 15.4, SE2 20.9 LPA median TC (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Altrus AI",
+   "type": "Unknown (no company found)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no salary data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "agilon health",
+   "type": "US healthcare company (public)",
+   "quality": 10,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 41.2 LPA, no level split (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Vehere",
+   "type": "Network-security product (India)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 0-3 yrs 6-11.5 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Refyne",
+   "type": "Fintech startup (VC-backed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "AmbitionBox SDE estimate 18.9-24.2 LPA, no level split: borderline (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Jeppesen ForeFlight",
+   "type": "Aviation software (PE-owned)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India or AmbitionBox figure (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Ansira",
+   "type": "Marketing-tech (private, US)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Software Developer 13-16.6 LPA (1 salary) (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Zeno HR",
+   "type": "Unknown (no company found)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no salary data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "HireFlexperts",
+   "type": "Unknown, possibly a recruiter (not confirmed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no company or pay data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Zelis",
+   "type": "US healthcare payments (PE-backed)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 32.8 LPA, no level split (checked 4 Dec 2026)"
+  },
+  {
+   "name": "PACCAR",
+   "type": "Truck maker, India tech centre (public)",
+   "quality": 10,
+   "pay": "below",
+   "pay_note": "AmbitionBox Senior SE 2-5 yrs 13.3-19.3 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Ginesys",
+   "type": "Retail ERP SaaS (India)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 2-4 yrs 3.5-6 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "LuminAI Health",
+   "type": "US health-ops AI startup (Series B Apr 2026)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi or AmbitionBox India data (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Tyler Technologies",
+   "type": "Public-sector software (public, US)",
+   "quality": 10,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 8.6-11 LPA (2 salaries) (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Fydelup",
+   "type": "Unknown, possibly a recruiter (not confirmed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no company or pay data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "RYNO MOBILITY TECH PVT LTD",
+   "type": "EV/mobility startup (India)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no salary data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Aarushi Infotech",
+   "type": "Small IT firm (not confirmed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no company or pay data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Zimmer Biomet",
+   "type": "Medtech MNC (public)",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India or AmbitionBox SE figure (checked 4 Dec 2026)"
+  },
+  {
+   "name": "REDANGLO®",
+   "type": "Unknown (no company found)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no company or pay data found (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Recruiterflow",
+   "type": "Recruiting-CRM SaaS startup",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "no Levels.fyi India data; AmbitionBox paywalled (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Locus",
+   "type": "Logistics SaaS (late-stage startup)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 41.5 LPA, no level split (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Orange Business",
+   "type": "Telecom/IT services arm of Orange",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi India overall median TC 10.7 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Nerve Solutions",
+   "type": "Broking software (Mumbai)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 4.3-5.6 LPA (checked 4 Dec 2026)"
   }
  ],
  "services_and_staffing": [
@@ -11503,7 +11909,14 @@
   "Gini Talent",
   "TekGenio",
   "Janha Consulting Services",
-  "Ajackus"
+  "Ajackus",
+  "CodeRound AI",
+  "Optiv",
+  "NIIT",
+  "CodeVyasa",
+  "T&M Services Consulting Pvt Ltd",
+  "TOCUMULUS",
+  "Blue Spire Inc"
  ],
  "staffing_keywords": [
   "Recruitment",
