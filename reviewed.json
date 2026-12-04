@@ -1,0 +1,101 @@
+{
+ "_comment": "Roles read in full where no rule can judge them. 'years' replaces the years read from the description (the usual limit then applies); 'drop' removes the role, with the reason shown in the rejected file. Every entry quotes the sentence it rests on. Add entries only after reading the posting; a wrong drop is worse than a wrong keep.",
+ "roles": [
+  {
+   "company": "Apple",
+   "title": "Integration Engineering - Software Engineer",
+   "url": "https://jobs.apple.com/en-in/details/200691504/integration-engineering-software-engineer",
+   "years": 8,
+   "evidence": "Strong programming experience (more than 8+ years) in Java",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Apple",
+   "title": "Integration Engineering - Software Engineer",
+   "url": "https://jobs.apple.com/en-in/details/200686704/integration-engineering-software-engineer",
+   "years": 8,
+   "evidence": "Strong programming experience (more than 8+ years) in Java",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Apple",
+   "title": "Integration Engineering - Software Engineer",
+   "url": "https://jobs.apple.com/en-in/details/200676516/integration-engineering-software-engineer",
+   "years": 8,
+   "evidence": "Strong programming experience (more than 8+ years) in Java",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Apple",
+   "title": "Integration Engineering - Software Engineer",
+   "url": "https://jobs.apple.com/en-in/details/200684375/integration-engineering-software-engineer",
+   "years": 8,
+   "evidence": "Strong programming experience (more than 8+ years) in Java",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Mastercard",
+   "title": "Software Engineer II - Java Full Stack React",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer-II---Java-Full-Stack-React_R-293613",
+   "years": 3,
+   "evidence": "Overall 3-5 of career experience as a Developer in Full Stack Development",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Ericsson",
+   "title": "Integration Engineer -ELK",
+   "url": "https://jobs.ericsson.com/careers/job/563121777597781",
+   "drop": "operations role (ELK administration and log management)",
+   "evidence": "Expertise in ELK administration, implementation, log management, and observability solutions",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Standard Chartered",
+   "title": "ML Engineer AI OPS (B6)",
+   "url": "https://jobs.standardchartered.com/job/Bangalore-ML-Engineer-AI-OPS-%28B6%29/1378665857/",
+   "drop": "operations role (monitoring deployed models)",
+   "evidence": "monitors the post-deployment health, performance and reliability of AI/ML models",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Standard Chartered",
+   "title": "ML Engineer AI OPS (B6)",
+   "url": "https://jobs.standardchartered.com/job/Bangalore-ML-Engineer-AI-OPS-%28B6%29/1378666357/",
+   "drop": "operations role (monitoring deployed models)",
+   "evidence": "monitors the post-deployment health, performance and reliability of AI/ML models",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Standard Chartered",
+   "title": "ML Engineer AI OPS (B5)",
+   "url": "https://jobs.standardchartered.com/job/Bangalore-ML-Engineer-AI-OPS-%28B5%29/1378665957/",
+   "drop": "operations role (monitoring deployed models)",
+   "evidence": "monitors the post-deployment health, performance and reliability of AI/ML models",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Workday",
+   "title": "AI Platforms Engineer",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
+   "drop": "data engineering role",
+   "evidence": "1+ years of experience in the field of data engineering",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Spark Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859039194556",
+   "drop": "management position",
+   "evidence": "The Applications Development Senior Supervisor is an intermediate management level position",
+   "checked": "2026-11-30"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "CPU Software Engineer",
+   "url": "https://careers.qualcomm.com/careers/job/446722234783",
+   "drop": "embedded role (assembly, Linux internals, device drivers)",
+   "evidence": "In-depth Understanding of software stack - Linux Internals/device drivers",
+   "checked": "2026-11-30"
+  }
+ ]
+}

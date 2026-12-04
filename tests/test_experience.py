@@ -238,5 +238,63 @@ for note, conf in [("LeetCode SDE-2 Bangalore offer TC 53 LPA (1 report, Nov 202
 check("a tier judgement that quotes a figure scores above one that doesn't, and below the same figure from salary data",
       F("Likely", None) == 0.45 < F("Likely", 53) <= 0.7 < F("Strong evidence", 53) and F("Likely", 20) == 0.45)
 
+# --- 30 Nov 2026 audits of 197 shortlist rows and 3,417 rejected rows: (JD text, gate years, years the role is pitched at)
+for text, gate, pitched in [
+    # ways of writing a figure the reader used to miss, so senior roles ranked as "years not stated"
+    ("At least three years of experience in a quantitative, engineering, or data-driven financial-services environment", 3, 3),
+    ("Five or more years of experience designing, developing, and managing feature-rich UI applications", 5, 5),
+    ("Experience :\nTwo years of software development experience.", 2, 2),
+    ("4 or more years’ experience with Python, C++, or KDB+/q", 4, 4),
+    ("WHAT YOU BRING 8+ years strong expertise in using C++, Java, Go", 8, 8),
+    ("3+ years of big data technologies such as AWS, Hadoop, Spark, Pig, Hive, Lucene/SOLR or Storm/Samza experience", 3, 3),
+    ("4 ~10 years of product development", 4, 4),
+    ("Minimum Qualifications\nMaster's Level Degree and 0 years of related work experience\nBachelor's Level Degree and related work experience of 2 years", 2, 2),
+    # a ceiling, or a span that starts in months, asks for no minimum
+    ("Minimum Qualifications\n\nBachelor's degree in computer science.\nUp to 4 years of experience in UI development.\nStrong skills in HTML.", 0, 0),
+    ("Approximately 6 months to 2 years of software development or related engineering experience", 0, 0),
+    # a preference is not a minimum (gate: not stated), but it is what the role is pitched at
+    ("Qualifications:\nJava microservices architecture SME. Full stack exposure preferred\n5-7 years of experience preferred\nExpert in using AI", None, 5),
+    ("Shell scripting.\n\nPREFERRED EXPERIENCE\n8+ years of software development experience.\n", None, 8),
+    ("Recommended: 4-6 years' experience", None, 4),
+    ("Nice to have:\n- 5+ years of Go experience\n\nRequirements:\n- 2+ years of software development experience", 2, 2),
+    ("5+ years preferred, 2+ years of experience required", 2, 2),
+    ("Requirements\n3+ years of Java experience. Kubernetes experience is a plus.", 3, 3),
+    # a requirements list with no heading: the gate stays lenient, the pitch is the overall figure (Amazon)
+    ("- 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience\n"
+     "- 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience\n- 2+ years of full stack development experience", 2, 3),
+    # the role's own ask above a company-wide minimum-qualifications block (Walmart)
+    ("What you'll bring:\n5 - 7 years of experience across software engineering, IT service management.\n\nMinimum Qualifications...\nOutlined below are the required minimum qualifications "
+     "for this position.\nOption 1: Bachelor's degree in computer science and 2 years' experience in software engineering or related area. Option 2: 4 years' experience in software engineering.", 2, 5),
+    ("What you'll bring:\n5.5+ years of object-oriented programming experience in Java or Python.\n\nMinimum Qualifications:\nOption 1: Bachelor's degree in computer science and 2 years' "
+     "experience in software engineering or related area. Option 2: 4 years' experience in software engineering or related area.", 2, 5),
+    # unchanged: a preferred figure after the section never raises the pitch
+    ("Minimum qualifications:\nBachelor's degree or equivalent practical experience.\n1 year of experience with software development in one or more programming languages.\n\n"
+     "Preferred qualifications:\nMaster's degree. 2 years of experience with data structures or algorithms.", 1, 1),
+]:
+    got = (crawl.min_experience(text)[0], typ(text)[0])
+    check(f"audit: gate {gate}, pitched at {pitched}: {text[:60]!r}…", got == (gate, pitched), got)
+check("years_text is idempotent and leaves ordinary figures alone",
+      crawl.years_text(crawl.years_text("Two (2) years or 3+ years, up to 4 years")) == crawl.years_text("Two (2) years or 3+ years, up to 4 years")
+      and crawl.years_text("2+ years of experience in one team") == "2+ years of experience in one team")
+level3 = lambda title, text: crawl.evaluate(job(title, text), company, 30)  # noqa: E731
+check("'Software Engineer II–III' with no years stated is also a level-II opening (Dexcom)", level3("Software Engineer II–III, DevX & Platform", "Build developer platforms in Java.")[0] is not None)
+check("a plain level-III title with no years stated is still dropped", level3("Software Engineer III", "Build developer platforms in Java.")[1].startswith("title level"))
+check("a level-III title whose JD states years in words is read (Experity)", (level3("Software Engineer III, EMR Platform", "Experience : Two years of software development experience. Java services.")[0] or {}).get("exp_asked") == "2+ yrs")
+row, _ = crawl.evaluate(job("Java Developer", "Java microservices. 5-7 years of experience preferred."), company, 30)
+check("a preferred-only figure keeps the role and shows what it is pitched at", row is not None and row["exp_asked"] == "5+ yrs" and "level 0/" in row["breakdown"], row and (row["exp_asked"], row["breakdown"]))
+
+check("level fit: 'Associate' as a bank rank is not a junior title; 'Associate Software Engineer' is",
+      (crawl.level_score("The Core Engineering-L2-Bengaluru-Associate-Software Engineering", None), crawl.level_score("Associate Software Engineer", None),
+       crawl.level_score("Associate SDE", None), crawl.level_score("Software Engineer I", None)) == (12, 17, 17, 17))
+for text, want in [("Minimum expected industry experience is around 5-7 years.", 5), ("1-2 yrs of experinece is required.", 1)]:
+    check(f"audit: years read: {text!r} -> {want}", crawl.min_experience(text)[0] == want, crawl.min_experience(text))
+# --- freshness: an aggregator link earns no link points; a posting open for years earns nothing for freshness
+from datetime import timedelta  # noqa: E402
+old = crawl.NOW - timedelta(days=400)
+check("freshness: own link +3, stale listing 0", (crawl.fresh_score(crawl.NOW), crawl.fresh_score(crawl.NOW, own_link=False), crawl.fresh_score(old), crawl.fresh_score(None, own_link=False)) == (10, 7, 3, 3))
+li = crawl.Job("Acme", "Software Engineer I", "Bengaluru, India", "u", now, "1+ years of Java experience", meta={"source": "LinkedIn (aggregator)"})
+row, _ = crawl.evaluate(li, company, 30)
+check("a LinkedIn row's breakdown adds up to its score", row and abs(sum(int(x.split()[1].split("/")[0]) for x in row["breakdown"].split(", ")) - row["score"]) <= 2 and "fresh 7/" in row["breakdown"], row and (row["score"], row["breakdown"]))
+
 print(f"\n{'ALL PASSED' if not failures else str(len(failures)) + ' FAILED: ' + ', '.join(failures)}")
 sys.exit(1 if failures else 0)

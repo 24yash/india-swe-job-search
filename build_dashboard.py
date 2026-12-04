@@ -44,7 +44,7 @@ def job(r, kind):
             "posted": r["posted"], "source": r.get("source", ""), "reqs": int(r.get("reqs") or 1),
             "otherLinks": (r.get("other_links") or "").split(), "breakdown": r.get("breakdown", ""), "isNew": r.get("new") == "NEW",
             "expBand": r.get("exp_band", ""), "sweet": r.get("sweet_spot") == "yes",
-            "family": r.get("role_family") or "core"}
+            "family": r.get("role_family") or "core", "listed": r.get("listed_open", "")}
 
 
 def main():

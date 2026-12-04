@@ -30,10 +30,11 @@
       "software design engineer",
       "forward[- ]deploy(?:ed|ment) (?:software )?engineer",
       "\\bfde\\b",
-      "\\bengineer\\s*(?:i{1,2}|[12])?\\s*,\\s*software\\b",
+      "\\bengineer\\s*(?:i{1,2}|[12])?\\s*,\\s*(?:it\\s+)?software\\b",
       "\\bweb (?:application )?developer",
       "\\bsw (?:development |dev )?(?:engineer|developer|engr|eng)\\b",
-      "\\b(?:android|ios|mobile|front[- ]?end|ui|web|react|angular|vue|flutter|react native)(?: app(?:lication)?)? (?:engineer|developer|sde)\\b"
+      "\\b(?:android|ios|mobile|front[- ]?end|ui|web|react|angular|vue|flutter|react native)(?: app(?:lication)?)? (?:engineer|developer|sde)\\b",
+      "\\bfront[- ]?end\\b"
     ],
     "exclude": [
       "(?<!/ )(?<!/)senior",
@@ -46,7 +47,7 @@
       "vice president",
       "\\bvp\\b",
       "\\bavp\\b",
-      "\\bintern\\b",
+      "\\binterns?\\b",
       "internship",
       "new ?grad",
       "\\bgraduate\\b",
@@ -76,6 +77,7 @@
       "\\bftc\\b",
       "fixed term",
       "consulting engineer",
+      "site re\\w{3,7}ility",
       "site reliab",
       "\\bsre\\b",
       "reliability engineer",
@@ -123,7 +125,10 @@
       "\\(\\s*(?:lead|manager|architect|director)\\s*\\)",
       "[-–—,/:]\\s*(?:lead|manager|architect|associate director|director)\\s*$",
       "associate director",
-      "system administrator"
+      "system administrator",
+      "\\binstructors?\\b",
+      "program manage(?:r|ment)",
+      "\\b(?:incident |security )?response engineer"
     ],
     "families": {
       "infra": [
@@ -656,7 +661,7 @@
     "HCL",
     "Tech Mahindra"
   ],
-  "exclude_text": "contract[- ]to[- ]hire|\\bc2h\\b|fixed[- ]term contract|this is a contract role|campus (hiring|placement|drive)|this is a campus|graduating (in|batch|class|year)|batch of 20\\d\\d|20\\d\\d (batch|graduates|pass[- ]?outs?)|(new|recent|fresh) graduates? only|freshers? only|class of 20\\d\\d|expected graduation|graduation (year|date)|20\\d\\d pass[- ]?outs?|pass(ing)?[- ]?out (year|batch)|(b\\.?tech|be|m\\.?tech|mca) 202[6-9]",
+  "exclude_text": "contract[- ]to[- ]hire|\\bc2h\\b|fixed[- ]term contract|this is a contract role|campus (hiring|placement|drive)|this is a campus|graduating (in|batch|class|year)|batch of 20\\d\\d|20\\d\\d (batch|graduates|pass[- ]?outs?)|(new|recent|fresh) graduates? only|freshers? only|class of 20\\d\\d|expected graduation|graduation (year|date)|20\\d\\d pass[- ]?outs?|pass(ing)?[- ]?out (year|batch)|(b\\.?tech|be|m\\.?tech|mca) 202[6-9]|(?:seeking|looking for|hiring)[^.\\n]{0,80}\\b(?:graduate|final[- ]year|pre[- ]final[- ]year) students?\\b|\\b(?:hiring|recruitment|walk[- ]in) drive\\b",
   "stack": [
     [
       "Java",
@@ -859,7 +864,8 @@
         "jd_min_non_core": 2,
         "dominance": true,
         "jd_role": [
-          "(?<!certification )\\bas an? (?:\\w+ ){0,2}hardware engineer\\b"
+          "(?<!certification )\\bas an? (?:\\w+ ){0,2}hardware engineer\\b",
+          "\\b\\d{1,2}\\s*\\+?\\s*(?:[-–]\\s*\\d{1,2}\\s*)?(?:years?|yrs?)\\s+(?:of\\s+)?(?:[\\w/+-]+\\s+){0,8}?embedded (?:software|systems?|firmware|linux|c\\b)(?![^.;\\n]{0,60}\\b(?:a plus|preferred|nice to have|good to have|bonus|desirable)\\b)"
         ]
       },
       "crm_platform": {
@@ -964,12 +970,24 @@
         "jd_role": [
           "(?<!certification )(?<!certified )(?<!certificate )\\b(?:as an?|you will be an?|we are (?:seeking|hiring|looking for) an?|role of an?)\\s+(?:\\w+ ){0,2}(?:pre-?sales|solutions?|sales|customer success|technical account) (?:engineer|consultant|specialist|architect)\\b",
           "\\byou will (?:support|drive|lead|own) (?:the |our )?pre-?sales\\b",
-          "\\bpartner with (?:\\w+ ){0,4}customers to (?:accelerate|drive|adopt)",
-          "customer-facing (?:technical|engineer)",
+          "\\byou(?:'ll| will)\\s+partner with (?:\\w+ ){0,4}customers to (?:accelerate|drive|adopt)",
+          "customer-facing (?:(?:solutions?|sales|technical|field) )?(?:engineer|consultant|architect)\\b",
           "proofs? of concept (?:for|with) (?:customers|prospects)",
           "\\b(?:demos?|demonstrations) (?:to|for) (?:customers|prospects)"
         ],
         "core_needs_role": true
+      },
+      "ops": {
+        "_comment": "30 Nov 2026 audit: SRE / server administration under a development title (Goldman Sachs 'Core Engineering … Software Engineering' = 'As a SRE Engineer'; PhonePe 'Platform Engineer 2' = 'Administer and maintain Windows and Linux servers'). Only a role statement counts: developers also run what they build.",
+        "title": [],
+        "jd": [],
+        "jd_min": 99,
+        "jd_min_non_core": 99,
+        "core_needs_role": true,
+        "jd_role": [
+          "(?<!certification )(?<!certified )\\b(?:as an?|you will be an?|we are (?:seeking|hiring|looking for) an?|join (?:us|our team) as an?|role of an?)\\s+(?:\\w+ ){0,2}(?:sre|site reliability|devops|production support|application support|systems? administrator|it operations)\\b",
+          "\\badminister and maintain (?:\\w+ ){0,4}servers\\b"
+        ]
       }
     },
     "vendor_employers": [

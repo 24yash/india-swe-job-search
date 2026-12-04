@@ -37,7 +37,8 @@
   .btn { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
   .btn:hover { border-color: var(--accent); }
   .wrap { padding: 8px 24px 40px; }  /* no overflow here: a scrolling wrapper would stop the sticky header sticking to the page */
-  @media (max-width: 1100px) { .wrap { overflow-x: auto; } }  /* narrow windows: scroll the table, not the whole page (the header then scrolls with it) */
+  @media (max-width: 1180px) { .wrap { overflow-x: auto; } }  /* narrow windows: scroll the table, not the whole page (the header then scrolls with it) */
+  @media (max-width: 1500px) { table.jobs .c-stack { display: none; } }  /* laptops: the stack (least important, and in the details) makes room */
   table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { font-size: 12px; color: var(--muted); font-weight: 600; cursor: pointer; white-space: nowrap; position: sticky; top: 0; background: var(--panel); z-index: 1; }
@@ -57,9 +58,32 @@
   .b-Unverified { background: var(--bad-soft); color: var(--bad); }
   .chips span { display: inline-block; background: var(--chip); border-radius: 4px; padding: 0 5px; margin: 0 3px 3px 0; font-size: 12px; }
   .gap span { background: var(--bad-soft); color: var(--bad); }
-  select.status { width: 128px; }
-  textarea { width: 220px; min-height: 34px; resize: vertical; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px; font-size: 13px; }
+  select.status { width: 118px; }
+  textarea { width: 170px; height: 32px; min-height: 32px; resize: vertical; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px; font-size: 13px; }
   a { color: var(--accent); }
+  a.role { color: var(--text); text-decoration: none; font-weight: 500; }
+  a.role:hover { color: var(--accent); text-decoration: underline; }
+  a.role::after { content: " ↗"; color: var(--muted); font-size: 11px; }
+  .clip { display: block; max-width: 180px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  td.c-loc { max-width: 140px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  td.c-role { min-width: 240px; } td.c-stack { min-width: 150px; }
+  .nowrap { white-space: nowrap; }
+  .old { color: var(--warn); }
+  .count { color: var(--muted); font-size: 13px; }
+  .mobile-only { display: none; }
+  @media (max-width: 760px) {  /* phones: one card per role instead of a wide table */
+    header, .bar { padding-left: 12px; padding-right: 12px; } .tabs { padding: 0 12px; } .wrap { padding: 8px 12px 40px; overflow-x: visible; }
+    input[type=search] { width: 100%; } .mobile-only { display: inline-block; }
+    table.jobs, table.jobs tbody, table.jobs td { display: block; } table.jobs thead { display: none; }
+    table.jobs tr { display: grid; grid-template-columns: auto auto 1fr auto; gap: 4px 10px; align-items: baseline; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+    table.jobs td { border: 0; padding: 0; }
+    table.jobs td.c-role { grid-area: 1 / 1 / 2 / -1; font-size: 15px; }
+    table.jobs td.c-tog { grid-area: 2 / 1; } table.jobs td.c-score { grid-area: 2 / 2; } table.jobs td.c-co { grid-area: 2 / 3; } table.jobs td.c-loc { grid-area: 2 / 4; }
+    table.jobs td.c-exp { grid-area: 3 / 1 / 4 / 3; } table.jobs td.c-pay { grid-area: 3 / 3; } table.jobs td.c-age { grid-area: 3 / 4; }
+    table.jobs td.c-status { grid-area: 4 / 1 / 5 / -1; } table.jobs td.c-notes { grid-area: 5 / 1 / 6 / -1; }
+    table.jobs tr.detail { display: block; } table.jobs tr.detail td:first-child { display: none; } .detail-grid { grid-template-columns: 1fr; }
+    textarea { width: 100%; } .clip { max-width: none; white-space: normal; } td.c-loc { max-width: none; } td.c-role { min-width: 0; }
+  }
   .toggle { cursor: pointer; color: var(--muted); user-select: none; border: 0; background: none; padding: 0 4px; }
   tr.detail td { background: var(--bg); font-size: 13px; }
   .detail-grid { display: grid; grid-template-columns: 140px 1fr; gap: 4px 12px; }
@@ -91,6 +115,15 @@
   <label class="chk" title="Asks 0–1 years as its minimum, e.g. 1+, 1–2 or 1–3 years (no campus hiring, no level-3 titles) and pay is backed by salary data"><input type="checkbox" id="sweet"> Sweet spot only</label>
   <label class="chk"><input type="checkbox" id="onlyNew"> New only</label>
   <label class="chk"><input type="checkbox" id="showOld"> Show no-longer-listed</label>
+  <label class="chk" title="Roles whose description is pitched at 4 or more years. They pass the filter on a smaller side figure, so they are kept, but hidden unless you tick this"><input type="checkbox" id="far"> Show 4+ yr asks</label>
+  <select id="perCo" title="Keep only each company's best rows, in the current sort order">
+    <option value="">All roles per company</option><option value="1">Top 1 per company</option><option value="3">Top 3 per company</option><option value="5">Top 5 per company</option>
+  </select>
+  <select id="sortSel" class="mobile-only" title="Sort">
+    <option value="score">Sort: score</option><option value="posted">Sort: newest</option><option value="payConf">Sort: pay</option><option value="exp">Sort: years asked</option><option value="company">Sort: company</option>
+  </select>
+  <button class="btn" id="reset" hidden>Reset filters</button>
+  <span class="count" id="count"></span>
   <span style="flex:1"></span>
   <button class="btn" id="export">Export marks</button>
   <button class="btn" id="importBtn">Import marks</button>
@@ -107,17 +140,43 @@ function load(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } cat
 function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }
 let marks = load(KEY), notes = load(CKEY);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const chips = (s, cls = "") => `<span class="chips ${cls}">${String(s || "").split(",").map(x => x.trim()).filter(x => x && x !== "none obvious").map(x => `<span>${esc(x)}</span>`).join("")}</span>`;
-// Marks are keyed by job link. A repost of the same role (same company + title + city) under a new
-// link inherits the mark, so a LinkedIn re-listing doesn't reset "Applied". Exact location text, not city,
-// so a different role with the same title in the same city doesn't pick it up.
+const chips = (s, cls = "", max = 99) => {
+  const all = String(s || "").split(",").map(x => x.trim()).filter(x => x && x !== "none obvious");
+  return !all.length ? "" : `<span class="chips ${cls}">${all.slice(0, max).map(x => `<span>${esc(x)}</span>`).join("")}${all.length > max ? `<span title="${esc(all.slice(max).join(", "))}">+${all.length - max}</span>` : ""}</span>`;
+};
+const $ = id => document.getElementById(id);
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";  // links come from third-party job boards: never a javascript: URL
+const years = j => { const y = parseInt(j.exp); return isNaN(y) ? null : y; };  // "2+ yrs" -> 2; "not stated" -> null
+// One company under two spellings ("JPMorganChase" on LinkedIn, "JPMorgan Chase & Co." on its own board) counts once.
+const coKey = c => c.toLowerCase().replace(/&\s*co\b|\b(?:india|inc|ltd|limited|pvt|private|llc|corp|corporation|company)\b/g, "").replace(/[^a-z0-9]/g, "");
+const FAR_YEARS = 4;  // pitched at 4+ years: out of reach, hidden unless asked for
+// Posting age in days, from the posting date to today (not to the crawl date: the page may be opened days later).
+const ageDays = p => { const t = Date.parse(p); return isNaN(t) ? null : Math.max(0, Math.floor((Date.now() - t) / 864e5)); };
+const ageText = d => d == null ? "—" : d < 1 ? "today" : d < 14 ? d + "d" : d < 70 ? Math.round(d / 7) + "w" : d < 365 ? Math.round(d / 30.4) + "mo" : Math.round(d / 36.5) / 10 + "y";
+const OLD_DAYS = 180;  // a listing open this long is usually an always-open posting
+const modeOf = l => /remote/i.test(l) ? "remote" : /on-site\/hybrid/i.test(l) ? "" : /hybrid/i.test(l) ? "hybrid" : "";
+const placeOf = j => j.city === "Other India" ? j.location.split(/[,(]/)[0].trim() || j.city : j.city;
+// Marks are keyed by job link. A mark is found by the row's own link, then by a link grouped under the row (the head of a
+// group of requisitions can change between crawls), then, for a repost under a new link, by company + title + location.
+// That last step applies only when the marked link is gone and exactly one live role has that key: several live roles can
+// share a title and city (20 Cisco "Software Engineer" jobs in Bengaluru), and marking one must not mark the others.
 const keyOf = j => [j.company, j.title, j.location].join("|").toLowerCase().replace(/\s+/g, " ").trim();
 const byUrl = Object.fromEntries(DATA.jobs.map(j => [j.url, j]));
+const liveJobs = DATA.jobs.filter(j => j.inLatest);
+const liveUrls = new Set(liveJobs.flatMap(j => [j.url, ...(j.otherLinks || [])]));
+const keyCount = {}; liveJobs.forEach(j => { const k = keyOf(j); keyCount[k] = (keyCount[k] || 0) + 1; });
+const NONE = { status: "Not applied", comment: "" };
 let byKey = {};
-const reindex = () => { byKey = {}; Object.values(marks).forEach(m => { if (m.key) byKey[m.key] = m; }); };
+const reindex = () => { byKey = {}; Object.entries(marks).forEach(([u, m]) => { if (m.key && !liveUrls.has(u)) byKey[m.key] = m; }); };
 reindex();
-const liveKeys = new Set(DATA.jobs.filter(j => j.inLatest).map(keyOf));
-const mark = url => marks[url] || (byUrl[url] && byKey[keyOf(byUrl[url])]) || { status: "Not applied", comment: "" };
+function mark(url) {
+  if (marks[url]) return marks[url];
+  const j = byUrl[url]; if (!j) return NONE;
+  const grouped = (j.otherLinks || []).map(u => marks[u]).find(Boolean);
+  if (grouped) return grouped;
+  const k = keyOf(j);
+  return (j.inLatest && keyCount[k] === 1 && byKey[k]) || NONE;
+}
 
 let tab = "shortlist", sortKey = "score", sortAsc = false, open = new Set();
 
@@ -135,7 +194,7 @@ function renderTabs() {
   const names = { shortlist: "Shortlist", lead: "Leads (pay unverified)", companies: "Company bank" };
   document.getElementById("tabs").innerHTML = Object.keys(names).map(k =>
     `<button class="tab ${k === tab ? "on" : ""}" data-tab="${k}">${names[k]} (${n(k)})</button>`).join("");
-  document.getElementById("filters").querySelectorAll("#city,#pay,#st,#exp,#min,#hide,#sweet,#onlyNew,#showOld").forEach(el =>
+  document.getElementById("filters").querySelectorAll("#city,#pay,#st,#exp,#min,#hide,#sweet,#onlyNew,#showOld,#far,#perCo,#sortSel").forEach(el =>
     (el.closest("label") || el).style.display = tab === "companies" ? "none" : "");
 }
 
@@ -144,73 +203,84 @@ function renderStats() {
   const c = {}; STATUSES.forEach(s => c[s] = 0);
   const marked = Object.values(marks).filter(m => m.status !== "Not applied");
   marked.forEach(m => c[m.status]++);
-  c["Not applied"] = DATA.jobs.filter(j => j.inLatest && mark(j.url).status === "Not applied").length;
-  document.getElementById("stats").innerHTML = STATUSES.map(s => `<div class="stat"><b>${c[s]}</b>${s}</div>`).join("");
+  c["Not applied"] = DATA.jobs.filter(j => j.inLatest && j.kind === "shortlist" && mark(j.url).status === "Not applied").length;
+  document.getElementById("stats").innerHTML = STATUSES.map(s => `<div class="stat"><b>${c[s]}</b>${s === "Not applied" ? "Shortlist to review" : s}</div>`).join("");
 }
 
 function jobRows() {
-  const q = document.getElementById("q").value.toLowerCase(), cityF = document.getElementById("city").value,
-        payF = document.getElementById("pay").value, stF = document.getElementById("st").value,
-        min = +document.getElementById("min").value || 0, expF = document.getElementById("exp").value, hide = document.getElementById("hide").checked,
-        onlyNew = document.getElementById("onlyNew").checked, sweetOnly = document.getElementById("sweet").checked, showOld = document.getElementById("showOld").checked;
-  let rows = DATA.jobs.filter(j => j.kind === tab).filter(j => {
-    const m = mark(j.url);
-    if (!j.inLatest && !showOld && (m.status === "Not applied" || liveKeys.has(keyOf(j)))) return false;  // marked roles stay visible unless a repost replaced them
+  const q = $("q").value.toLowerCase().trim(), cityF = $("city").value, payF = $("pay").value, stF = $("st").value,
+        min = +$("min").value || 0, expF = $("exp").value, hide = $("hide").checked, onlyNew = $("onlyNew").checked,
+        sweetOnly = $("sweet").checked, showOld = $("showOld").checked, far = $("far").checked, perCo = +$("perCo").value || 0;
+  const inTab = DATA.jobs.filter(j => j.kind === tab);
+  let rows = inTab.filter(j => {
+    const m = mark(j.url), yrs = years(j), marked = m.status !== "Not applied";
+    if (!j.inLatest && liveUrls.has(j.url)) return false;  // still open: now listed under another row of the same requisition
+    if (!j.inLatest && !showOld && (!marked || keyCount[keyOf(j)] === 1)) return false;  // marked roles stay visible unless a repost took the mark over
     if (cityF && j.city !== cityF) return false;
     if (payF && j.payConf !== payF) return false;
     if (stF && m.status !== stF) return false;
-    if (hide && ["Applied", "Interviewing", "Offer", "Rejected", "Skipped"].includes(m.status)) return false;
-    if (onlyNew && !j.isNew) return false;
+    if (hide && marked) return false;
+    if (onlyNew && !(j.isNew && j.inLatest)) return false;
     if (sweetOnly && !j.sweet) return false;
     if (j.score < min) return false;
-    const yrs = parseInt(j.exp);  // "2+ yrs" -> 2; "not stated" -> NaN
-    if (expF === "none" && !isNaN(yrs)) return false;
-    if (expF && expF !== "none" && (isNaN(yrs) || yrs > +expF)) return false;
+    if (!far && !marked && yrs != null && yrs >= FAR_YEARS && !(expF && expF !== "none")) return false;  // a role you marked always shows
+    if (expF === "none" && yrs != null) return false;
+    if (expF && expF !== "none" && (yrs == null || yrs > +expF)) return false;
     return !q || [j.company, j.title, j.stack, j.location, j.type, m.comment].join(" ").toLowerCase().includes(q);
   });
   const payRank = { "Posted": 3, "Strong evidence": 2, "Likely": 1, "Unverified": 0 };
-  const val = j => sortKey === "status" ? mark(j.url).status
-                 : sortKey === "exp" ? (isNaN(parseInt(j.exp)) ? 99 : parseInt(j.exp))
+  const date = j => j.posted === "unknown" ? "" : j.posted;  // unknown dates sort as oldest
+  const val = j => sortKey === "status" ? STATUSES.indexOf(mark(j.url).status)
+                 : sortKey === "exp" ? (years(j) ?? 99)
                  : sortKey === "payConf" ? (j.payLpa ?? 0) * 100 + (payRank[j.payConf] ?? -1)  // by amount where one is known, then by confidence
-                 : sortKey === "posted" ? (j.posted === "unknown" ? "" : j.posted)  // unknown dates sort as oldest
-                 : j[sortKey];
-  rows.sort((a, b) => { const x = val(a), y = val(b); return (x > y ? 1 : x < y ? -1 : 0) * (sortAsc ? 1 : -1); });
-  return rows;
+                 : sortKey === "posted" ? date(j)
+                 : typeof j[sortKey] === "string" ? j[sortKey].toLowerCase() : j[sortKey];
+  const cmp = (x, y) => x > y ? 1 : x < y ? -1 : 0;
+  // Ties: higher score, then newer posting, then title, so the order never depends on when a role was first archived.
+  rows.sort((a, b) => cmp(val(a), val(b)) * (sortAsc ? 1 : -1) || b.score - a.score || cmp(date(b), date(a)) || cmp(a.title, b.title));
+  const matched = rows.length;
+  if (perCo) { const n = {}; rows = rows.filter(j => { const k = coKey(j.company); n[k] = (n[k] || 0) + 1; return n[k] <= perCo; }); }
+  const hiddenFar = far ? 0 : inTab.filter(j => j.inLatest && (years(j) ?? 0) >= FAR_YEARS && mark(j.url).status === "Not applied").length;
+  return { rows, matched, total: inTab.filter(j => j.inLatest).length, hiddenFar };
 }
 
 function th(key, label) { return `<th data-sort="${key}" class="${sortKey === key ? "sorted" + (sortAsc ? " asc" : "") : ""}">${label}</th>`; }
 
 function renderJobs() {
-  const rows = jobRows();
+  const { rows, matched, total, hiddenFar } = jobRows();
+  $("count").textContent = `Showing ${rows.length}${rows.length < matched ? ` (best per company, of ${matched} matching)` : ""} of ${total}` + (hiddenFar ? ` · ${hiddenFar} asking 4+ yrs hidden` : "");
   if (!rows.length) return `<div class="empty">No roles match these filters.</div>`;
-  return `<table><thead><tr><th></th>${th("score","Score")}${th("company","Company")}${th("title","Role")}${th("city","Location")}${th("exp","Exp asked")}${th("payConf","Pay")}<th>Stack</th>${th("posted","Posted")}${th("status","Status")}<th>Comments</th><th>Apply</th></tr></thead><tbody>` +
+  return `<table class="jobs"><thead><tr><th></th>${th("score","Score")}${th("company","Company")}${th("title","Role")}${th("city","Location")}${th("exp","Exp asked")}${th("payConf","Pay")}<th class="c-stack">Stack</th>${th("posted","Posted")}${th("status","Status")}<th>Notes</th></tr></thead><tbody>` +
     rows.map(j => {
       const m = mark(j.url), id = encodeURIComponent(j.url), isOpen = open.has(j.url);
       const cls = m.status === "Skipped" || m.status === "Rejected" ? "skipped" : m.status === "Not applied" ? "" : "applied";
-      const conf = j.payConf.split(" ")[0];
+      const conf = esc(j.payConf.split(" ")[0]), age = ageDays(j.posted), mode = modeOf(j.location), yrs = years(j);
+      const payNote = j.pay.replace(/^(Strong|Likely ≥20|Unverified) — /, "");
       return `<tr class="${cls}">
-        <td><button class="toggle" data-open="${id}" title="Details">${isOpen ? "▾" : "▸"}</button></td>
-        <td class="score">${j.score}</td>
-        <td><div class="co">${esc(j.company)}</div><div class="muted">${esc(j.type)}</div></td>
-        <td>${esc(j.title)}${j.sweet ? '<span class="badge b-sweet" title="Asks 0–1 years as its minimum (1+, 1–2, 1–3) and pay is backed by salary data">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">no longer listed · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}</td>
-        <td>${esc(j.city)}<div class="muted">${esc(j.location)}</div></td>
-        <td>${esc(j.exp)}</td>
-        <td><span class="badge b-${conf}">${esc(j.payConf)}</span>${j.payLpa ? `<span class="muted" title="${j.payConf === "Posted" ? "Lowest posted figure" : "Entry-level estimate from the salary data below (total comp); all-level medians count at 60%"}"> ${j.payConf === "Posted" ? "≥" : "~"}${j.payLpa} LPA</span>` : ""}<div class="muted">${esc(j.pay.replace(/^(Strong|Likely ≥20|Unverified) — /, ""))}</div></td>
-        <td>${chips(j.stack)}</td>
-        <td class="muted">${esc(j.posted)}</td>
-        <td><select class="status" data-url="${id}">${STATUSES.map(s => `<option ${s === m.status ? "selected" : ""}>${s}</option>`).join("")}</select>
+        <td class="c-tog"><button class="toggle" data-open="${id}" title="Details: pay evidence, experience text, score breakdown">${isOpen ? "▾" : "▸"}</button></td>
+        <td class="score c-score" title="${esc(j.breakdown)}">${j.score}</td>
+        <td class="c-co"><div class="co">${esc(j.company)}</div><div class="muted clip" title="${esc(j.type)}">${esc(j.type)}</div></td>
+        <td class="c-role"><a class="role" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Open the posting">${esc(j.title)}</a>${j.sweet ? '<span class="badge b-sweet" title="Asks 0–1 years as its minimum (1+, 1–2, 1–3) and pay is backed by salary data">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">no longer listed · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}${j.source.startsWith("LinkedIn") ? '<span class="muted"> · via LinkedIn</span>' : ""}</td>
+        <td class="c-loc" title="${esc(j.location)}">${esc(placeOf(j))}${mode ? `<span class="muted"> · ${mode}</span>` : ""}</td>
+        <td class="c-exp nowrap${yrs != null && yrs >= FAR_YEARS ? " old" : ""}" title="${esc(j.expSnippet)}">${esc(j.exp)}</td>
+        <td class="c-pay nowrap" title="${esc(payNote)}"><span class="badge b-${conf}" style="margin-left:0">${conf}</span>${j.payLpa ? ` ${j.payConf === "Posted" ? "≥" : "~"}${j.payLpa} LPA` : ""}</td>
+        <td class="c-stack">${chips(j.stack, "", 4)}</td>
+        <td class="c-age muted nowrap${age != null && age > OLD_DAYS ? " old" : ""}" title="${age != null && age > OLD_DAYS ? "Listed since " + esc(j.posted) + ": probably an always-open posting" : "Posted " + esc(j.posted)}">${ageText(age)}</td>
+        <td class="c-status"><select class="status" data-url="${id}">${STATUSES.map(s => `<option ${s === m.status ? "selected" : ""}>${s}</option>`).join("")}</select>
             ${m.appliedOn ? `<div class="muted">applied ${esc(m.appliedOn)}</div>` : ""}
             ${!marks[j.url] && m.status !== "Not applied" ? '<div class="muted" title="Same company, title and city as a role you marked earlier">carried over from earlier listing</div>' : ""}</td>
-        <td><textarea data-url="${id}" placeholder="Referral, recruiter, notes…">${esc(m.comment)}</textarea><div class="saved" data-saved="${id}"></div></td>
-        <td><a href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>${j.source.startsWith("LinkedIn") ? '<div class="muted">via LinkedIn</div>' : ""}</td>
-      </tr>` + (isOpen ? `<tr class="detail"><td></td><td colspan="11"><div class="detail-grid">
+        <td class="c-notes"><textarea data-url="${id}" placeholder="Referral, recruiter, notes…">${esc(m.comment)}</textarea><div class="saved" data-saved="${id}"></div></td>
+      </tr>` + (isOpen ? `<tr class="detail"><td></td><td colspan="10"><div class="detail-grid">
         <div>Company</div><div>${esc(j.type)}</div>
+        <div>Location</div><div>${esc(j.location)}</div>
         <div>Pay evidence</div><div>${esc(j.pay)}</div>
+        <div>Stack</div><div>${chips(j.stack) || "none matched"}</div>
         <div>Gaps vs profile</div><div>${chips(j.gaps, "gap") || "none obvious"}</div>
         <div>Experience text</div><div>${esc(j.expSnippet) || "not stated"}</div>
         <div>Score breakdown</div><div>${esc(j.breakdown)}</div>
-        <div>Source</div><div>${esc(j.source)}</div>
-        ${j.otherLinks.length ? `<div>Other reqs</div><div>${j.otherLinks.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">req ${i + 2}</a>`).join(" · ")}</div>` : ""}
+        <div>Posted</div><div>${esc(j.posted)}${j.listed ? " · still open: " + esc(j.listed) : ""}</div>
+        <div>Source</div><div>${esc(j.source)} · <a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">open posting ↗</a></div>
+        ${j.otherLinks.length ? `<div>Other reqs</div><div>${j.otherLinks.map((u, i) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">req ${i + 2}</a>`).join(" · ")}</div>` : ""}
       </div></td></tr>` : "");
     }).join("") + `</tbody></table>`;
 }
@@ -237,6 +307,7 @@ function renderCompanies() {
 
 function render() {
   renderTabs(); renderStats();
+  if ([...$("sortSel").options].some(o => o.value === sortKey)) $("sortSel").value = sortKey;
   document.getElementById("table").innerHTML = tab === "companies" ? renderCompanies() : renderJobs();
 }
 
@@ -244,12 +315,34 @@ function render() {
 document.getElementById("tabs").addEventListener("click", e => {
   const t = e.target.closest("[data-tab]"); if (!t) return;
   tab = t.dataset.tab; sortKey = tab === "companies" ? "fitting_today" : "score"; sortAsc = false;
-  history.replaceState(null, "", "#" + tab); render();
+  history.replaceState(null, "", "#" + tab); saveView(); render();
 });
-document.getElementById("filters").addEventListener("input", e => { if (e.target.id !== "importFile") render(); });
+// The view (filters, sort, tab) is remembered in this browser; the search text is not, so a stale search can't hide roles later.
+const VKEY = "jobsearch.view.v1", FIELDS = ["city", "pay", "st", "exp", "min", "hide", "sweet", "onlyNew", "showOld", "far", "perCo"];
+const ASC_FIRST = ["company", "title", "city", "status", "covered_by", "exp"];
+const fieldVal = el => el.type === "checkbox" ? el.checked : el.value;
+const DEFAULTS = Object.fromEntries(FIELDS.map(id => [id, fieldVal($(id))]));
+function saveView() {
+  const v = { tab }; if (tab !== "companies") Object.assign(v, { sortKey, sortAsc });
+  FIELDS.forEach(id => v[id] = fieldVal($(id)));
+  save(VKEY, { ...load(VKEY), ...v });
+  $("reset").hidden = !(FIELDS.some(id => fieldVal($(id)) !== DEFAULTS[id]) || $("q").value);
+}
+let searchTimer;
+document.getElementById("filters").addEventListener("input", e => {
+  const id = e.target.id; if (id === "importFile") return;
+  if (id === "sortSel") { sortKey = e.target.value; sortAsc = ASC_FIRST.includes(sortKey); }
+  saveView();
+  clearTimeout(searchTimer);
+  if (id === "q") searchTimer = setTimeout(render, 150); else render();  // typing: don't rebuild the table on every key
+});
+$("reset").addEventListener("click", () => {
+  FIELDS.forEach(id => { const el = $(id); el.type === "checkbox" ? el.checked = DEFAULTS[id] : el.value = DEFAULTS[id]; });
+  $("q").value = ""; saveView(); render();
+});
 document.getElementById("table").addEventListener("click", e => {
   const h = e.target.closest("th[data-sort]");
-  if (h) { const k = h.dataset.sort; sortAsc = sortKey === k ? !sortAsc : ["company","title","city","status","covered_by","exp"].includes(k); sortKey = k; render(); return; }
+  if (h) { const k = h.dataset.sort; sortAsc = sortKey === k ? !sortAsc : ASC_FIRST.includes(k); sortKey = k; saveView(); render(); return; }
   const o = e.target.closest("[data-open]");
   if (o) { const u = decodeURIComponent(o.dataset.open); open.has(u) ? open.delete(u) : open.add(u); render(); }
 });
@@ -277,7 +370,9 @@ document.getElementById("importFile").addEventListener("change", async e => {
   const f = e.target.files[0]; if (!f) return;
   try {
     const d = JSON.parse(await f.text());
-    marks = { ...marks, ...(d.marks || {}) }; notes = { ...notes, ...(d.companyNotes || {}) };
+    // per role, the more recently updated mark wins: importing an old backup must not undo newer marks made here
+    Object.entries(d.marks || {}).forEach(([u, m]) => { if (!marks[u] || (m.updated || "") >= (marks[u].updated || "")) marks[u] = m; });
+    notes = { ...notes, ...(d.companyNotes || {}) };
     save(KEY, marks); save(CKEY, notes); reindex(); render();
     alert(`Imported ${Object.keys(d.marks || {}).length} job marks and ${Object.keys(d.companyNotes || {}).length} company notes.`);
   } catch { alert("That file isn't a marks export."); }
@@ -291,8 +386,15 @@ document.getElementById("sub").innerHTML = storageOk
   : `Crawl of ${esc(DATA.generated)} · <b style="color:var(--bad)">this browser is blocking storage here, so marks will not survive a reload. Open the file directly in Chrome/Safari, or Export before closing.</b>`;
 [...new Set(DATA.jobs.map(j => j.city))].sort().forEach(c => document.getElementById("city").add(new Option(c, c)));
 STATUSES.forEach(s => document.getElementById("st").add(new Option(s, s)));
-if (["shortlist", "lead", "companies"].includes(location.hash.slice(1))) {  // link straight to a tab
-  tab = location.hash.slice(1); if (tab === "companies") sortKey = "fitting_today";
+{
+  const v = load(VKEY), tabs = ["shortlist", "lead", "companies"];
+  FIELDS.forEach(id => { const el = $(id); if (typeof v[id] !== typeof DEFAULTS[id]) return;
+    if (el.type === "checkbox") el.checked = v[id]; else if (el.tagName !== "SELECT" || [...el.options].some(o => o.value === v[id])) el.value = v[id]; });
+  if (tabs.includes(v.tab)) tab = v.tab;
+  if (tabs.includes(location.hash.slice(1))) tab = location.hash.slice(1);  // a link straight to a tab wins
+  if (tab === "companies") sortKey = "fitting_today";
+  else if (["score", "company", "title", "city", "exp", "payConf", "posted", "status"].includes(v.sortKey)) { sortKey = v.sortKey; sortAsc = !!v.sortAsc; }
+  saveView();
 }
 render();
 </script>

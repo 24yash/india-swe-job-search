@@ -280,11 +280,12 @@ check("sitemap page_data: jobs read from __NEXT_DATA__; closed and US roles drop
 got = list(sitemap.fetch({k: v for k, v in jc.items() if k != "page_data"} | {"name": "Joveo without page_data"}, crawl))
 check("sitemap: without page_data such pages yield nothing (no JobPosting markup), as before", got == [], [j.title for j in got])
 # sitemap page_data + cache_pages: cached jobs are read again after PAGE_DATA_RECHECK_DAYS (a job that turned CLOSED leaves)
-from datetime import date, timedelta  # noqa: E402
+from datetime import datetime, timedelta, timezone  # noqa: E402
+utc_today = datetime.now(timezone.utc).date()  # the reader stamps UTC days; the local day differs from 00:00 to 05:30 IST
 cache_file = sitemap.cache_path(crawl, jc)
 cached = json.loads(cache_file.read_text())
 check("sitemap page_data: cached summaries carry the day they were read",
-      all(s.get("read") == date.today().isoformat() for v in cached.values() if isinstance(v, list) for s in v), cached)
+      all(s.get("read") == utc_today.isoformat() for v in cached.values() if isinstance(v, list) for s in v), cached)
 india_url = next(u for u in cached if "01a04826" in u)
 reads = []
 
@@ -297,7 +298,7 @@ def counting_get(url, **kw):
 crawl.SESSION = SimpleNamespace(get=counting_get, headers={"User-Agent": "test"})
 list(sitemap.fetch(jc, crawl))
 check("sitemap page_data: a fresh cache entry is not read again", not any("/job/" in u for u in reads), reads)
-old_day = (date.today() - timedelta(days=sitemap.PAGE_DATA_RECHECK_DAYS)).isoformat()
+old_day = (utc_today - timedelta(days=sitemap.PAGE_DATA_RECHECK_DAYS)).isoformat()
 cached[india_url] = [dict(s, read=old_day) for s in cached[india_url]]
 cache_file.write_text(json.dumps(cached))
 jv_pages["/job/01a04826"] = fx("joveo_job_india.html").replace('"status": "OPEN"', '"status": "CLOSED"')
