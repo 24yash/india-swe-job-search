@@ -11706,6 +11706,335 @@
    "quality": 9,
    "pay": "below",
    "pay_note": "AmbitionBox SE 4.3-5.6 LPA (checked 4 Dec 2026)"
+  },
+  {
+   "name": "Deutsche Telekom Digital Labs",
+   "type": "Global telecom (Germany) India digital/product centre (Gurgaon)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi Deutsche Telekom (parent) India SE median TC 22.5 LPA, overall 30.5 LPA; no DTDL-only page; AmbitionBox DTDL SE 8.3-25 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Potpie AI",
+   "type": "AI dev-tools startup (Bengaluru/US, $2.2M pre-seed 2026, 1-10 people)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Wellfound posting Founding Engineer (Backend) 8-12 LPA + 0-0.5% equity; no Levels.fyi/AmbitionBox data (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Araizona Simplesphere Global Pvt Ltd",
+   "type": "Unknown small company (Pune), no web presence found",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found on Levels.fyi, AmbitionBox or web (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Foundrings LLP",
+   "type": "Unknown small LLP (Chennai), no web presence found",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Neolytix",
+   "type": "US healthcare RCM/practice-management services firm (Gurugram)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "AmbitionBox Software Developer 5.4-6.9 LPA from 1 salary (low confidence); no Levels.fyi data (checked 7 Dec 2026)"
+  },
+  {
+   "name": "SANeForce",
+   "type": "Pharma CRM/sales-force-automation software SME (Chennai)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Software Developer 2-7.5 LPA, 100+ salaries (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Star Software",
+   "type": "Small software firm (Bhopal)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No SWE salary figures; AmbitionBox has only 2 reviews (checked 7 Dec 2026)"
+  },
+  {
+   "name": "NAV India",
+   "type": "Fund-administration firm (NAV Fund Services) India tech centre (Jaipur)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox NAV SE 7.2-9.2 LPA (1 salary), Senior SE 13.3-20 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "BT Group",
+   "type": "Global telecom (UK) India tech centre (Bengaluru)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi India Associate SE median TC 8.5 LPA, SE 18.1 LPA (overall 21.7 LPA driven by senior levels) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "super.money",
+   "type": "Fintech/UPI app from Flipkart group (Bengaluru)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 30.7 LPA, no level split (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Kipplo",
+   "type": "Unknown startup (Bengaluru), no web presence found",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Brudite Private Limited",
+   "type": "Small IT services/consulting firm (Jaipur)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox engineering 1-4 yrs 6.2-14 LPA, Software Developer est. 5.4-6.9 LPA (15 salaries total) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "WSP in India",
+   "type": "Global engineering consultancy (Canada) India office",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 6.5-17 LPA (7 salaries), Software Developer 0-3 yrs 6.9-10 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Baazi Games",
+   "type": "Real-money gaming company (Delhi)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 23.9 LPA, no level split (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Primetrace",
+   "type": "Startup (Bengaluru), stage unknown",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No engineering pay data; AmbitionBox figures are non-tech roles only (checked 7 Dec 2026)"
+  },
+  {
+   "name": "AVEVA",
+   "type": "Global industrial software company (UK, Schneider Electric) India R&D",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi India SE I median TC 15.7 LPA, overall 15.9 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "CogniTensor",
+   "type": "Data/AI analytics startup (Noida, Techstars-backed)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No SWE figure; AmbitionBox salary rating 2.2/5, fresher Data Analyst 3.9 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Alphafoundry LLP",
+   "type": "Unknown quant/trading LLP (Faridabad)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "GalaxEye",
+   "type": "Space-tech SAR satellite startup (Bengaluru)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "AmbitionBox only 1-salary samples for non-software roles; no SWE data (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Bajaj Broking",
+   "type": "Stockbroking arm of Bajaj Finserv (Bajaj Financial Securities)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox listing Bajaj Financial Securities Senior SE 6-8 LPA; parent Bajaj Finserv SE 4.6-14 LPA (200+ salaries) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Toppan Merrill",
+   "type": "US financial-printing/compliance software firm India tech centre (Chennai)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox estimates mostly under 15 LPA, ~11.6-14.8 LPA at 10 yrs; no SWE-specific page (checked 7 Dec 2026)"
+  },
+  {
+   "name": "NetSfere",
+   "type": "Enterprise secure-messaging company (US) India office",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "IQWorks",
+   "type": "Unknown company (New Delhi)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Upcar.ai",
+   "type": "Unknown startup (Hyderabad)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Cognition",
+   "type": "US AI lab (Devin/Windsurf), India mostly partner/sales roles",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No India SWE pay data on Levels.fyi or elsewhere (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Commotion",
+   "type": "Enterprise AI/voice-agent platform (probably Tata Communications' Commotion), Mumbai",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No salary data for Commotion or Tata Communications on Levels.fyi (checked 7 Dec 2026)"
+  },
+  {
+   "name": "IDEMIA",
+   "type": "Global identity/biometrics company (France) India R&D (Noida)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 3-12 LPA for 1-4 yrs (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Learning Routes",
+   "type": "Sales-led edtech/online-courses company",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No SWE figure; AmbitionBox reviews mostly BD/sales roles, Bengaluru salary rating 2.0/5 (checked 7 Dec 2026)"
+  },
+  {
+   "name": "GoGHL.ai",
+   "type": "Unknown small company (Udaipur), possibly agency",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "TAC Security",
+   "type": "Cybersecurity/vulnerability-management company (Delhi/Mohali)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE est. 7.2-9.2 LPA, Product Engineer 6-8 LPA (2-4 yrs) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Home Credit India",
+   "type": "Consumer-finance NBFC (Home Credit group) tech centre (Gurugram)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No SWE salary figures found; AmbitionBox SDE page locked (checked 7 Dec 2026)"
+  },
+  {
+   "name": "ZENNER India",
+   "type": "German smart-metering/IoT company India unit (Faridabad)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company-specific salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Cascovia",
+   "type": "Unknown company (Pune)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Bravura Solutions",
+   "type": "Wealth/fund-admin software company (Australia) India dev centre (Gurgaon)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 5.4-15 LPA (43 salaries), Senior SE 8.5-18 LPA (83 salaries) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Execo",
+   "type": "Unknown company (Noida)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Quorum Software",
+   "type": "Energy-industry software company (US) India centre (Pune)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India overall median TC 32.2 LPA, no level split (checked 7 Dec 2026)"
+  },
+  {
+   "name": "KLIP",
+   "type": "Unknown startup (Mumbai)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No company or salary data found (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Accrete",
+   "type": "Enterprise AI company (US) India office (Mumbai)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 7-22 LPA (4 salaries), Software Developer 12-16.8 LPA (10 salaries) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "AIRLINQ",
+   "type": "IoT/telecom connectivity software company (Gurgaon)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 3-10.7 LPA for 1-5 yrs (36 salaries) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Litmus7",
+   "type": "Retail-tech IT consulting/services firm (Kochi)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox SE 4.6-10 LPA (32 salaries), Senior SE 7.8-22 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "L7Commerce",
+   "type": "Probably Litmus7's commerce arm (same JD, Kochi); link not confirmed",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No L7Commerce data; if it is Litmus7, AmbitionBox SE 4.6-10 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Leucine - AI for Pharma",
+   "type": "Pharma manufacturing-compliance SaaS startup (Bengaluru/US)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Wellfound posting Full-Stack SE (2 yrs) 8-15 LPA; AmbitionBox SE 13.5-17.3 LPA (2 salaries) (checked 7 Dec 2026)"
+  },
+  {
+   "name": "FDE Times",
+   "type": "Unidentified, possibly an FDE job board/aggregator",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "Could not identify the company; no salary data (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Huron",
+   "type": "US consulting firm (Huron Consulting Group) India delivery centre (Bengaluru)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi India SE median TC 7.6 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "THG Ingenuity",
+   "type": "E-commerce tech arm of THG (UK)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India (THG) Software Engineer median TC 27.9 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Stryker",
+   "type": "Medical technology (US) India R&D",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi India Software Engineer median TC 14.8 LPA, Senior 29.8 LPA, overall 20.7 LPA (checked 7 Dec 2026)"
+  },
+  {
+   "name": "izmo ltd",
+   "type": "Automotive e-retail software (Bengaluru)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi has no SWE data (checked 7 Dec 2026)"
   }
  ],
  "services_and_staffing": [
@@ -11916,7 +12245,17 @@
   "CodeVyasa",
   "T&M Services Consulting Pvt Ltd",
   "TOCUMULUS",
-  "Blue Spire Inc"
+  "Blue Spire Inc",
+  "MyNextHire Middleware Test Company",
+  "Career Path HR Solution",
+  "Saaki Argus and Averil Consulting",
+  "Recruitable",
+  "HONHR",
+  "Infinite Computer Solutions",
+  "Bold Business",
+  "Zepcruit",
+  "Talent et au-dela",
+  "TekWissen India"
  ],
  "staffing_keywords": [
   "Recruitment",
