@@ -44,6 +44,7 @@ GreyOrange,Indian product,likely,"Levels.fyi India SE overall median TC 35.3 LPA
 Guidewire Software,Insurance software product,likely,"India Software Engineer 22.2 LPA; median 26.2 (levels.fyi, Nov 2026)",own job board + LinkedIn company sweep,12,4,0,2026-12-13,hiring now
 IMC Trading,Global HFT/market maker (Mumbai),likely,"Tier judgement: Indian HFT firms report entry pay far above 20 LPA (Business Today, Sep 2025); no reliable per-level data",own job board,5,4,0,2026-12-13,hiring now
 NVIDIA,Global product MNC,likely,Top-tier bands,own job board + LinkedIn company sweep,13,4,0,2026-12-13,hiring now
+PayPal,Global payments MNC,likely,Payments MNC,own job board + LinkedIn company sweep,4,4,0,2026-12-13,hiring now
 PayU,Payments,likely,"Software Engineer median TC 23.0 LPA; Associate 12.9 below (levels.fyi India, checked 10 Nov 2026)",own job board,5,4,0,2026-12-13,hiring now
 Rippling,Late-stage HR SaaS,likely,Levels.fyi India L5 45.5 LPA median TC,own job board,4,4,0,2026-12-13,hiring now
 Safe Security,Cyber-risk SaaS,likely,"India SE median TC 31.5 LPA (levels.fyi, Nov 2026)",own job board,14,4,0,2026-12-13,hiring now
@@ -65,7 +66,6 @@ Micron Technology,Semiconductor MNC,likely,"India E1 13.9 (yoe 1), E2 24.1 LPA (
 NetApp,Storage/infra product,likely,"Levels.fyi India MTS I 22.7, MTS II 31.0 LPA",own job board,16,3,0,2026-12-13,hiring now
 Neuron7.ai,Nexus-backed startup (ISJB),likely,Levels.fyi India overall median TC 46.4 LPA (all levels),own job board,14,3,0,2026-12-13,hiring now
 NK Securities Research,HFT firm,likely,HFT bands,own job board,3,3,0,2026-12-13,hiring now
-PayPal,Global payments MNC,likely,Payments MNC,own job board + LinkedIn company sweep,3,3,0,2026-12-13,hiring now
 Postman,Late-stage devtools,likely,Levels.fyi India IC1 29.1 LPA median TC,own job board,3,3,0,2026-12-13,hiring now
 Rubrik,Public data-security product,likely,Levels.fyi India L3 68.9 LPA median TC,own job board,4,3,0,2026-12-13,hiring now
 Visa,Global payments MNC,likely,Payments MNC,own job board + LinkedIn company sweep,3,3,0,2026-12-13,hiring now
@@ -102,6 +102,7 @@ WinZO,Indian product,likely,Levels.fyi India SE overall median TC 47.4 LPA (no l
 ABC Fitness,,likely,"Levels.fyi India overall median TC 30.2 LPA, no level split (checked 4 Dec 2026)",own job board + LinkedIn company sweep,1,1,0,2026-12-13,hiring now
 Amazon Web Services (AWS),Global product MNC,likely,Levels.fyi L4 median TC 29.7 LPA,LinkedIn generic search only,1,1,0,2026-12-13,hiring now
 Angel One,Broking fintech (listed),likely,"India SDE 1 23.1, SDE 2 35.8 LPA; median 39.4 (levels.fyi, Nov 2026)",own job board,4,1,0,2026-12-13,hiring now
+apna Advantage,"Unit of apna.co, jobs/professional-network startup (Bengaluru)",likely,"Levels.fyi India SE median TC 47.1 LPA for parent apna, no level split (checked 13 Dec 2026)",LinkedIn generic search only,1,1,0,2026-12-13,hiring now
 Arcana,SaaS,likely,Levels.fyi Arcana Backend SE India median TC 54.9 LPA (top 64.5 LPA); AmbitionBox SE 49.4–54.6 LPA (1 salary). No per-level split but whole range far above 20 LPA (checked 21 Nov 2026),LinkedIn generic search only,1,1,0,2026-12-13,hiring now
 Aryaka,Nexus-backed startup (ISJB),likely,"Levels.fyi India SE overall median TC 31.5 LPA (base 29.7); overall-only, >= 30 counts as likely (checked 10 Nov 2026)",own job board,2,1,0,2026-12-13,hiring now
 Atlan,Late-stage data SaaS,likely,Well-funded,own job board,5,1,0,2026-12-13,hiring now
@@ -109,6 +110,7 @@ Baazi Games,Real-money gaming company (Delhi),likely,"Levels.fyi India overall m
 BCG,moreThanFAANGM (product companies list),likely,"India L1 17.2 (below), L2 28.6 LPA; median 28.3 (levels.fyi, Nov 2026)",own job board,1,1,0,2026-12-13,hiring now
 Blue Yonder,Supply-chain software MNC (Panasonic),likely,"Levels.fyi India SE1 15.4, SE2 20.9 LPA median TC (checked 4 Dec 2026)",LinkedIn company sweep,1,1,0,2026-12-13,hiring now
 Booking Holdings,Global travel tech,likely,Global product co,LinkedIn company sweep,4,1,0,2026-12-13,hiring now
+Bright Money,Consumer fintech startup (Bengaluru),likely,"Levels.fyi India SE median TC 22.9 LPA, no level split (checked 13 Dec 2026)",LinkedIn generic search only,1,1,0,2026-12-13,hiring now
 Cadence Design Systems,EDA software MNC,likely,"India SE I 16.6 (below), SE II 21.2 LPA; median 33.9 (levels.fyi, Nov 2026)",own job board,8,1,0,2026-12-13,hiring now
 Caterpillar,Global product,likely,"Levels.fyi India Grade 22 median TC 20.9 LPA (just above), Grade 23 36.9; Grade 21 16.0 below the bar (checked 10 Nov 2026)",own job board + LinkedIn company sweep,11,1,0,2026-12-13,hiring now
 Cigna,Global product,likely,"Evernorth (Cigna's India tech arm) overall median TC 33.7 LPA (levels.fyi India, checked 11 Nov 2026)",own job board,4,1,0,2026-12-13,hiring now
@@ -209,7 +211,6 @@ NetSfere,Enterprise secure-messaging company (US) India office,unclear,No salary
 Rocket India,,unclear,"assumed Rocket Software India: levels.fyi SE II ~18.9 LPA TC; AmbitionBox Rocket Software SE II 12-23.1 LPA for 2-6 yrs (50+ salaries) - range crosses 20, company identity not confirmed (checked 29 Nov 2026)",LinkedIn generic search only,4,0,3,never (so far),pay unverified — check levels.fyi
 The Citco Group Limited,Discovered via LinkedIn — add to tiers.json,unclear,"AmbitionBox Software Developer 18.0-20.9 LPA, SWE 19.9-25.5 (1 salary): borderline (checked 4 Dec 2026)",own job board,3,0,3,never (so far),pay unverified — check levels.fyi
 The ePlane Company,,unclear,"small startup, not checked in depth; no pay data found (Nov 2026)",own job board,24,0,3,never (so far),pay unverified — check levels.fyi
-Thermo Fisher Scientific,,unclear,,own job board,9,0,3,never (so far),pay unverified — check levels.fyi
 Unisys,moreThanFAANGM (product companies list),unclear,not yet checked,own job board,7,0,3,never (so far),pay unverified — check levels.fyi
 WisdomAI,,unclear,no levels.fyi company page (Nov 2026),own job board,10,0,3,never (so far),pay unverified — check levels.fyi
 Akku,Discovered via LinkedIn — add to tiers.json,unclear,no salary data found (checked 4 Dec 2026),own job board,2,0,2,never (so far),pay unverified — check levels.fyi
@@ -231,6 +232,7 @@ IQWorks,Unknown company (New Delhi),unclear,No company or salary data found (che
 ISA,,unclear,"ISA = Information Systems Associates (Air Arabia's tech arm, Pune); Data Analytics Engineer I posting 6–11 LPA; SE pay not disclosed, no AmbitionBox page; leans below (checked 21 Nov 2026)",LinkedIn generic search only,2,0,2,never (so far),pay unverified — check levels.fyi
 isolved,,unclear,levels.fyi India SE page has no salary figures (Nov 2026),own job board,2,0,2,never (so far),pay unverified — check levels.fyi
 Keel,,unclear,"No India data; Himalayas estimate for keel.xyz remote SE EUR 90–130k worldwide, identity unconfirmed (checked 21 Nov 2026)",LinkedIn generic search only,2,0,2,never (so far),pay unverified — check levels.fyi
+Learning Routes,Sales-led edtech/online-courses company,unclear,"No SWE figure; AmbitionBox reviews mostly BD/sales roles, Bengaluru salary rating 2.0/5 (checked 7 Dec 2026)",LinkedIn generic search only,2,0,2,never (so far),pay unverified — check levels.fyi
 Liquidity Services,Discovered via LinkedIn — add to tiers.json,unclear,Levels.fyi has US data only (checked 4 Dec 2026),own job board,2,0,2,never (so far),pay unverified — check levels.fyi
 Loylogic,,unclear,"small startup, not checked in depth; no pay data found (Nov 2026)",own job board,2,0,2,never (so far),pay unverified — check levels.fyi
 Mobility Global,,unclear,"small startup, not checked in depth; no pay data found (Nov 2026)",own job board,3,0,2,never (so far),pay unverified — check levels.fyi
@@ -259,6 +261,7 @@ Aarushi Infotech,Small IT firm (not confirmed),unclear,no company or pay data fo
 Aatmunn,Frontline-worker SaaS startup (General Catalyst-backed),unclear,checked 20 Nov 2026: no salary data found,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Abbott,,unclear,levels.fyi no India data; AmbitionBox Software Engineer ₹15.6-26 LPA for 1-7 yrs (30 salaries) but Bengaluru ₹8.5-16.4 LPA (5 salaries); Indeed ~₹11.5 LPA - range crosses 20 (checked 29 Nov 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Acquarius Capstorm Limited,,unclear,"Kochi-based maker of Resonate CX; postings show no pay, no AmbitionBox/Levels.fyi data (checked 21 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
+Adept Global,Small IT services firm (Ahmedabad); possibly recruitment/staffing,unclear,"No Levels.fyi page; AmbitionBox has 15 salaries, contradictory estimates, top role HR Consultant (checked 13 Dec 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Adrta Technologies Private Limited,,unclear,"Life-sciences compliance SaaS (Zentixs Suite, per Village profile); no levels.fyi/AmbitionBox/Glassdoor salary page found (checked 29 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Aftershoot,,unclear,no levels.fyi company page (Nov 2026),own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 AI Accountant,,unclear,Bengaluru startup founded 2024; no levels.fyi/AmbitionBox data; its Workable posts show no pay (checked 29 Nov 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -284,7 +287,6 @@ Beghou,,unclear,no levels.fyi company page (beghou-consulting) (Nov 2026),own jo
 Boardapp,,unclear,No pay data; only a Weekday listing and a LinkedIn page (software development) found (checked 21 Nov 2026),LinkedIn generic search only,2,0,1,never (so far),pay unverified — check levels.fyi
 Brevo,European marketing-automation SaaS (private),unclear,"Levels.fyi India overall median TC 27.9 LPA, no level split: borderline (checked 4 Dec 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Bridgestone Americas,,unclear,"AmbitionBox Bridgestone SE 9.5–23 LPA (3–6 yrs, 13 salaries), Software Developer 12.4–23.6 LPA (3 salaries), Java Developer 2.1–8 LPA — crosses 20; leans below (checked 21 Nov 2026)",LinkedIn generic search only,5,0,1,never (so far),pay unverified — check levels.fyi
-Bright Money,Discovered via LinkedIn — add to tiers.json,unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Cascovia,Unknown company (Pune),unclear,No company or salary data found (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 CleanStart,,unclear,"small startup, not checked in depth; no pay data found (Nov 2026)",own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 CLO Virtual Fashion,,unclear,"small startup, not checked in depth; no pay data found (Nov 2026)",own job board,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -320,13 +322,13 @@ GHX India,,unclear,"checked 20 Nov 2026: no Levels.fyi India data; AmbitionBox h
 Gnani.ai,AI startup,unclear,Bands vary,own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 GoGHL.ai,"Unknown small company (Udaipur), possibly agency",unclear,No company or salary data found (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 graph ai,Bessemer-backed startup (ISJB),unclear,"Hyderabad/California pharmacovigilance AI startup, $3M Bessemer seed (Inc42, 2026); no salary on its Full-stack Developer listing or elsewhere (checked 29 Nov 2026)",own job board,2,0,1,never (so far),pay unverified — check levels.fyi
-HARMAN India,Discovered via LinkedIn — add to tiers.json,unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Heads Up For Tails,,unclear,AmbitionBox has 770 salaries but none for software/dev roles (retail/sales only) (checked 21 Nov 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 HireFlexperts,"Unknown, possibly a recruiter (not confirmed)",unclear,no company or pay data found (checked 4 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Home Credit India,Consumer-finance NBFC (Home Credit group) tech centre (Gurugram),unclear,No SWE salary figures found; AmbitionBox SDE page locked (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 IBEE Solutions,,unclear,no Levels.fyi data; AmbitionBox match unconfirmed (checked 4 Dec 2026),own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 Impact Analytics,moreThanFAANGM (product companies list),unclear,not yet checked,own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 Interview Kickstart,Blume-backed startup (ISJB),unclear,"borderline: overall 20.5; overall-only 20-30 stays unclear (levels.fyi India, checked 11 Nov 2026)",own job board,9,0,1,never (so far),pay unverified — check levels.fyi
+Invesco,Global product,unclear,not yet checked,own job board + LinkedIn company sweep,1,0,1,never (so far),pay unverified — check levels.fyi
 "InvoiceCloud, Inc.",,unclear,no levels.fyi India data (checked 11 Nov 2026),own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 IOURING Private limited,,unclear,Chennai capital-markets fintech; no salary data on AmbitionBox/Levels.fyi (checked 21 Nov 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 izmo ltd,Automotive e-retail software (Bengaluru),unclear,Levels.fyi has no SWE data (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -337,7 +339,6 @@ Kinaxis,,unclear,"borderline: overall 23.8; overall-only 20-30 stays unclear (le
 Kipplo,"Unknown startup (Bengaluru), no web presence found",unclear,No company or salary data found (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 KLIP,Unknown startup (Mumbai),unclear,No company or salary data found (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 L7Commerce,"Probably Litmus7's commerce arm (same JD, Kochi); link not confirmed",unclear,"No L7Commerce data; if it is Litmus7, AmbitionBox SE 4.6-10 LPA (checked 7 Dec 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
-Learning Routes,Sales-led edtech/online-courses company,unclear,"No SWE figure; AmbitionBox reviews mostly BD/sales roles, Bengaluru salary rating 2.0/5 (checked 7 Dec 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Licious,D2C,unclear,Bands vary,own job board,3,0,1,never (so far),pay unverified — check levels.fyi
 Log 9 Materials,Peak XV-backed startup (ISJB),unclear,no levels.fyi India data (checked 11 Nov 2026),own job board,3,0,1,never (so far),pay unverified — check levels.fyi
 "Logile, Inc.",,unclear,no levels.fyi India data (checked 11 Nov 2026),own job board,2,0,1,never (so far),pay unverified — check levels.fyi
@@ -357,7 +358,6 @@ Navera Ventures Pvt. Ltd.,Discovered via LinkedIn — add to tiers.json,unclear,
 Neolytix,US healthcare RCM/practice-management services firm (Gurugram),unclear,AmbitionBox Software Developer 5.4-6.9 LPA from 1 salary (low confidence); no Levels.fyi data (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Network Solutions,,unclear,"No SE-specific figure; AmbitionBox Network Solutions company-wide 1-2 yrs 3.8-4.8 LPA (72 responses), mostly support roles. Leans below (checked 21 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Newme,Accel-backed startup (ISJB),unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
-Nordson Corporation,Discovered via LinkedIn — add to tiers.json,unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Northern Trust,Bank tech centre,unclear,Bands vary,own job board,2,0,1,never (so far),pay unverified — check levels.fyi
 NRG Foods Pvt.Ltd.,,unclear,"Food company, not a tech employer; no salary data for its Jr Software Developer role. Very likely below (not searched separately) (checked 21 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Nudge,,unclear,"No Nudge-specific SDE pay on Levels.fyi, AmbitionBox or Glassdoor (checked 21 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -401,7 +401,7 @@ Sprinto,Compliance SaaS,unclear,Bands vary,LinkedIn generic search only,1,0,1,ne
 Stable Money,Indian fintech,unclear,No levels.fyi India data; AmbitionBox Software & QA dept estimates conflict (2 yrs 31.5–40.2 LPA vs 3 yrs 11.7–15 LPA); Software Developer 9.1–11.6 LPA (1 salary) (checked 21 Nov 2026),own job board,16,0,1,never (so far),pay unverified — check levels.fyi
 Star Software,Small software firm (Bhopal),unclear,No SWE salary figures; AmbitionBox has only 2 reviews (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Stealth Indian Startup,,unclear,"Company not identifiable, so no pay source can be matched (checked 29 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
-Storm Finance,Discovered via LinkedIn — add to tiers.json,unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
+Storm Finance,Fintech startup (Delhi NCR),unclear,No Levels.fyi page; no AmbitionBox SWE data for this company (checked 13 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 SUNAMY.AI,,unclear,No public company or pay data found (checked 21 Nov 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 SupplyHouse,US e-commerce,unclear,no levels.fyi India data (checked 11 Nov 2026),own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 Synchrony,Global product,unclear,"Levels.fyi India L8 15.7, L9 20.2, L10 19.4 LPA median TC: L9 at the bar; checked 20 Nov 2026",own job board,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -411,7 +411,7 @@ Thomson Reuters,Information services tech,unclear,"Levels.fyi India TR6 20.3, TR
 Tradl AI,Discovered via LinkedIn — add to tiers.json,unclear,no Levels.fyi or AmbitionBox data (checked 4 Dec 2026),own job board,2,0,1,never (so far),pay unverified — check levels.fyi
 Transak C-Corp,Discovered via LinkedIn — add to tiers.json,unclear,no Levels.fyi data; AmbitionBox SE 22.5-28.8 LPA on 1 report (checked 4 Dec 2026),own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 Trendlyne.com,,unclear,no levels.fyi India data (checked 11 Nov 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
-True Balance,Discovered via LinkedIn — add to tiers.json,unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
+True Balance,Korean-owned digital lending / fintech app (Gurugram),unclear,No Levels.fyi or AmbitionBox pay data found (checked 13 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Turvo,moreThanFAANGM (product companies list),unclear,"borderline: Levels.fyi India SE overall median TC 21.9 LPA, no per-level data (checked 14 Nov 2026)",own job board,5,0,1,never (so far),pay unverified — check levels.fyi
 Upcar.ai,Unknown startup (Hyderabad),unclear,No company or salary data found (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Vashishtha Research Private Limited,,unclear,"no levels.fyi, AmbitionBox or Glassdoor data found for this company (checked 29 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -421,7 +421,6 @@ Western Digital,Storage product MNC,unclear,Bands vary,own job board,1,0,1,never
 Yotuh Energy,,unclear,"No salary data anywhere; tiny IIT-M-incubated cold-chain EV startup (~13-25 staff, raised only ₹1.53 cr angel round, FY25 revenue ₹50 L per Inc42) - leans below (checked 29 Nov 2026)",LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 YouTrip,,unclear,no levels.fyi India data (checked 11 Nov 2026),own job board,2,0,1,never (so far),pay unverified — check levels.fyi
 Yulu Bikes,moreThanFAANGM (product companies list),unclear,"no levels.fyi data; AmbitionBox Yulu Software Engineer 12-25 LPA across 0-6 yrs (4 salaries, Feb 2024); Yulu Bikes SE 11.7-15 LPA low confidence (checked 29 Nov 2026)",own job board,3,0,1,never (so far),pay unverified — check levels.fyi
-Zappyhire,Discovered via LinkedIn — add to tiers.json,unclear,not yet checked,LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Zema Global Data Corporation,,unclear,No levels.fyi India data; no AmbitionBox/Glassdoor SE figures found (Navi Mumbai office) (checked 21 Nov 2026),own job board,1,0,1,never (so far),pay unverified — check levels.fyi
 ZENNER India,German smart-metering/IoT company India unit (Faridabad),unclear,No company-specific salary data found (checked 7 Dec 2026),LinkedIn generic search only,1,0,1,never (so far),pay unverified — check levels.fyi
 Zetwerk,Accel-backed startup (ISJB),unclear,"borderline: overall 26.7; overall-only 20-30 stays unclear (levels.fyi India, checked 11 Nov 2026)",own job board,1,0,1,never (so far),pay unverified — check levels.fyi
@@ -663,6 +662,7 @@ CoinDCX,Crypto exchange,unclear,Bands vary,LinkedIn generic search only,0,0,0,ne
 CoinSwitch,Crypto exchange,unclear,Bands vary,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
 Coinswitch kuber,moreThanFAANGM (product companies list),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
 Collegedunia,,unclear,no levels.fyi India data (checked 11 Nov 2026),LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
+Collins Aerospace,"Aerospace/defence MNC (RTX subsidiary), India engineering centre",below,"AmbitionBox Software Engineer 4-14 LPA, Associate SE 4.9-11.6 LPA; no Levels.fyi India page (checked 13 Dec 2026)",LinkedIn generic search only,1,0,0,never (so far),pay below bar
 Comcast,Global product,below,"India Eng I 8.0, II 13.2, III 22.3 LPA; median 14.5 (levels.fyi, Nov 2026)",own job board,4,0,0,never (so far),pay below bar
 CommBank,Global product,likely,tier judgement,own job board,2,0,0,never (so far),quiet — keep watching
 Commonwealth Bank of Australia,Global product,likely,tier judgement,own job board,0,0,0,never (so far),quiet — keep watching
@@ -892,6 +892,7 @@ GutWellness Club,Accel-backed startup (ISJB),unclear,not yet checked,LinkedIn ge
 Haber,Accel-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
 Hackerearth,moreThanFAANGM (product companies list),unclear,not yet checked,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
 Happay,Peak XV-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
+HARMAN India,Automotive/consumer electronics MNC (Samsung subsidiary),below,Levels.fyi (harman-international) India Associate SE ~9.5 LPA; AmbitionBox SE 3.8-14.4 LPA at 1-5 yrs (checked 13 Dec 2026),LinkedIn generic search only,1,0,0,never (so far),pay below bar
 Harmonic,Discovered via LinkedIn — add to tiers.json,below,No Levels.fyi India data; AmbitionBox Software Engineer (4-5 yrs) 11.7-15 LPA (checked 21 Nov 2026),own job board,5,0,0,never (so far),pay below bar
 Harness,Late-stage devtools/CI-CD,likely,Devtools unicorn,own job board,0,0,0,never (so far),quiet — keep watching
 Hashedin,moreThanFAANGM (product companies list),unclear,not yet checked,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
@@ -922,6 +923,7 @@ HSBC,Global bank tech centre,likely,"GCB5 median TC 24.1 LPA; GCB6 12.5 below (l
 HSBC Bank,moreThanFAANGM (product companies list),likely,"GCB5 median TC 24.1 LPA; GCB6 12.5 below (levels.fyi India, checked 10 Nov 2026)",LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
 HubSpot,SaaS,likely,Product bands,own job board,0,0,0,never (so far),quiet — keep watching
 Hudl,Accel-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
+Hudle,Sports venue-booking / sports-tech startup (Delhi),below,"AmbitionBox Application Developer 9-11.5 LPA at 2 yrs (1 salary), Engineer 8.1-10.4 LPA at 0-2 yrs; no Levels.fyi data (checked 13 Dec 2026)",LinkedIn generic search only,1,0,0,never (so far),pay below bar
 Hudson River Trading,Trading,likely,tier judgement,LinkedIn company sweep,0,0,0,never (so far),quiet — keep watching
 Huggingface,moreThanFAANGM (product companies list),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
 Hungama,Bessemer-backed startup (ISJB),unclear,not yet checked,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
@@ -962,7 +964,6 @@ Insurity,US insurance SaaS (PE-owned),below,"AmbitionBox Software Engineer 2 16.
 Intel,Global semiconductor MNC,below,"Below bar at 0-3 yrs: Levels.fyi India Grade 3 (2-3 yrs) 19.7, Grade 5 (3-4 yrs) 21.6 LPA; AmbitionBox SDE at 3 yrs 14-17 LPA",own job board,35,0,0,never (so far),pay below bar
 Intellika,moreThanFAANGM (product companies list),unclear,not yet checked,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
 Intuit,Global product MNC (public),likely,Strong Bengaluru bands,own job board,0,0,0,never (so far),quiet — keep watching
-Invesco,Global product,unclear,not yet checked,own job board + LinkedIn company sweep,0,0,0,never (so far),quiet — keep watching
 Investmint,Nexus-backed startup (ISJB),unclear,not yet checked,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
 ION,,below,"India SE median TC 17.4 LPA (levels.fyi, Nov 2026)",own job board,12,0,0,never (so far),pay below bar
 IP Infusion,moreThanFAANGM (product companies list),unclear,not yet checked,own job board,1,0,0,never (so far),quiet — keep watching
@@ -1141,6 +1142,7 @@ Ninjacart,moreThanFAANGM (product companies list),unclear,not yet checked,Linked
 Nium,Late-stage cross-border payments,likely,Fintech unicorn,own job board,12,0,0,never (so far),quiet — keep watching
 Niyo,Neobank,unclear,Bands vary,own job board,0,0,0,never (so far),quiet — keep watching
 Nobroker,Proptech,unclear,Bands vary,own job board,0,0,0,never (so far),quiet — keep watching
+Nordson Corporation,US industrial precision-equipment MNC (Bengaluru engineering centre),below,"AmbitionBox Junior SE Bengaluru 7.2-9.2 LPA at 2-3 yrs, Engineer 6.7-8.6 LPA; no Levels.fyi data (checked 13 Dec 2026)",LinkedIn generic search only,1,0,0,never (so far),pay below bar
 Nova Benefits,Bessemer-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
 NPCI,Payments infrastructure,unclear,Bands vary,own job board,0,0,0,never (so far),quiet — keep watching
 NSE,Exchange tech,unclear,Bands vary,LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
@@ -1429,6 +1431,7 @@ The Good Glamm Group,Bessemer-backed startup (ISJB),unclear,not yet checked,Link
 The Home Depot,Retail tech centre,unclear,Bands vary,own job board,0,0,0,never (so far),quiet — keep watching
 The Honest Company,General Catalyst-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
 Thena,Lightspeed-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
+Thermo Fisher Scientific,,below,"Levels.fyi India SE I avg TC 9.6 LPA, SE II 15.2 LPA, overall median 13.95 LPA (checked 13 Dec 2026)",own job board,9,0,0,never (so far),pay below bar
 Third Wave Coffee,,unclear,AmbitionBox has only store/management roles (677 salaries); no engineering figure (checked 21 Nov 2026),LinkedIn generic search only,0,0,0,never (so far),quiet — keep watching
 Thryve Digital Health LLP,,below,"AmbitionBox Thryve Digital Developer 3.5–4.8 LPA (0–3 yrs), Engineer 1 3.2–4 LPA, Lead Engineer 6.3–8.1 LPA (checked 21 Nov 2026)",LinkedIn generic search only,0,0,0,never (so far),pay below bar
 Tide,UK fintech with Hyderabad/Delhi centre,likely,Global fintech,own job board,0,0,0,never (so far),quiet — keep watching
@@ -1551,6 +1554,7 @@ YeasiTech,moreThanFAANGM (product companies list),unclear,not yet checked,Linked
 Yellow.ai,Conversational AI,unclear,Bands vary,own job board,0,0,0,never (so far),quiet — keep watching
 Yugabyte,Late-stage distributed DB,likely,Distributed PostgreSQL co,own job board,0,0,0,never (so far),quiet — keep watching
 zango,Nexus-backed startup (ISJB),unclear,not yet checked,own job board,0,0,0,never (so far),quiet — keep watching
+Zappyhire,HR-tech / AI recruiting SaaS startup (Kochi),below,"AmbitionBox 3.1-4 LPA at 3 yrs, Python/Django dev 2.8-3.6 LPA; no Levels.fyi data (checked 13 Dec 2026)",LinkedIn generic search only,1,0,0,never (so far),pay below bar
 Zebra Technologies,Global product,below,Levels.fyi India SE2 16.2 LPA,LinkedIn generic search only,1,0,0,never (so far),pay below bar
 Zendesk,SaaS,likely,Product bands,own job board,0,0,0,2026-11-08,quiet — keep watching
 Zenoti,Growth-stage SaaS,unclear,Hyderabad SaaS; bands vary,own job board,1,0,0,never (so far),quiet — keep watching

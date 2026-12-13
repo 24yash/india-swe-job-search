@@ -12035,6 +12035,83 @@
    "quality": 9,
    "pay": "unclear",
    "pay_note": "Levels.fyi has no SWE data (checked 7 Dec 2026)"
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "type": "Global life-sciences/lab-equipment MNC (India engineering centre)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi India SE I avg TC 9.6 LPA, SE II 15.2 LPA, overall median 13.95 LPA (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Storm Finance",
+   "type": "Fintech startup (Delhi NCR)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No Levels.fyi page; no AmbitionBox SWE data for this company (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Hudle",
+   "type": "Sports venue-booking / sports-tech startup (Delhi)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Application Developer 9-11.5 LPA at 2 yrs (1 salary), Engineer 8.1-10.4 LPA at 0-2 yrs; no Levels.fyi data (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Collins Aerospace",
+   "type": "Aerospace/defence MNC (RTX subsidiary), India engineering centre",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Software Engineer 4-14 LPA, Associate SE 4.9-11.6 LPA; no Levels.fyi India page (checked 13 Dec 2026)"
+  },
+  {
+   "name": "HARMAN India",
+   "type": "Automotive/consumer electronics MNC (Samsung subsidiary)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "Levels.fyi (harman-international) India Associate SE ~9.5 LPA; AmbitionBox SE 3.8-14.4 LPA at 1-5 yrs (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Bright Money",
+   "type": "Consumer fintech startup (Bengaluru)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India SE median TC 22.9 LPA, no level split (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Zappyhire",
+   "type": "HR-tech / AI recruiting SaaS startup (Kochi)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox 3.1-4 LPA at 3 yrs, Python/Django dev 2.8-3.6 LPA; no Levels.fyi data (checked 13 Dec 2026)"
+  },
+  {
+   "name": "apna Advantage",
+   "type": "Unit of apna.co, jobs/professional-network startup (Bengaluru)",
+   "quality": 9,
+   "pay": "likely",
+   "pay_note": "Levels.fyi India SE median TC 47.1 LPA for parent apna, no level split (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Nordson Corporation",
+   "type": "US industrial precision-equipment MNC (Bengaluru engineering centre)",
+   "quality": 9,
+   "pay": "below",
+   "pay_note": "AmbitionBox Junior SE Bengaluru 7.2-9.2 LPA at 2-3 yrs, Engineer 6.7-8.6 LPA; no Levels.fyi data (checked 13 Dec 2026)"
+  },
+  {
+   "name": "Adept Global",
+   "type": "Small IT services firm (Ahmedabad); possibly recruitment/staffing",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No Levels.fyi page; AmbitionBox has 15 salaries, contradictory estimates, top role HR Consultant (checked 13 Dec 2026)"
+  },
+  {
+   "name": "True Balance",
+   "type": "Korean-owned digital lending / fintech app (Gurugram)",
+   "quality": 9,
+   "pay": "unclear",
+   "pay_note": "No Levels.fyi or AmbitionBox pay data found (checked 13 Dec 2026)"
   }
  ],
  "services_and_staffing": [

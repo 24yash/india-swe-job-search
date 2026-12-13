@@ -4,14 +4,14 @@
  "source_baseline": "2026-12-06",
  "shortlist": {
   "before": 707,
-  "now": 704
+  "now": 707
  },
  "leads": {
   "before": 501,
-  "now": 525
+  "now": 521
  },
- "added": 161,
- "added_never_seen_before": 133,
+ "added": 160,
+ "added_never_seen_before": 132,
  "added_seen_in_older_runs": 28,
  "moved_lead_to_shortlist": 0,
  "moved_shortlist_to_lead": 0,
@@ -1073,6 +1073,12 @@
    "delta": 1
   },
   {
+   "source": "LinkedIn company sweep",
+   "before": 204,
+   "now": 205,
+   "delta": 1
+  },
+  {
    "source": "Macquarie Group",
    "before": 8,
    "now": 9,
@@ -1517,12 +1523,6 @@
    "delta": 12
   },
   {
-   "source": "LinkedIn search",
-   "before": 806,
-   "now": 822,
-   "delta": 16
-  },
-  {
    "source": "Larsen & Toubro",
    "before": 301,
    "now": 319,
@@ -1533,6 +1533,12 @@
    "before": 884,
    "now": 905,
    "delta": 21
+  },
+  {
+   "source": "LinkedIn search",
+   "before": 806,
+   "now": 828,
+   "delta": 22
   }
  ],
  "left_roles": {
@@ -2555,6 +2561,13 @@
    "score": 69
   },
   {
+   "company": "PayPal",
+   "title": "Software Engineer, Android",
+   "url": "https://www.linkedin.com/jobs/view/4500801410/",
+   "pay_conf": "Likely",
+   "score": 68
+  },
+  {
    "company": "Apple",
    "title": "Software Engineer - Finance Data and Technology (FDT)",
    "url": "https://jobs.apple.com/en-in/details/200698102/software-engineer-finance-data-and-technology-fdt",
@@ -2684,6 +2697,13 @@
    "company": "Nike",
    "title": "Software Engineer II - Cloud Integration, ITC",
    "url": "https://careers.nike.com/zh-tw/software-engineer-ii-cloud-integration-itc/job/R-92694",
+   "pay_conf": "Strong evidence",
+   "score": 64
+  },
+  {
+   "company": "apna Advantage",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498402520/",
    "pay_conf": "Strong evidence",
    "score": 64
   },
@@ -2826,6 +2846,13 @@
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352946",
    "pay_conf": "Strong evidence",
    "score": 61
+  },
+  {
+   "company": "Bright Money",
+   "title": "SDE II",
+   "url": "https://www.linkedin.com/jobs/view/4500676352/",
+   "pay_conf": "Strong evidence",
+   "score": 60
   },
   {
    "company": "Ericsson",
@@ -3122,27 +3149,6 @@
    "score": 53
   },
   {
-   "company": "Thermo Fisher Scientific",
-   "title": "AI Engineer",
-   "url": "https://jobs.thermofisher.com/dk/da/job/R-01378055/AI-Engineer",
-   "pay_conf": "Unverified",
-   "score": 53
-  },
-  {
-   "company": "Thermo Fisher Scientific",
-   "title": "AI Engineer",
-   "url": "https://jobs.thermofisher.com/lt/lt/job/R-01378055/AI-Engineer",
-   "pay_conf": "Unverified",
-   "score": 53
-  },
-  {
-   "company": "Thermo Fisher Scientific",
-   "title": "AI Engineer",
-   "url": "https://jobs.thermofisher.com/global/en/job/R-01378055/AI-Engineer",
-   "pay_conf": "Unverified",
-   "score": 53
-  },
-  {
    "company": "JioHotstar",
    "title": "Software Development Engineer II, Fullstack - GenAI",
    "url": "https://jiostar.wd102.myworkdayjobs.com/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II--Fullstack---GenAI_JR12682",
@@ -3241,6 +3247,13 @@
    "score": 48
   },
   {
+   "company": "Storm Finance",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499552232/",
+   "pay_conf": "Unverified",
+   "score": 47
+  },
+  {
    "company": "Sprinto",
    "title": "Full-Stack Engineer - Remote",
    "url": "https://www.linkedin.com/jobs/view/4499718164/",
@@ -3262,18 +3275,18 @@
    "score": 46
   },
   {
-   "company": "Storm Finance",
-   "title": "Software Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4499552232/",
-   "pay_conf": "Unverified",
-   "score": 46
-  },
-  {
    "company": "Zoid Technologies Private Limited",
    "title": "Deep Learning Engineer - Vision | Defence",
    "url": "https://jobs.pyjamahr.com/zoid-technologies-pvt-ltd/deep-learning-engineer-vision-defence-1",
    "pay_conf": "Unverified",
    "score": 46
+  },
+  {
+   "company": "Invesco",
+   "title": "Engineer II, Digital Dist & Ent Eng",
+   "url": "https://www.linkedin.com/jobs/view/4500807650/",
+   "pay_conf": "Unverified",
+   "score": 45
   },
   {
    "company": "Fox Corporation",
@@ -3290,27 +3303,6 @@
    "score": 44
   },
   {
-   "company": "HARMAN India",
-   "title": "Associate Engineer - Dot Net Developer",
-   "url": "https://www.linkedin.com/jobs/view/4496454636/",
-   "pay_conf": "Unverified",
-   "score": 43
-  },
-  {
-   "company": "Bright Money",
-   "title": "SDE II",
-   "url": "https://www.linkedin.com/jobs/view/4500676352/",
-   "pay_conf": "Unverified",
-   "score": 42
-  },
-  {
-   "company": "Zappyhire",
-   "title": "Full Stack Developer",
-   "url": "https://www.linkedin.com/jobs/view/4500014025/",
-   "pay_conf": "Unverified",
-   "score": 42
-  },
-  {
    "company": "Moody's",
    "title": "Financial Engineer",
    "url": "https://careers.moodys.com/en/job/gurugram/financial-engineer/49841/100120026272",
@@ -3325,9 +3317,9 @@
    "score": 40
   },
   {
-   "company": "Nordson Corporation",
-   "title": "Software Engineer I",
-   "url": "https://www.linkedin.com/jobs/view/4500103061/",
+   "company": "Adept Global",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496854933/",
    "pay_conf": "Unverified",
    "score": 40
   },
@@ -3430,6 +3422,13 @@
    "score": 36
   },
   {
+   "company": "True Balance",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496451906/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
    "company": "Bosch",
    "title": "VM Brakes BSW CAN Developer [Indian OEM]",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165674798-vm-brakes-bsw-can-developer-indian-oem-",
@@ -3444,13 +3443,6 @@
    "score": 36
   },
   {
-   "company": "True Balance",
-   "title": "Software Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4496451906/",
-   "pay_conf": "Unverified",
-   "score": 35
-  },
-  {
    "company": "American Airlines",
    "title": "Engineer, IT Software",
    "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-fullstack-hyderabad-T500-31480/",
@@ -3463,6 +3455,13 @@
    "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-java-fullstack-hyderabad-T500-31358/",
    "pay_conf": "Unverified",
    "score": 34
+  },
+  {
+   "company": "Learning Routes",
+   "title": "Software Engineer - Btech, B.tech",
+   "url": "https://www.linkedin.com/jobs/view/4497615170/",
+   "pay_conf": "Unverified",
+   "score": 33
   },
   {
    "company": "Moody's",

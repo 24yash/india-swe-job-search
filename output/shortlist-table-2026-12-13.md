@@ -1,6 +1,6 @@
 # Shortlist table — 2026-12-13
 
-704 roles passed every filter; showing the top 40 (max 3 per company). 525 more pass everything except pay evidence (leads file).
+707 roles passed every filter; showing the top 40 (max 3 per company). 521 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -55,9 +55,6 @@
 | Cognite | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4450239176/) |
 | Light & Wonder | Associate Software Engineer (Java) | Pune Division, Maharashtra, India (hybrid) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4494105792/) |
 | Impact Analytics | Software Engineer - Backend | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 53 | [link](https://impactanalytics.keka.com/careers/jobdetails/41977) |
-| Thermo Fisher Scientific | AI Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 53 | [link](https://jobs.thermofisher.com/dk/da/job/R-01378055/AI-Engineer) |
-| Thermo Fisher Scientific | AI Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 53 | [link](https://jobs.thermofisher.com/lt/lt/job/R-01378055/AI-Engineer) |
-| Thermo Fisher Scientific | AI Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 53 | [link](https://jobs.thermofisher.com/global/en/job/R-01378055/AI-Engineer) |
 | N-able | Software Engineer, PHP(Laravel) | Bengaluru, hybrid | 1+ yrs | 53 | [link](https://careers.n-able.com/jobs/21110?lang=en-us) |
 | Air Arabia | Software Engineer-Front End | Pune, India (on-site/hybrid (check JD)) | 1+ yrs | 52 | [link](https://www.airarabiagroupcareers.com/sa/ar/job/18125/Software-Engineer-Front-End) |
 | JioHotstar | Software Development Engineer II | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 52 | [link](https://jiostar.wd102.myworkdayjobs.com/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12611) |
@@ -74,11 +71,14 @@
 | Qualys | Software Engineer | Pune (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://qualys.wd5.myworkdayjobs.com/Careers/job/Pune/Software-Engineer_R0005062) |
 | GoKwik | Application Engineer | Gurugram, HR, India (on-site/hybrid (check JD)) | 2+ yrs | 49 | [link](https://gokwik.keka.com/careers/jobdetails/173062) |
 | Aftershoot | Cloud Platform Engineer (SDE 1) | Delhi, Delhi, India (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://careers.aftershoot.com/o/cloud-platform-engineer-sde-1) |
+| CredHive | Software Engineer | New Delhi, Delhi, India (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://www.linkedin.com/jobs/view/4496322217/) |
+| Astranova Mobility | Full Stack Engineer | Gurugram, Haryana, India (hybrid) | 1+ yrs | 49 | [link](https://www.linkedin.com/jobs/view/4490199339/) |
+| Nokia | Engineer -Digitalization | Chennai, Tamil Nadu, India (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://www.linkedin.com/jobs/view/4494821983/) |
 
 ## Rejected after the title filter, by reason
 
 - title doesn't say software: 957
-- pay below bar: 363
+- pay below bar: 371
 - 4+ yrs asked: 269
 - 5+ yrs asked: 254
 - embedded role: 173
