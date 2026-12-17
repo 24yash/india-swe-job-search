@@ -779,7 +779,7 @@
    "type": "Storage product MNC",
    "quality": 11,
    "pay": "unclear",
-   "pay_note": "Bands vary"
+   "pay_note": "Levels.fyi India SE L1 19.4, L2 19.2, L3 30.5 LPA median TC on the India level table, mixed L2 snapshots and no grade confirmed for the lead (checked 17 Dec 2026)"
   },
   {
    "name": "NetApp",
@@ -918,7 +918,8 @@
    "type": "Engineering software",
    "quality": 11,
    "pay": "unclear",
-   "pay_note": "Bands vary"
+   "pay_note": "Levels.fyi India Associate Software Engineer 10.1, Software Engineer Specialist 14.9, Senior Software Engineer 21.7 LPA median TC (checked 17 Dec 2026)",
+   "below_title": "\\b(?:associate\\s+software\\s+engineer|software\\s+engineer\\s+specialist)\\b"
   },
   {
    "name": "Ansys",
@@ -1141,7 +1142,7 @@
    "type": "Security SaaS (Pune)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "checked 20 Nov 2026: Levels.fyi India SE overall median TC 24.2 LPA, no per-level data"
+   "pay_note": "Levels.fyi India overall SE median TC about 20.6–24.3 LPA across cached snapshots, no usable junior-level split (checked 17 Dec 2026)"
   },
   {
    "name": "Tekion",
@@ -1364,7 +1365,7 @@
    "type": "Bank tech centre",
    "quality": 9,
    "pay": "unclear",
-   "pay_note": "Bands vary"
+   "pay_note": "Levels.fyi India overall SE median TC 30.9 LPA, no reliable associate or analyst level figure (checked 17 Dec 2026)"
   },
   {
    "name": "Fidelity Investments",
@@ -1419,8 +1420,9 @@
    "name": "Moody's",
    "type": "Financial data",
    "quality": 10,
-   "pay": "unclear",
-   "pay_note": "Bands vary"
+   "pay": "likely",
+   "pay_note": "Levels.fyi India Software Engineer 27.6 LPA average TC, Associate Software Engineer 18.6 LPA median TC (checked 17 Dec 2026)",
+   "below_title": "\\bassociate\\s+software\\s+engineer\\b"
   },
   {
    "name": "MSCI",
@@ -3367,7 +3369,7 @@
    "type": "Global product",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India L1 12.2, L2 24.3 LPA — level-dependent (checked 11 Nov 2026)"
+   "pay_note": "Levels.fyi India SE L1 12.2, L2 24.2 LPA median TC, level matters (checked 17 Dec 2026)"
   },
   {
    "name": "Rolls-Royce",
@@ -3404,7 +3406,7 @@
    "type": "Global product",
    "quality": 8,
    "pay": "unclear",
-   "pay_note": "no levels.fyi India data (checked 10 Nov 2026)"
+   "pay_note": "Levels.fyi Bosch Global India overall SE median TC 16.5 LPA, EG12 8.6 LPA, no verified grade for the posted roles (checked 17 Dec 2026)"
   },
   {
    "name": "Continental",
@@ -3545,7 +3547,7 @@
    "type": "Indian product",
    "quality": 9,
    "pay": "unclear",
-   "pay_note": "not yet checked"
+   "pay_note": "Levels.fyi India backend SE median TC about 17 LPA and Mumbai overall SE median 18.2 LPA, no Pune SDE I figure found (checked 17 Dec 2026)"
   },
   {
    "name": "FirstCry",
@@ -3694,7 +3696,7 @@
    "type": "Indian product",
    "quality": 11,
    "pay": "unclear",
-   "pay_note": "checked 20 Nov 2026: Levels.fyi India SE overall median TC 29.4 LPA, no per-level data",
+   "pay_note": "Levels.fyi India overall and backend SE median TC in the high 20s LPA in the salary FAQs, no SDE II median confirmed (checked 17 Dec 2026)",
    "site": "amagi.com"
   },
   {
@@ -4282,7 +4284,7 @@
    "type": "SaaS",
    "quality": 11,
    "pay": "unclear",
-   "pay_note": "not yet checked"
+   "pay_note": "Levels.fyi has software-engineering compensation outside India, no India SWE figure found (checked 17 Dec 2026)"
   },
   {
    "name": "Redis",
@@ -4499,7 +4501,7 @@
    "type": "Trade-finance fintech",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India overall 26.5 LPA — borderline"
+   "pay_note": "Levels.fyi India overall SE median TC around the mid-20s LPA, no SDE I median confirmed (checked 17 Dec 2026)"
   },
   {
    "name": "MassMutual",
@@ -6088,7 +6090,7 @@
    "type": "moreThanFAANGM (product companies list)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India overall 23.8 LPA — borderline",
+   "pay_note": "Levels.fyi India overall SE median TC 23.6 LPA, no India backend grade confirmed (checked 17 Dec 2026)",
    "careers_url": "https://www.logicmonitor.com/careers",
    "source": "moreThanFAANGM (product companies list)"
   },
@@ -6602,7 +6604,7 @@
    "type": "moreThanFAANGM (product companies list)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay_note": "No matching Levels.fyi India software-engineering pay data found (checked 17 Dec 2026)",
    "careers_url": "https://www.linkedin.com/jobs/sling-media-jobs/?originalSubdomain=in",
    "source": "moreThanFAANGM (product companies list)"
   },
@@ -6774,7 +6776,7 @@
    "type": "moreThanFAANGM (product companies list)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "not yet checked",
+   "pay_note": "Levels.fyi India overall SE median TC 17.3 LPA, no level-matched AB Suite Developer data (checked 17 Dec 2026)",
    "careers_url": "https://jobs.unisys.com/us/en",
    "source": "moreThanFAANGM (product companies list)"
   },
@@ -9839,21 +9841,21 @@
    "type": "Energy tech",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "India SE median 21.2 LPA, no level split: borderline (levels.fyi, Nov 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC about 21.0 LPA in the November 30 snapshot, no junior-level split (checked 17 Dec 2026)"
   },
   {
    "name": "DHL",
    "type": "Logistics tech centre",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "India SE median 22.9 LPA, no level split: borderline (levels.fyi, Nov 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC 22.9 LPA, no matched associate AI or ML grade (checked 17 Dec 2026)"
   },
   {
    "name": "LogicMonitor",
    "type": "Observability SaaS",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "India SE median 23.8 LPA, no level split: borderline (levels.fyi, Nov 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC 23.6 LPA, no India backend grade confirmed (checked 17 Dec 2026)"
   },
   {
    "name": "Flexera",
@@ -10175,7 +10177,7 @@
    "type": "Global payments (fintech MNC)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India SE overall median TC 21.3 LPA (overall-only, 20-30 stays borderline) (checked 10 Nov 2026)",
+   "pay_note": "Levels.fyi India overall SE median TC about 21.5 LPA, no associate-level figure (checked 17 Dec 2026)",
    "site": "globalpayments.com"
   },
   {
@@ -10288,7 +10290,7 @@
    "type": "Biotech MNC",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India L3 15.2, L4 21.1 LPA; overall 16.9 — level-dependent (checked 11 Nov 2026)"
+   "pay_note": "Levels.fyi India SE L3 15.2, L4 21.0 LPA median TC, level matters (checked 17 Dec 2026)"
   },
   {
    "name": "ValGenesis",
@@ -10344,7 +10346,7 @@
    "type": "Supply-chain SaaS",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "borderline: overall 23.8; overall-only 20-30 stays unclear (levels.fyi India, checked 11 Nov 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC 23.7 LPA, no Engineer II median found (checked 17 Dec 2026)"
   },
   {
    "name": "Linde",
@@ -10365,7 +10367,8 @@
    "type": "",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "no levels.fyi India data (checked 11 Nov 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC 10.9 LPA and Bengaluru 12.7 LPA, both below the floor for screening associate roles (checked 17 Dec 2026)",
+   "below_title": "\\bassociate\\s+(?:front[- ]end\\s+)?software\\s+eng(?:ineer)?\\b"
   },
   {
    "name": "Tata Communications",
@@ -10407,7 +10410,7 @@
    "type": "",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "no levels.fyi India data (checked 11 Nov 2026)"
+   "pay_note": "Levels.fyi India SE data spans 17.8–25.8 LPA, no level-matched figure for Associate Developer (checked 17 Dec 2026)"
   },
   {
    "name": "TriNet",
@@ -11313,7 +11316,7 @@
    "type": "Global industrial-automation MNC (public)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India overall median TC 24.8 LPA, no level split: borderline (checked 4 Dec 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC 24.7 LPA, no matching level or CIAM title data (checked 17 Dec 2026)"
   },
   {
    "name": "FM",
@@ -11348,7 +11351,7 @@
    "type": "HR/learning SaaS (PE-owned)",
    "quality": 9,
    "pay": "unclear",
-   "pay_note": "Levels.fyi India overall median TC 23.5 LPA, no level split: borderline (checked 4 Dec 2026)"
+   "pay_note": "Levels.fyi India overall SE median TC 23.5 LPA, no Forward Deployment Engineer level match (checked 17 Dec 2026)"
   },
   {
    "name": "Transak C-Corp",
@@ -11516,7 +11519,8 @@
    "type": "Global financial-data MNC (public)",
    "quality": 10,
    "pay": "likely",
-   "pay_note": "Levels.fyi India Software Engineer 27.6, Associate SE 18.7 LPA median TC (checked 4 Dec 2026)"
+   "pay_note": "Levels.fyi India Software Engineer 27.6 LPA average TC, Associate Software Engineer 18.6 LPA median TC (checked 17 Dec 2026)",
+   "below_title": "\\bassociate\\s+software\\s+engineer\\b"
   },
   {
    "name": "CloudLIMS",
@@ -12112,6 +12116,55 @@
    "quality": 9,
    "pay": "unclear",
    "pay_note": "No Levels.fyi or AmbitionBox pay data found (checked 13 Dec 2026)"
+  },
+  {
+   "name": "myKaarma",
+   "type": "Indian product engineering",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall SE median TC 36.1 LPA, representative report shows 2–4 years, no Software Developer I breakdown (checked 17 Dec 2026)"
+  },
+  {
+   "name": "PFI Innovation Centre India",
+   "type": "Financial services technology centre",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi Prudential Financial India overall SE median TC 24.1 LPA, no associate or Gurugram centre-specific level data (checked 17 Dec 2026)"
+  },
+  {
+   "name": "FlexTrade",
+   "type": "Trading software",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi FlexTrade Systems India overall SE median TC about 24–26 LPA, no associate developer breakdown (checked 17 Dec 2026)"
+  },
+  {
+   "name": "peopleHum",
+   "type": "HR software",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall SE median TC 14.6 LPA, no level-matched Agentic AI Java Developer data (checked 17 Dec 2026)"
+  },
+  {
+   "name": "IDFC FIRST Bank",
+   "type": "Bank",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall SE median TC about 17.8–18.6 LPA, no matched Application Engineer grade (checked 17 Dec 2026)"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "type": "Product company",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall SE median TC 42.2 LPA on one snapshot, no Observability Engineer II grade evidence (checked 17 Dec 2026)"
+  },
+  {
+   "name": "Aon",
+   "type": "Insurance technology",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India overall SE median TC about 11.0 LPA, no job-level match confirmed (checked 17 Dec 2026)"
   }
  ],
  "services_and_staffing": [
