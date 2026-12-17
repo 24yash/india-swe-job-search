@@ -1,6 +1,6 @@
 # Shortlist table — 2026-12-17
 
-722 roles passed every filter; showing the top 40 (max 3 per company). 564 more pass everything except pay evidence (leads file).
+719 roles passed every filter; showing the top 40 (max 3 per company). 565 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -77,13 +77,13 @@
 
 ## Rejected after the title filter, by reason
 
-- title doesn't say software: 1003
-- pay below bar: 335
+- title doesn't say software: 1002
+- pay below bar: 331
 - 4+ yrs asked: 264
-- 5+ yrs asked: 250
+- 5+ yrs asked: 251
 - embedded role: 160
-- 6+ yrs asked: 101
-- 8+ yrs asked: 85
+- 6+ yrs asked: 100
+- 8+ yrs asked: 86
 - 7+ yrs asked: 72
 - crm platform role: 68
 - 10+ yrs asked: 25
@@ -146,10 +146,9 @@ Examples:
 - The Alter Office: SDE II (Bengaluru, Karnataka, India) → posted pay 14 LPA below bar
 - RecruitBots AI: Software Engineer(Generative AI) (Bengaluru, Karnataka, India) → posted pay 14 LPA below bar
 - Jansoft Global: Software Developer (Ahmedabad, Gujarat, India) → posted pay 2 LPA below bar
-- IT Consulting LLP: Software Engineer – Full Stack (.NET 8 / C# / Golang / ReactJS) (Navi Mumbai, Maharashtra, India) → posted pay 8 LPA below bar
 - <!---->             <div class="base-search-card__metadata">                          <span class="job-search-card__location">             Gurgaon, Haryana, India           </span>                                <!---->              <time class="job-search-card__listdate" datetime="2026-10-08">                                                                                                                                                                             4 weeks ago              </time>  <!---->                   </div>         </div> <!---->: Backend Software Engineer (Gurgaon, Haryana, India) → malformed company name (parser)
 - VMC Soft Technologies, Inc: Java FullStack Developer (Bengaluru, Karnataka, India) → 13+ yrs asked
-- Archer: AI Native Software Engineer (.Net Full Stack Development, 13+ yrs) (Pune Division, Maharashtra, India) → 13+ yrs asked
+- Archer: AI Native Software Engineer (Java Full Stack Development, 13+ yrs) (Mumbai Metropolitan Region) → 13+ yrs asked
 - GreyOrange: Software Development Engineer II (Gurugram - HQ) → posted pay 18 LPA below bar
 - GreyOrange: SDE III UI Engineer — Sizer / Flow Designer (Bengaluru) → presales role (outside the profile's development track)
 - Standard Chartered: ML Engineer AI OPS (B5) (Bangalore, India) → read by hand: operations role (monitoring deployed models)
