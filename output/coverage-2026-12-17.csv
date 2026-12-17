@@ -2,9 +2,8 @@ company,status,detail,source
 ABC Fitness,A1,2 shortlisted,workday:abcfinancial
 Adobe,A1,1 shortlisted,workday:adobe
 ALLEN Digital,A1,5 shortlisted,portal:recruiterbox
-Amazon,A1,154 shortlisted,amazon:
-AMD,A1,3 shortlisted,portal:jibe
-American Express,A1,2 shortlisted,oracle:egug.fa.us2.oraclecloud.com
+Amazon,A1,153 shortlisted,amazon:
+American Express,A1,3 shortlisted,oracle:egug.fa.us2.oraclecloud.com
 Angel One,A1,1 shortlisted,portal:mynexthire
 Apna,A1,4 shortlisted,portal:workable
 Apple,A1,18 shortlisted,portal:apple
@@ -37,7 +36,6 @@ Confluent,A1,1 shortlisted,portal:ibm
 Couchbase,A1,1 shortlisted,greenhouse:couchbaseinc
 Databricks,A1,4 shortlisted,greenhouse:databricks
 Disney,A1,2 shortlisted,portal:sitemap
-DocuSign,A1,3 shortlisted,portal:jibe
 DoorDash,A1,2 shortlisted,greenhouse:doordashindia
 eBay,A1,2 shortlisted,workday:ebay
 Ericsson,A1,8 shortlisted,eightfold:jobs.ericsson.com
@@ -62,7 +60,6 @@ iRage,A1,2 shortlisted,portal:links
 Joveo,A1,2 shortlisted,portal:sitemap
 Juniper Networks,A1,15 shortlisted,workday:hpe
 Juspay,A1,5 shortlisted,portal:juspay
-Keysight Technologies,A1,4 shortlisted,portal:jibe
 Khatabook,A1,2 shortlisted,portal:turbohire_feed
 KLA,A1,7 shortlisted,workday:kla
 Kotak Mahindra Bank,A1,12 shortlisted,oracle:hcbt.fa.em2.oraclecloud.com
@@ -71,11 +68,10 @@ LSEG,A1,6 shortlisted,workday:lseg
 Mastercard,A1,8 shortlisted,workday:mastercard
 MathWorks,A1,1 shortlisted,portal:sitemap
 Maxim AI,A1,1 shortlisted,portal:jsonlist
-McAfee,A1,2 shortlisted,portal:jibe
 Media.net,A1,2 shortlisted,portal:links
 Meesho,A1,1 shortlisted,lever:meesho
 Meta,A1,3 shortlisted,portal:sitemap
-Micron Technology,A1,3 shortlisted,eightfold:micron.eightfold.ai
+Micron Technology,A1,4 shortlisted,eightfold:micron.eightfold.ai
 Microsoft,A1,6 shortlisted,microsoft:
 Millennium,A1,1 shortlisted,portal:sitemap
 MongoDB,A1,2 shortlisted,greenhouse:mongodb
@@ -91,10 +87,9 @@ NVIDIA,A1,4 shortlisted,workday:nvidia
 Onehouse,A1,2 shortlisted,lever:Onehouse
 Oracle,A1,13 shortlisted,oracle:eeho.fa.us2.oraclecloud.com
 Parspec,A1,2 shortlisted,ashby:parspec
-PayPal,A1,5 shortlisted,workday:paypal
+PayPal,A1,6 shortlisted,workday:paypal
 PayU,A1,4 shortlisted,portal:successfactors
 PhonePe,A1,7 shortlisted,smartrecruiters:phonepelimited
-Planview,A1,1 shortlisted,portal:jibe
 Postman,A1,2 shortlisted,workday:postman
 project44,A1,1 shortlisted,greenhouse:project44
 Pure Storage,A1,7 shortlisted,greenhouse:purestorage
@@ -116,7 +111,7 @@ Standard Chartered,A1,1 shortlisted,portal:successfactors
 StarTree,A1,1 shortlisted,greenhouse:startree
 Teladoc Health,A1,1 shortlisted,workday:teladoc
 Teradata,A1,1 shortlisted,portal:sitemap
-Tesco,A1,3 shortlisted,portal:links
+Tesco,A1,4 shortlisted,portal:links
 Texas Instruments,A1,1 shortlisted,oracle:edbz.fa.us2.oraclecloud.com
 Thales,A1,3 shortlisted,workday:thales
 The D. E. Shaw Group,A1,2 shortlisted,portal:links
@@ -148,7 +143,6 @@ Anyscale,A2,2 leads (pay not yet evidenced),ashby:anyscale
 Aptiv,A2,1 leads (pay not yet evidenced),workday:aptiv
 Ares Management,A2,2 leads (pay not yet evidenced),workday:aresmgmt
 Astra Security,A2,1 leads (pay not yet evidenced),portal:links
-Axiamatic,A2,3 leads (pay not yet evidenced),portal:zohorecruit
 Bachatt,A2,1 leads (pay not yet evidenced),portal:links
 Beghou,A2,1 leads (pay not yet evidenced),lever:beghouconsulting
 Blue Machines AI,A2,7 leads (pay not yet evidenced),portal:workable
@@ -187,13 +181,9 @@ GoKwik,A2,3 leads (pay not yet evidenced),portal:keka
 graph ai,A2,1 leads (pay not yet evidenced),portal:cards
 Haptik,A2,3 leads (pay not yet evidenced),portal:freshteam
 IBEE Solutions,A2,1 leads (pay not yet evidenced),portal:zohorecruit
-Intercontinental Exchange,A2,1 leads (pay not yet evidenced),portal:jibe
 Interview Kickstart,A2,1 leads (pay not yet evidenced),ashby:interview-kickstart
-isolved,A2,2 leads (pay not yet evidenced),portal:sitemap
-JAGGAER,A2,1 leads (pay not yet evidenced),portal:sitemap
 JioHotstar,A2,15 leads (pay not yet evidenced),workday:jiostar
 Keywords Studios,A2,5 leads (pay not yet evidenced),portal:filterstream
-Kinaxis,A2,2 leads (pay not yet evidenced),portal:sitemap
 Licious,A2,1 leads (pay not yet evidenced),portal:mynexthire
 Light & Wonder,A2,2 leads (pay not yet evidenced),workday:lnw
 Linde,A2,3 leads (pay not yet evidenced),portal:csod
@@ -210,7 +200,6 @@ Mobility Global,A2,1 leads (pay not yet evidenced),portal:sitemap
 Modulr,A2,1 leads (pay not yet evidenced),greenhouse:modulrfinance
 Moglix,A2,1 leads (pay not yet evidenced),portal:jsonlist
 MyGlamm,A2,1 leads (pay not yet evidenced),portal:freshteam
-N-able,A2,1 leads (pay not yet evidenced),portal:jibe
 Navera Ventures Pvt. Ltd.,A2,1 leads (pay not yet evidenced),portal:jsonlist
 Nexthop AI,A2,2 leads (pay not yet evidenced),portal:bamboohr
 NikahForever,A2,1 leads (pay not yet evidenced),portal:cards
@@ -227,6 +216,7 @@ Plum HQ,A2,1 leads (pay not yet evidenced),portal:kula
 Precisely,A2,1 leads (pay not yet evidenced),portal:sitemap
 Proofpoint,A2,4 leads (pay not yet evidenced),workday:proofpoint
 PTC,A2,4 leads (pay not yet evidenced),workday:ptc
+PUMA Group,A2,14 leads (pay not yet evidenced),portal:sitemap
 Qualys,A2,9 leads (pay not yet evidenced),workday:qualys
 QuinStreet,A2,1 leads (pay not yet evidenced),greenhouse:quinstreet
 RedSeal,A2,1 leads (pay not yet evidenced),portal:links
@@ -243,7 +233,6 @@ Securin Inc.,A2,1 leads (pay not yet evidenced),portal:links
 Seismic,A2,1 leads (pay not yet evidenced),portal:links
 Shipsy,A2,1 leads (pay not yet evidenced),smartrecruiters:shipsy
 Singular,A2,1 leads (pay not yet evidenced),ashby:singular
-Sling Media,A2,1 leads (pay not yet evidenced),portal:jibe
 Smallest.ai,A2,2 leads (pay not yet evidenced),ashby:smallest
 Smartsheet,A2,3 leads (pay not yet evidenced),greenhouse:smartsheet
 SolarSquare,A2,1 leads (pay not yet evidenced),portal:keka
@@ -272,7 +261,7 @@ Yulu Bikes,A2,1 leads (pay not yet evidenced),portal:mynexthire
 Zema Global Data Corporation,A2,1 leads (pay not yet evidenced),portal:deel
 Zetwerk,A2,1 leads (pay not yet evidenced),portal:freshteam
 6sense,A3,"2 India software openings at your level by title, none fit (years / pay)",greenhouse:6sense
-ABB,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+ABB,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Acceldata,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:acceldata
 Accord software,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:cards
 Addepar,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:addepar1
@@ -292,10 +281,9 @@ AutoZone,A3,"3 India software openings at your level by title, none fit (years /
 Auzmor,A3,"8 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 Axis Bank,A3,"20 India software openings at your level by title, none fit (years / pay)",portal:ripplehire
 Bajaj Finserv,A3,"30 India software openings at your level by title, none fit (years / pay)",portal:peoplestrong
-Bank of America,A3,"11 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Bank of America,A3,"12 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Billdesk,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:billdesk
 BMC software,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:avature
-Booking Holdings,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:jibe
 Botsync,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:workable
 bp,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:bpinternational
 Brevan Howard,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -349,7 +337,7 @@ Forescout,A3,"1 India software openings at your level by title, none fit (years 
 Fortinet,A3,"5 India software openings at your level by title, none fit (years / pay)",oracle:edel.fa.us2.oraclecloud.com
 Gartner,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Garuda Aerospace private Ltd,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
-GE HealthCare,A3,"8 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+GE HealthCare,A3,"7 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Gen Digital,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:gen-digital
 Giant Eagle GCC,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 GoDaddy,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:godaddy
@@ -370,7 +358,7 @@ Kaleyra,A3,"12 India software openings at your level by title, none fit (years /
 KLA Tencor,A3,"12 India software openings at your level by title, none fit (years / pay)",workday:kla
 Koch,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:avature
 Lam Research,A3,"4 India software openings at your level by title, none fit (years / pay)",eightfold:lamresearch.eightfold.ai
-Larsen & Toubro,A3,"342 India software openings at your level by title, none fit (years / pay)",portal:peoplestrong
+Larsen & Toubro,A3,"341 India software openings at your level by title, none fit (years / pay)",portal:peoplestrong
 Lenskart,A3,"6 India software openings at your level by title, none fit (years / pay)",recruitee:lenskartcareers
 Level AI,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:levelai
 Lowe's,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -378,7 +366,6 @@ Macquarie Group,A3,"8 India software openings at your level by title, none fit (
 Magellan,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Maximl,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 MediaTek,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:mediatek
-Medpace,A3,"10 India software openings at your level by title, none fit (years / pay)",portal:jibe
 Meril,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Metaforms,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:metaforms
 Mindtickle,A3,"4 India software openings at your level by title, none fit (years / pay)",lever:mindtickle
@@ -443,7 +430,6 @@ V2 Retail Ltd,A3,"1 India software openings at your level by title, none fit (ye
 ValGenesis,A3,"2 India software openings at your level by title, none fit (years / pay)",lever:valgenesis
 Vecmocon Technologies,A3,"8 India software openings at your level by title, none fit (years / pay)",portal:keka
 Venwiz,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
-Viasat,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jibe
 VMware,A3,"14 India software openings at your level by title, none fit (years / pay)",workday:broadcom
 Vontier,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Wizcommerce,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:kula
@@ -470,7 +456,6 @@ Airwallex,A4,source works; no India software openings at your level today (530 o
 Aivar Innovations,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Akridata,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
 Akuna Capital,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
-AlphaGrep,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Alteryx,A4,source works; no India software openings at your level today (0 other roles read),workday:alteryx
 Amigo,A4,source works; no India software openings at your level today (14 other roles read),ashby:concurrence
 Amway,A4,source works; no India software openings at your level today (0 other roles read),portal:successfactors
@@ -483,7 +468,6 @@ APT Portfolio,A4,source works; no India software openings at your level today (0
 AQR,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:aqr
 AssetMark Global Wealth,A4,source works; no India software openings at your level today (0 other roles read),workday:assetmark
 Ati Motors,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
-Atlassian,A4,source works; no India software openings at your level today (202 other roles read),atlassian:
 Atomicwork,A4,source works; no India software openings at your level today (0 other roles read),portal:cards
 Avalara,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Avaya,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
@@ -517,14 +501,14 @@ Chainguard,A4,source works; no India software openings at your level today (1 ot
 Charles River Laboratories,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Charles Schwab,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Check Point Software,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:checkpointsoftwaretechnologies2
-Checkout.com,A4,source works; no India software openings at your level today (154 other roles read),ashby:checkout.com
+Checkout.com,A4,source works; no India software openings at your level today (153 other roles read),ashby:checkout.com
 Cimpress,A4,source works; no India software openings at your level today (0 other roles read),portal:ripplehire
 Citrix,A4,source works; no India software openings at your level today (0 other roles read),workday:tibco
 Clari,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:salesloft
 Classplus,A4,source works; no India software openings at your level today (0 other roles read),portal:jsonlist
 ClearGlass,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:clearglassanalyticslimited
 CleverTap,A4,source works; no India software openings at your level today (0 other roles read),portal:kula
-ClickHouse,A4,source works; no India software openings at your level today (208 other roles read),ashby:clickhouse
+ClickHouse,A4,source works; no India software openings at your level today (214 other roles read),ashby:clickhouse
 Cloud Software Group,A4,source works; no India software openings at your level today (0 other roles read),workday:tibco
 Cloudera,A4,source works; no India software openings at your level today (0 other roles read),workday:cloudera
 Clueso,A4,source works; no India software openings at your level today (3 other roles read),ashby:clueso
@@ -538,7 +522,6 @@ Coupang,A4,source works; no India software openings at your level today (0 other
 CRED,A4,source works; no India software openings at your level today (13 other roles read),lever:cred
 CSS Corp,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 cult.fit,A4,source works; no India software openings at your level today (0 other roles read),portal:zwayam
-Cvent,A4,source works; no India software openings at your level today (0 other roles read),portal:jibe
 D. E. Shaw & Co.,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Daloopa,A4,source works; no India software openings at your level today (0 other roles read),rippling:daloopa
 Dashlane,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:dashlane
@@ -578,7 +561,6 @@ Facilio,A4,source works; no India software openings at your level today (0 other
 Fi,A4,source works; no India software openings at your level today (0 other roles read),lever:epifi
 Fidelity Investments,A4,source works; no India software openings at your level today (0 other roles read),portal:xmlfeed
 Figma,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:figma
-First Citizens India,A4,source works; no India software openings at your level today (0 other roles read),portal:jibe
 Flexport,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:flexport
 Flight Centre Travel Group,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Flynote,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
@@ -593,7 +575,6 @@ Gainsight,A4,source works; no India software openings at your level today (27 ot
 Gather AI,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:gatherai
 Ghost,A4,source works; no India software openings at your level today (0 other roles read),portal:homerun
 Giga ML,A4,source works; no India software openings at your level today (32 other roles read),ashby:gigaml
-Github,A4,source works; no India software openings at your level today (0 other roles read),portal:jibe
 Glance,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:glance
 Go Pro,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:goprojobs
 Gojek,A4,source works; no India software openings at your level today (29 other roles read),lever:GoToGroup
@@ -629,7 +610,6 @@ Jar,A4,source works; no India software openings at your level today (0 other rol
 Jiraaf,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Jitterbit,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:jitterbit
 Josh,A4,source works; no India software openings at your level today (0 other roles read),portal:successfactors
-Jumbotail,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Jump Trading,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:jumptrading
 Jupiter,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Kantar,A4,source works; no India software openings at your level today (0 other roles read),workday:kantar
@@ -695,11 +675,10 @@ Polygon Technology,A4,source works; no India software openings at your level tod
 Pratilipi,A4,source works; no India software openings at your level today (0 other roles read),portal:jsonlist
 priceline,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 PrimaryIO,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
-Principal,A4,source works; no India software openings at your level today (0 other roles read),portal:jibe
 Proximity Labs,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 PubMatic,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:pubmatic
 Quantiphi,A4,source works; no India software openings at your level today (0 other roles read),workday:quantiphi
-Ramp,A4,source works; no India software openings at your level today (184 other roles read),ashby:ramp
+Ramp,A4,source works; no India software openings at your level today (183 other roles read),ashby:ramp
 RapidCanvas,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Rapyd,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Razorpay,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:razorpaysoftwareprivatelimited
@@ -727,7 +706,6 @@ Slack,A4,source works; no India software openings at your level today (0 other r
 Slikk,A4,source works; no India software openings at your level today (0 other roles read),portal:jsonlist
 smallcase,A4,source works; no India software openings at your level today (0 other roles read),portal:pyjamahr
 Smith Detection,A4,source works; no India software openings at your level today (0 other roles read),portal:links
-Societe Generale,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Socure,A4,source works; no India software openings at your level today (70 other roles read),ashby:socure
 Spyne,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Squadstack,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
@@ -738,7 +716,7 @@ Synchrony,A4,source works; no India software openings at your level today (0 oth
 T. Rowe Price,A4,source works; no India software openings at your level today (0 other roles read),workday:troweprice
 TE Connectivity,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Teachmint,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
-Tekion,A4,source works; no India software openings at your level today (77 other roles read),ashby:tekion
+Tekion,A4,source works; no India software openings at your level today (74 other roles read),ashby:tekion
 Temporal,A4,source works; no India software openings at your level today (101 other roles read),ashby:temporal
 Tenable,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:tenableinc
 The Home Depot,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
@@ -753,7 +731,7 @@ TrueFoundry,A4,source works; no India software openings at your level today (0 o
 Turtlemint,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:turtlemint
 Two Sigma,A4,source works; no India software openings at your level today (0 other roles read),portal:avature
 Ubisoft,A4,source works; no India software openings at your level today (0 other roles read),portal:links
-UiPath,A4,source works; no India software openings at your level today (110 other roles read),ashby:uipath
+UiPath,A4,source works; no India software openings at your level today (109 other roles read),ashby:uipath
 Unicommerce,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Unifize,A4,source works; no India software openings at your level today (0 other roles read),portal:workable
 Uniphore,A4,source works; no India software openings at your level today (0 other roles read),workday:uniphore
@@ -783,41 +761,58 @@ Zendesk,A4,source works; no India software openings at your level today (0 other
 Zerodha,A4,source works; no India software openings at your level today (0 other roles read),portal:zerodha
 Zluri,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Zolve,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
-ZS,A4,source works; no India software openings at your level today (0 other roles read),portal:jibe
 Zscaler,A4,source works; no India software openings at your level today (1 other roles read),greenhouse:zscaler
 1 mg,A5,HTTPError: 403 Client Error: Forbidden for url: https://1mg.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Abnormal AI,A5,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs,greenhouse:abnormalsecurity
 Agrostar,A5,HTTPError: 403 Client Error: Forbidden for url: https://agrostar.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+AlphaGrep,A5,"ConnectionError: HTTPSConnectionPool(host='alpha-grep.com', port=443): Max retries exceeded with url: /career/ (Caused b",portal:links
+AMD,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords",portal:jibe
+Atlassian,A5,"suspect read: 0 postings vs 202 on 2026-12-17; kept the previous postings (accepted as real if it lasts 7 days, since 20",atlassian:
+Axiamatic,A5,"ConnectionError: HTTPSConnectionPool(host='axiamatic.zohorecruit.in', port=443): Read timed out.",portal:zohorecruit
 BigBasket,A5,HTTPError: 403 Client Error: Forbidden for url: https://bigbasket.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 Blueshift,A5,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/blueshift/jobs,greenhouse:blueshift
+Booking Holdings,A5,"ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: /api/jobs?keyword",portal:jibe
 BukuWarung,A5,HTTPError: 403 Client Error: Forbidden for url: https://bukuwarung.darwinbox.com/ms/candidateapi/job/alljobs?companyId=m,portal:darwinbox
 Capillary Technologies,A5,HTTPError: 403 Client Error: Forbidden for url: https://capillarytech.darwinbox.in/ms/candidateapi/job/alljobs?companyId,portal:darwinbox
 CarDekho,A5,HTTPError: 403 Client Error: Forbidden for url: https://cardekho.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Curefit,A5,HTTPError: 403 Client Error: Forbidden for url: https://curefit.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Cursor,A5,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation,ashby:cursor
+Cvent,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.cvent.com', port=443): Max retries exceeded with url: /api/jobs?keywor",portal:jibe
 Darwinbox,A5,HTTPError: 403 Client Error: Forbidden for url: https://academy.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Delhivery,A5,HTTPError: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 digit,A5,HTTPError: 403 Client Error: Forbidden for url: https://godigit.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+DocuSign,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.docusign.com', port=443): Max retries exceeded with url: /api/jobs?key",portal:jibe
 doximity,A5,"RuntimeError: no sitemap could not be read for www.doximity.com (network, HTTP error or robots.txt)",portal:sitemap
 Edelweiss,A5,HTTPError: 403 Client Error: Forbidden for url: https://edelweissfin.darwinbox.in/ms/candidateapi/job/alljobs?companyId=,portal:darwinbox
 Eruditus Executive Education,A5,HTTPError: 403 Client Error: Forbidden for url: https://emeritus.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+First Citizens India,A5,"ReadTimeout: HTTPSConnectionPool(host='jobs.firstcitizens.com', port=443): Read timed out. (read timeout=30)",portal:jibe
+Github,A5,"ConnectTimeout: HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
 Go Digit,A5,HTTPError: 403 Client Error: Forbidden for url: https://godigit.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 HealthifyMe,A5,HTTPError: 403 Client Error: Forbidden for url: https://healthify.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 HomeLane,A5,HTTPError: 403 Client Error: Forbidden for url: https://homelane.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Indian Energy Exchange,A5,ValueError: no card on https://www.iexindia.com/career matches require '^Location:' (page changed?),portal:cards
 Innoviti,A5,HTTPError: 403 Client Error: Forbidden for url: https://myinnoviti.darwinbox.in/ms/candidateapi/job/alljobs?companyId=ma,portal:darwinbox
 InsuranceDekho,A5,HTTPError: 403 Client Error: Forbidden for url: https://insurancedekho.darwinbox.in/ms/candidateapi/job/alljobs?companyI,portal:darwinbox
+Intercontinental Exchange,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.ice.com', port=443): Max retries exceeded with url: /api/jobs?keywords",portal:jibe
 Invesco,A5,HTTPError: 403 Client Error: Forbidden for url: https://iiamihrms.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 iQuanti,A5,HTTPError: 403 Client Error: Forbidden for url: https://iquanti.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+isolved,A5,RuntimeError: job sitemap https://pgttrucking.isolvedhire.com/job_site_map.xml could not be read for isolved.isolvedhire,portal:sitemap
+JAGGAER,A5,"RuntimeError: no sitemap could not be read for incareers-jaggaer.icims.com (network, HTTP error or robots.txt)",portal:sitemap
 JPMorgan Chase & Co.,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),oracle:jpmc.fa.oraclecloud.com
+Jumbotail,A5,"RuntimeError: no sitemap could not be read for jumbotail.com (network, HTTP error or robots.txt)",portal:sitemap
+Keysight Technologies,A5,"ConnectTimeout: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?keywor",portal:jibe
+Kinaxis,A5,"RuntimeError: no sitemap could not be read for careers-kinaxis.icims.com (network, HTTP error or robots.txt)",portal:sitemap
 Kotak Securities,A5,HTTPError: 403 Client Error: Forbidden for url: https://kotaksecurities.darwinbox.in/ms/candidateapi/job/alljobs?company,portal:darwinbox
 KreditBee,A5,HTTPError: 403 Client Error: Forbidden for url: https://kreditbee.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 LeadSquared,A5,HTTPError: 403 Client Error: Forbidden for url: https://leadsquaredhrms.darwinbox.in/ms/candidateapi/job/alljobs?company,portal:darwinbox
 LetsVenture,A5,ValueError: no jobs field on https://letsventure.zohorecruit.com/careers,portal:zohorecruit
 Mad Street Den,A5,HTTPError: 403 Client Error: Forbidden for url: https://msd.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+McAfee,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.mcafee.com', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
+Medpace,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.medpace.com', port=443): Max retries exceeded with url: /api/jobs?keyw",portal:jibe
 MobiKwik,A5,HTTPError: 403 Client Error: Forbidden for url: https://mobikwik.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Mobile Premier League,A5,HTTPError: 403 Client Error: Forbidden for url: https://mpl.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Moneyview,A5,HTTPError: 403 Client Error: Forbidden for url: https://moneyview.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
+N-able,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.n-able.com', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
 Nasdaq,A5,"suspect read: 0 postings vs 5 on 2026-12-06; kept the previous postings (accepted as real if it lasts 7 days, since 2026",workday:nasdaq
 Novartis,A5,"RuntimeError: no sitemap could not be read for www.novartis.com (network, HTTP error or robots.txt)",portal:sitemap
 Ocrolus,A5,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/ocrolusinc/jobs,greenhouse:ocrolusinc
@@ -827,14 +822,17 @@ Perfios,A5,HTTPError: 403 Client Error: Forbidden for url: https://perfios.darwi
 PharmEasy,A5,HTTPError: 403 Client Error: Forbidden for url: https://myhr.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 PhysicsWallah,A5,HTTPError: 403 Client Error: Forbidden for url: https://pwhr.darwinbox.in/ms/candidateapi/job/alljobs?companyId=a62d7a6e,portal:darwinbox
 Pixxel,A5,HTTPError: 403 Client Error: Forbidden for url: https://pixxel.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+Planview,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.planview.com', port=443): Max retries exceeded with url: /api/jobs?key",portal:jibe
 Porter,A5,HTTPError: 403 Client Error: Forbidden for url: https://porter.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-PUMA Group,A5,"RuntimeError: no sitemap could not be read for about.puma.com (network, HTTP error or robots.txt)",portal:sitemap
+Principal,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.principal.com', port=443): Max retries exceeded with url: /api/jobs?ke",portal:jibe
 Qubrid AI,A5,HTTPError: 404 Client Error: Not Found for url: https://www.qubrid.com/careers/api/v1/jobs,portal:qubrid
 Rapido,A5,HTTPError: 403 Client Error: Forbidden for url: https://rapido.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Reprise,A5,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/reprise?includeCompensatio,ashby:reprise
 Samunnati,A5,HTTPError: 403 Client Error: Forbidden for url: https://samunnati.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 Scripbox,A5,HTTPError: 403 Client Error: Forbidden for url: https://scripbox.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Shivalik Bank,A5,HTTPError: 403 Client Error: Forbidden for url: https://shivalik.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+Sling Media,A5,HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.echostar.com/api/jobs?keywords=software+engineer&,portal:jibe
+Societe Generale,A5,"RuntimeError: no sitemap could not be read for careers.societegenerale.com (network, HTTP error or robots.txt)",portal:sitemap
 Spinny,A5,HTTPError: 403 Client Error: Forbidden for url: https://spinzone.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Spotify,A5,"suspect read: 0 postings vs 110 on 2026-12-06; kept the previous postings (accepted as real if it lasts 7 days, since 20",lever:spotify
 Stanza Living,A5,HTTPError: 403 Client Error: Forbidden for url: https://stanzaliving.darwinbox.in/ms/candidateapi/job/alljobs?companyId=,portal:darwinbox
@@ -842,9 +840,11 @@ Trane Technologies,A5,"suspect read: 0 postings vs 7 on 2026-12-13; kept the pre
 Treebo Hotels,A5,HTTPError: 403 Client Error: Forbidden for url: https://treebo.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Twitter,A5,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs,greenhouse:xai
 upGrad,A5,HTTPError: 403 Client Error: Forbidden for url: https://upgrad.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+Viasat,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.viasat.com', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
 Visdum,A5,"suspect read: 0 postings vs 3 on 2026-12-06; kept the previous postings (accepted as real if it lasts 7 days, since 2026",portal:links
 Vymo,A5,HTTPError: 403 Client Error: Forbidden for url: https://vymopeopleconnect.darwinbox.in/ms/candidateapi/job/alljobs?compa,portal:darwinbox
 Zepto,A5,HTTPError: 403 Client Error: Forbidden for url: https://zepto.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
+ZS,A5,"ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /api/jobs?keywords=sof",portal:jibe
 1% Club,B,pay below the bar,
 Accolite software,B,Accolite is an IT services / digital-engineering consultancy (merged into Bounteous x Accolite in 2023); accolite.com TLS cert expired Jul 2025. IT services = excluded.,
 Accrete,B,pay below the bar,
