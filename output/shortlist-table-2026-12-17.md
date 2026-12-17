@@ -1,6 +1,6 @@
 # Shortlist table — 2026-12-17
 
-719 roles passed every filter; showing the top 40 (max 3 per company). 565 more pass everything except pay evidence (leads file).
+718 roles passed every filter; showing the top 40 (max 3 per company). 577 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -72,22 +72,22 @@
 | JAGGAER | Associate Developer, Agentic AI | Hyderabad, UNAVAILABLE, IN (hybrid) | 1+ yrs | 50 | [link](https://incareers-jaggaer.icims.com/jobs/4197/associate-developer%2c-agentic-ai/job) |
 | GE Vernova | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 49 | [link](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Software-Engineer_R5061653-2) |
 | Aftershoot | Cloud Platform Engineer (SDE 1) | Delhi, Delhi, India (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://careers.aftershoot.com/o/cloud-platform-engineer-sde-1) |
+| PaisaSmart | Back End Engineer | Mumbai, Maharashtra, India (hybrid) | 1+ yrs | 49 | [link](https://www.linkedin.com/jobs/view/4495596795/) |
 | Mydbops | Associate Software Developer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 49 | [link](https://www.linkedin.com/jobs/view/4500152394/) |
-| Dcluttr | Backend Developer | Gurugram, Haryana, India (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://www.linkedin.com/jobs/view/4497405422/) |
 
 ## Rejected after the title filter, by reason
 
-- title doesn't say software: 1002
-- pay below bar: 331
-- 4+ yrs asked: 264
-- 5+ yrs asked: 251
+- title doesn't say software: 1010
+- pay below bar: 330
+- 4+ yrs asked: 262
+- 5+ yrs asked: 254
 - embedded role: 160
-- 6+ yrs asked: 100
+- 6+ yrs asked: 99
 - 8+ yrs asked: 86
 - 7+ yrs asked: 72
-- crm platform role: 68
-- 10+ yrs asked: 25
-- title level: 22
+- crm platform role: 69
+- 10+ yrs asked: 26
+- title level: 23
 - pay below bar at this level: 12
 
 Examples:
