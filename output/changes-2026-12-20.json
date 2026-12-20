@@ -4,19 +4,20 @@
  "source_baseline": "2026-12-17",
  "shortlist": {
   "before": 718,
-  "now": 716
+  "now": 714
  },
  "leads": {
   "before": 577,
-  "now": 571
+  "now": 564
  },
- "added": 49,
- "added_never_seen_before": 34,
+ "added": 70,
+ "added_never_seen_before": 55,
  "added_seen_in_older_runs": 15,
  "moved_lead_to_shortlist": 0,
  "moved_shortlist_to_lead": 0,
  "left": {
   "closed: no longer on the company's board": 54,
+  "closed on LinkedIn (checked)": 30,
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 3
  },
  "sources_failing": [
@@ -180,6 +181,18 @@
   [
    "Expedia Group",
    2
+  ],
+  [
+   "ThoughtSpot",
+   1
+  ],
+  [
+   "Vahan.ai",
+   1
+  ],
+  [
+   "Zepto",
+   1
   ]
  ],
  "source_changes": [
@@ -188,6 +201,12 @@
    "before": 110,
    "now": 0,
    "delta": -110
+  },
+  {
+   "source": "LinkedIn search",
+   "before": 843,
+   "now": 816,
+   "delta": -27
   },
   {
    "source": "Tekion",
@@ -259,6 +278,12 @@
    "source": "Flex",
    "before": 5,
    "now": 2,
+   "delta": -3
+  },
+  {
+   "source": "LinkedIn company sweep",
+   "before": 239,
+   "now": 236,
    "delta": -3
   },
   {
@@ -1285,6 +1310,188 @@
     "was": "lead"
    }
   ],
+  "closed on LinkedIn (checked)": [
+   {
+    "company": "Zepto",
+    "title": "Software Development Engineer I — Infrastructure Platform",
+    "url": "https://www.linkedin.com/jobs/view/4490883666/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Vahan.ai",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4492007079/",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III Java, Spring, AWS  Microservices",
+    "url": "https://www.linkedin.com/jobs/view/4502618163/",
+    "was": "shortlist"
+   },
+   {
+    "company": "ThoughtSpot",
+    "title": "Member of technical Staff",
+    "url": "https://www.linkedin.com/jobs/view/4483028112/",
+    "was": "shortlist"
+   },
+   {
+    "company": "DKS Sports – ACC",
+    "title": "Software Engineer II - Services - Java [T500-31632]",
+    "url": "https://www.linkedin.com/jobs/view/4503461113/",
+    "was": "lead"
+   },
+   {
+    "company": "Purplle.com",
+    "title": "Software Development Engineer I- Fullstack",
+    "url": "https://www.linkedin.com/jobs/view/4462145947/",
+    "was": "lead"
+   },
+   {
+    "company": "Sprinto",
+    "title": "Full-Stack Engineer - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4499718164/",
+    "was": "lead"
+   },
+   {
+    "company": "Turium Ai",
+    "title": "Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4499932881/",
+    "was": "lead"
+   },
+   {
+    "company": "Data Eminence",
+    "title": "Software Engineer I",
+    "url": "https://www.linkedin.com/jobs/view/4502415992/",
+    "was": "lead"
+   },
+   {
+    "company": "Araizona Simplesphere Global Pvt Ltd",
+    "title": "Full Stack Engineer (Next.js & Python)",
+    "url": "https://www.linkedin.com/jobs/view/4491489173/",
+    "was": "lead"
+   },
+   {
+    "company": "Dexcom",
+    "title": "SW Development Engineer 1",
+    "url": "https://www.linkedin.com/jobs/view/4492918236/",
+    "was": "lead"
+   },
+   {
+    "company": "Sathya Educare Competency Trust",
+    "title": "Software Engineer (Full-Stack Development & IT Support)",
+    "url": "https://www.linkedin.com/jobs/view/4490839722/",
+    "was": "lead"
+   },
+   {
+    "company": "Corpay",
+    "title": "Java Assoicate Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502386012/",
+    "was": "lead"
+   },
+   {
+    "company": "RedSeal",
+    "title": "Software Engineer II, Backend",
+    "url": "https://www.linkedin.com/jobs/view/4491492883/",
+    "was": "lead"
+   },
+   {
+    "company": "MergerDomo",
+    "title": "Full Stack Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4490865570/",
+    "was": "lead"
+   },
+   {
+    "company": "Data Eminence",
+    "title": "PHP Developer",
+    "url": "https://www.linkedin.com/jobs/view/4502418946/",
+    "was": "lead"
+   },
+   {
+    "company": "NAT HABIT",
+    "title": "Backend Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4492013011/",
+    "was": "lead"
+   },
+   {
+    "company": "Vanguard",
+    "title": "Application Engineer - I",
+    "url": "https://www.linkedin.com/jobs/view/4491834475/",
+    "was": "lead"
+   },
+   {
+    "company": "Arise TechGlobal",
+    "title": "Junior Software Engineer / Developer",
+    "url": "https://www.linkedin.com/jobs/view/4490898706/",
+    "was": "lead"
+   },
+   {
+    "company": "Primetrace",
+    "title": "Backend - SDE II",
+    "url": "https://www.linkedin.com/jobs/view/4500379494/",
+    "was": "lead"
+   },
+   {
+    "company": "Osheeva",
+    "title": "Junior Software Developer",
+    "url": "https://www.linkedin.com/jobs/view/4492153724/",
+    "was": "lead"
+   },
+   {
+    "company": "Prodapt",
+    "title": "Forward Deployment Engineer-Gen AI",
+    "url": "https://www.linkedin.com/jobs/view/4503061517/",
+    "was": "lead"
+   },
+   {
+    "company": "JobSPhere",
+    "title": "Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4502441879/",
+    "was": "lead"
+   },
+   {
+    "company": "NikahForever",
+    "title": "Software Development Engineer 1",
+    "url": "https://www.linkedin.com/jobs/view/4491816896/",
+    "was": "lead"
+   },
+   {
+    "company": "TalentConnect",
+    "title": "Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4503764616/",
+    "was": "lead"
+   },
+   {
+    "company": "TalentConnect",
+    "title": "Python Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4503765503/",
+    "was": "lead"
+   },
+   {
+    "company": "Wafynet",
+    "title": "Node.JS / Python Developer",
+    "url": "https://www.linkedin.com/jobs/view/4497491217/",
+    "was": "lead"
+   },
+   {
+    "company": "Pearson",
+    "title": "Software Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4492511618/",
+    "was": "lead"
+   },
+   {
+    "company": "IntraEdge",
+    "title": "Full Stack Engineer (Java)",
+    "url": "https://www.linkedin.com/jobs/view/4492551611/",
+    "was": "lead"
+   },
+   {
+    "company": "Recrew AI",
+    "title": "AI Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4491823033/",
+    "was": "lead"
+   }
+  ],
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": [
    {
     "company": "MSCI",
@@ -1357,6 +1564,13 @@
    "score": 68
   },
   {
+   "company": "LinkedIn",
+   "title": "Software Engineer (Data)",
+   "url": "https://www.linkedin.com/jobs/view/4501920978/",
+   "pay_conf": "Likely",
+   "score": 68
+  },
+  {
    "company": "MSCI",
    "title": "Associate - Index Dividend Java developer",
    "url": "https://careers.msci.com/job/technology/mumbai/associate-index-dividend-java-developer/2026-5864",
@@ -1383,6 +1597,13 @@
    "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e",
    "pay_conf": "Strong evidence",
    "score": 64
+  },
+  {
+   "company": "Citi",
+   "title": "Java Full Stack Developer – Spring Boot & Angular",
+   "url": "https://www.linkedin.com/jobs/view/4502968273/",
+   "pay_conf": "Strong evidence",
+   "score": 63
   },
   {
    "company": "Amazon",
@@ -1574,11 +1795,32 @@
    "score": 51
   },
   {
+   "company": "Purplle.com",
+   "title": "Software Development Engineer I- Fullstack",
+   "url": "https://www.linkedin.com/jobs/view/4502078088/",
+   "pay_conf": "Unverified",
+   "score": 51
+  },
+  {
+   "company": "Nokia",
+   "title": "Applied R&D Engineer SW",
+   "url": "https://www.linkedin.com/jobs/view/4502504668/",
+   "pay_conf": "Unverified",
+   "score": 49
+  },
+  {
    "company": "Amadeus",
    "title": "Software Development Engineer - Full Stack",
    "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Software-Development-Engineer---Full-Stack_R39284",
    "pay_conf": "Unverified",
    "score": 48
+  },
+  {
+   "company": "SHIELD",
+   "title": "Software Engineer (Backend)",
+   "url": "https://www.linkedin.com/jobs/view/4502061822/",
+   "pay_conf": "Unverified",
+   "score": 47
   },
   {
    "company": "JioHotstar",
@@ -1616,6 +1858,20 @@
    "score": 45
   },
   {
+   "company": "Trafigura",
+   "title": "Associate Forward Deployed Engineer - India",
+   "url": "https://www.linkedin.com/jobs/view/4502568820/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
+   "company": "The Magnum Ice Cream Company",
+   "title": "Automation Developer",
+   "url": "https://www.linkedin.com/jobs/view/4500718550/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
    "company": "Flight Centre Travel Group",
    "title": "Junior Software Engineer - Fullstack",
    "url": "https://careers.fctgcareers.com/en/job/533931/junior-software-engineer-fullstack",
@@ -1623,11 +1879,102 @@
    "score": 43
   },
   {
+   "company": "Data Eminence",
+   "title": "PHP Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503600782/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "Allerin",
+   "title": "Junior Developer",
+   "url": "https://www.linkedin.com/jobs/view/4502819110/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "Smart Vision TechLabs",
+   "title": "Hiring: Junior Full Stack Developer (AI-Assisted Development)",
+   "url": "https://www.linkedin.com/jobs/view/4503394407/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "Info Origin Inc.",
+   "title": "Gen. AI Developer (Python+AI)",
+   "url": "https://www.linkedin.com/jobs/view/4503983803/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "Groxifi",
+   "title": "Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502933536/",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "title": "Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504521085/",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "Greenlantern",
+   "title": "Java Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502097604/",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
    "company": "Air Arabia",
    "title": "Software Engineering-Android",
    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18121/Software-Engineering-Android",
    "pay_conf": "Unverified",
    "score": 39
+  },
+  {
+   "company": "Hire Wings",
+   "title": "Integration Engineer (APIs, MCP & AI Agents)",
+   "url": "https://www.linkedin.com/jobs/view/4504325689/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
+   "company": "Trigent Software - Professional Services",
+   "title": "Platform Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501783458/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "TalentConnect",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504507025/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "TalentConnect",
+   "title": "Python Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504383996/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "Jayam Web Solutions Pvt Ltd",
+   "title": "PHP Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503352177/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "JobSPhere",
+   "title": "MERN Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503609465/",
+   "pay_conf": "Unverified",
+   "score": 34
   },
   {
    "company": "Foxit",
@@ -1649,6 +1996,13 @@
    "url": "https://avature.sandisk.com/Careers/JobDetail/Artificial-Intelligence-Machine-Learning-Engineer/3874",
    "pay_conf": "Unverified",
    "score": 33
+  },
+  {
+   "company": "Bugcrowd",
+   "title": "Software Engineer III",
+   "url": "https://www.linkedin.com/jobs/view/4503790533/",
+   "pay_conf": "Unverified",
+   "score": 30
   }
  ]
 }
