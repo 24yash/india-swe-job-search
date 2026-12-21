@@ -282,6 +282,7 @@ Eurofins,A3,"49 India software openings at your level by title, none fit (years 
 Expedia,A3,"2 India software openings at your level by title, none fit (years / pay)",workday:expedia
 Falcon,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:keka
 FedEx,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Fidelity Investments,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:xmlfeed
 Fiserv,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Flex,A3,"2 India software openings at your level by title, none fit (years / pay)",workday:flextronics
 Foodhub,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
@@ -501,7 +502,6 @@ Experian,A4,source works; no India software openings at your level today (0 othe
 Exponent Energy,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Facilio,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Fi,A4,source works; no India software openings at your level today (0 other roles read),lever:epifi
-Fidelity Investments,A4,source works; no India software openings at your level today (0 other roles read),portal:xmlfeed
 Figma,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:figma
 Flexport,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:flexport
 Flynote,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
@@ -1369,7 +1369,6 @@ Aquis Search,E4,never studied by discovery,
 Araizona Simplesphere Global Pvt Ltd,E4,never studied by discovery,
 Asper.ai,E4,never studied by discovery,
 AstroKarma,E4,never studied by discovery,
-Aventior,E4,never studied by discovery,
 Aventra.AI,E4,never studied by discovery,
 Baazi Games,E4,never studied by discovery,
 Bain & Company,E4,never studied by discovery,
@@ -1404,7 +1403,6 @@ Empower India,E4,never studied by discovery,
 Execo,E4,never studied by discovery,
 EYEGLOBAL SOLUTIONS PVT. LTD.,E4,never studied by discovery,
 FDE Times,E4,never studied by discovery,
-Ferguson India,E4,never studied by discovery,
 Fidelity International,E4,never studied by discovery,
 FlexTrade,E4,never studied by discovery,
 Foundrings LLP,E4,never studied by discovery,
@@ -1470,7 +1468,7 @@ Seceon Inc.,E4,never studied by discovery,
 Seclore,E4,never studied by discovery,
 Sherweb,E4,never studied by discovery,
 SHIELD,E4,never studied by discovery,
-Smart Vision TechLabs,E4,never studied by discovery,
+Sirion,E4,never studied by discovery,
 SolarWinds,E4,never studied by discovery,
 SOTI,E4,never studied by discovery,
 Stealth Indian Startup,E4,never studied by discovery,

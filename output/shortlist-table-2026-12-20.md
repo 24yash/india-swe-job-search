@@ -1,6 +1,6 @@
 # Shortlist table — 2026-12-20
 
-714 roles passed every filter; showing the top 40 (max 3 per company). 564 more pass everything except pay evidence (leads file).
+711 roles passed every filter; showing the top 40 (max 3 per company). 561 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -52,9 +52,9 @@
 | Qualys | Software Engineer | Pune (on-site/hybrid (check JD)) | 1+ yrs | 57 | [link](https://qualys.wd5.myworkdayjobs.com/Careers/job/Pune/Software-Engineer_R0004959) |
 | Cognite | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 56 | [link](https://www.linkedin.com/jobs/view/4450239176/) |
 | Aerospike | Software Development Engineer II - Connectors & Data Integration | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 54 | [link](https://ats.rippling.com/aerospike-inc/jobs/ab74ebfd-a8b1-48eb-a53f-d202927681e7) |
+| myKaarma | Software Developer I | Noida, Uttar Pradesh, India (on-site/hybrid (check JD)) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4498511263/) |
 | Loylogic | Java Software Engineer | Pune District, Maharashtra, India (hybrid) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4495458640/) |
 | Astranova Mobility | Full Stack Engineer | Gurugram, Haryana, India (hybrid) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4490199339/) |
-| myKaarma | Software Developer I | Noida, Uttar Pradesh, India (on-site/hybrid (check JD)) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4498511263/) |
 | Arise TechGlobal | Software Engineer | Chennai, Tamil Nadu, India (on-site/hybrid (check JD)) | 1+ yrs | 53 | [link](https://www.linkedin.com/jobs/view/4499127244/) |
 | Northern Trust | Quantitative Engineer - Associate | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 52 | [link](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Quantitative-Engineer---Associate_R162452) |
 | Air Arabia | Software Engineer-Front End | Pune, India (on-site/hybrid (check JD)) | 1+ yrs | 52 | [link](https://www.airarabiagroupcareers.com/gb/en/job/18125/Software-Engineer-Front-End) |
@@ -77,10 +77,10 @@
 
 ## Rejected after the title filter, by reason
 
-- title doesn't say software: 1002
+- title doesn't say software: 1006
 - pay below bar: 316
-- 5+ yrs asked: 261
-- 4+ yrs asked: 259
+- 4+ yrs asked: 260
+- 5+ yrs asked: 260
 - embedded role: 160
 - 6+ yrs asked: 98
 - 8+ yrs asked: 85
@@ -132,9 +132,9 @@ Examples:
 - Honeywell: Software Engr I (Bengaluru, Karnataka, India) → pay below bar at this level (Levels.fyi India SE II median TC 20.1 LPA; SE I 10.7 below bar)
 - Moody's: Financial Engineer (Gurugram, Haryana, India) → read by hand: structured-finance cash flow modelling role with an MBA or equivalent required
 - Citi: Java Spark Developer (Chennai, TN, IN) → read by hand: management position
+- Design Tokri: SDE - I (India) → posted pay 19 LPA below bar
 - Worknique Technologies: Back End Developer (India) → posted pay 4 LPA below bar
 - RecruitBots AI: Python Developer(AI) (India) → posted pay 12 LPA below bar
-- Design Tokri: SDE - I (India) → posted pay 19 LPA below bar
 - Gohil Technologies Pvt Ltd: Software engineer (C++, pyqt, Qt, VC++) (Vadodara, Gujarat, India) → posted pay 12 LPA below bar
 - SAP: Forward Deployed Engineering Expert - Application/AI/ML Engineering, SAP Industry AI (Bengaluru, Karnataka, India) → 14+ yrs asked
 - HiLo Platform Inc: Junior React Native Developer (Hyderabad, Telangana, India) → posted pay 3 LPA below bar
