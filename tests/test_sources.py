@@ -102,7 +102,7 @@ patched({"/jobs/u1": {"description": {"company": "<p>About</p>", "role": "<p>1-3
                    {"uuid": "u2", "name": "Software Engineer", "url": "https://ats.rippling.com/x/jobs/u2", "workLocation": {"label": "Austin, TX"}}]})
 jobs = list(crawl.rippling({"name": "X", "slug": "x"}))
 check("rippling: India only, description parts joined, INR range posted",
-      len(jobs) == 1 and "1-3 years" in jobs[0].text and crawl.posted_pay_lpa(jobs[0].pay_posted) == 25, jobs and (jobs[0].text, jobs[0].pay_posted))
+      len(jobs) == 1 and "1-3 years" in jobs[0].text and crawl.posted_pay(jobs[0].pay_posted) == (35, 25), jobs and (jobs[0].text, jobs[0].pay_posted))
 
 # --- Eightfold (and Microsoft through it) ---------------------------------------------------------------
 patched({"position_details": {"data": {"jobDescription": "<p>2+ years</p>", "publicUrl": "https://careers.qualcomm.com/careers/job/9"}},
@@ -516,7 +516,7 @@ got = list(zwayam.fetch({"name": "S", "base": "https://careers.s.com/s/", "domai
 check("Zwayam: pages by offset until hasMoreData ends, India part of multi-locations kept, salary only when the site shows it",
       sent == [(0, "MTE="), (2, "MTE=")] and [(j.location, j.url, bool(j.pay_posted)) for j in got][:2]
       == [("Bengaluru, Karnataka, India", "https://careers.s.com/s/job/j0", True), ("Gurugram, Haryana, India", "https://careers.s.com/s/job/j1", False)]
-      and crawl.posted_pay_lpa(got[0].pay_posted) == 25 and got[0].text.startswith("Experience: 1-3 years"), (sent, [(j.location, j.url, j.pay_posted) for j in got]))
+      and crawl.posted_pay(got[0].pay_posted) == (40, 25) and got[0].text.startswith("Experience: 1-3 years"), (sent, [(j.location, j.url, j.pay_posted) for j in got]))
 
 sf_feed = ('<rss><channel>'
            '<item><title>Java Developer (Bangalore, IN)</title><description>&lt;p&gt;2+ years&lt;/p&gt;</description><link>https://x/job/1/</link>'

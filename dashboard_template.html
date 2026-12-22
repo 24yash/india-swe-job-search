@@ -54,7 +54,7 @@
   .b-family { background: var(--warn-soft, #fff4e0); color: var(--warn, #8a5a00); }
   .b-sweet { background: var(--good-soft); color: var(--good); font-weight: 600; }
   .b-Posted, .b-Strong { background: var(--good-soft); color: var(--good); }
-  .b-Likely { background: var(--warn-soft); color: var(--warn); }
+  .b-Likely, .b-Overlap { background: var(--warn-soft); color: var(--warn); }
   .b-Unverified { background: var(--bad-soft); color: var(--bad); }
   .chips span { display: inline-block; background: var(--chip); border-radius: 4px; padding: 0 5px; margin: 0 3px 3px 0; font-size: 12px; }
   .gap span { background: var(--bad-soft); color: var(--bad); }
@@ -104,7 +104,7 @@
 <div class="bar" id="filters">
   <input type="search" id="q" placeholder="Search company, role, stack, comment…">
   <select id="city"><option value="">All cities</option></select>
-  <select id="pay"><option value="">Any pay confidence</option><option>Posted</option><option>Strong evidence</option><option>Likely</option><option>Unverified</option></select>
+  <select id="pay"><option value="">Any pay confidence</option><option>Posted</option><option>Strong evidence</option><option>Likely</option><option value="Overlap">Overlaps pay floor</option><option>Unverified</option></select>
   <select id="st"><option value="">Any status</option></select>
   <select id="exp" title="Minimum years of experience the role asks for">
     <option value="">Any experience</option><option value="1">Asks ≤ 1 yr</option><option value="2">Asks ≤ 2 yrs</option>
@@ -228,7 +228,7 @@ function jobRows() {
     if (expF && expF !== "none" && (yrs == null || yrs > +expF)) return false;
     return !q || [j.company, j.title, j.stack, j.location, j.type, m.comment].join(" ").toLowerCase().includes(q);
   });
-  const payRank = { "Posted": 3, "Strong evidence": 2, "Likely": 1, "Unverified": 0 };
+  const payRank = { "Posted": 3, "Strong evidence": 2, "Likely": 1, "Overlap": 0.5, "Unverified": 0 };
   const date = j => j.posted === "unknown" ? "" : j.posted;  // unknown dates sort as oldest
   const val = j => sortKey === "status" ? STATUSES.indexOf(mark(j.url).status)
                  : sortKey === "exp" ? (years(j) ?? 99)
@@ -255,6 +255,8 @@ function renderJobs() {
       const m = mark(j.url), id = encodeURIComponent(j.url), isOpen = open.has(j.url);
       const cls = m.status === "Skipped" || m.status === "Rejected" ? "skipped" : m.status === "Not applied" ? "" : "applied";
       const conf = esc(j.payConf.split(" ")[0]), age = ageDays(j.posted), mode = modeOf(j.location), yrs = years(j);
+      const range = j.pay.match(/^\d+(?:\.\d+)?–\d+(?:\.\d+)?/);
+      const amount = range ? range[0] : (j.payConf === "Posted" ? "≥" : "~") + j.payLpa;
       const payNote = j.pay.replace(/^(Strong|Likely ≥20|Unverified) — /, "");
       return `<tr class="${cls}">
         <td class="c-tog"><button class="toggle" data-open="${id}" title="Details: pay evidence, experience text, score breakdown">${isOpen ? "▾" : "▸"}</button></td>
@@ -263,7 +265,7 @@ function renderJobs() {
         <td class="c-role"><a class="role" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Open the posting">${esc(j.title)}</a>${j.sweet ? '<span class="badge b-sweet" title="Asks 0–1 years as its minimum (1+, 1–2, 1–3) and pay is backed by salary data">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">no longer listed · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}${j.source.startsWith("LinkedIn") ? '<span class="muted"> · via LinkedIn</span>' : ""}</td>
         <td class="c-loc" title="${esc(j.location)}">${esc(placeOf(j))}${mode ? `<span class="muted"> · ${mode}</span>` : ""}</td>
         <td class="c-exp nowrap${yrs != null && yrs >= FAR_YEARS ? " old" : ""}" title="${esc(j.expSnippet)}">${esc(j.exp)}</td>
-        <td class="c-pay nowrap" title="${esc(payNote)}"><span class="badge b-${conf}" style="margin-left:0">${conf}</span>${j.payLpa ? ` ${j.payConf === "Posted" ? "≥" : "~"}${j.payLpa} LPA` : ""}</td>
+        <td class="c-pay nowrap" title="${esc(payNote)}"><span class="badge b-${conf}" style="margin-left:0">${conf}</span>${j.payLpa ? ` ${esc(amount)} LPA` : ""}</td>
         <td class="c-stack">${chips(j.stack, "", 4)}</td>
         <td class="c-age muted nowrap${age != null && age > OLD_DAYS ? " old" : ""}" title="${age != null && age > OLD_DAYS ? "Listed since " + esc(j.posted) + ": probably an always-open posting" : "Posted " + esc(j.posted)}">${ageText(age)}</td>
         <td class="c-status"><select class="status" data-url="${id}">${STATUSES.map(s => `<option ${s === m.status ? "selected" : ""}>${s}</option>`).join("")}</select>

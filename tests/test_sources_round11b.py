@@ -204,7 +204,7 @@ check("pockethrms: a fitting title yields city/region/country, portal#JobCode li
       [(j.title, j.location, j.url.endswith("#JOB038"), j.text.startswith("Experience: 5-8 years"), j.pay_posted) for j in got]
       == [("Backend Engineer", "Bangalore, Karnataka, India", True, True, "INR 4000000 - INR 5000000")],
       [(j.title, j.location, j.url, j.text[:40], j.pay_posted) for j in got])
-check("pockethrms: posted pay is read by the pay parser as 40 LPA", got and crawl.posted_pay_lpa(got[0].pay_posted) == 40.0)
+check("pockethrms: posted pay is read by the pay parser as 40–50 LPA", got and crawl.posted_pay(got[0].pay_posted) == (50, 40))
 check("pockethrms: a 302 (session missing) raises instead of reading as no openings", raises(lambda: run_pockethrms([(302, {})])))
 check("pockethrms: a reply without Jobs raises", raises(lambda: run_pockethrms([(200, {"TotalCount": 0})])))
 big = {"TotalCount": 51, "Jobs": [dict(ph["Jobs"][0], Id=i, JobCode=f"J{i}") for i in range(50)]}
