@@ -1,0 +1,19 @@
+{
+  "boards": {
+    "boards_attempted": 894,
+    "boards_retried": 0,
+    "boards_with_errors": 71,
+    "employers_probed": 18,
+    "employers_with_level_evidence": 2,
+    "pay_lookups": 36,
+    "pay_promotions": 0,
+    "portfolio_for_review": 18,
+    "remote_for_review": 42,
+    "remote_posted_above_floor": 3,
+    "shortlist": 713,
+    "unverified": 578,
+    "verified_board_registry_size": 0,
+    "yc_checked": 20,
+    "yc_for_review": 7
+  }
+}
