@@ -622,6 +622,8 @@
       "min_quality": 10,
       "top_tier_quality": 13,
       "companies_per_run": 40,
+      "_comment_discovery": "Reserve this percentage of the rotating search budget for recent LinkedIn employers outside the bank. Zero disables discovery. Unused slots go back to the bank.",
+      "discovery_percent": 10,
       "pages": 1,
       "deep_companies_per_run": 180,
       "deep_pages": 2

@@ -304,6 +304,52 @@ check("sweep: companies whose board no script can read are searched every run, o
       set(sw[:2]) == {"Walled", "Lowq"} and len(sw) == 4, sw)
 check("sweep: the every-run flag works below the quality bar, but not for a company that pays below the bar",
       "Lowq" in sw and "Payslow" not in sw, sw)
+
+# Discovery reuses archived dashboard results. It must not change pay evidence or increase the search budget.
+settings = crawl.PROFILE["linkedin"]["company_sweep"]
+settings.update(companies_per_run=4, deep_companies_per_run=8, discovery_percent=25)
+archive = tmp / "output" / "job-archive.json"
+state = tmp / "output" / "sweep-state.json"
+args = argparse.Namespace(max_age=30)
+base = crawl.build_context(args)["sweep"]
+check("empty discovery pool keeps the existing rotation", len(base) == 6 and set(base[:2]) == {"Lowq", "Walled"})
+
+def candidate(name, seen=crawl.TODAY, **fields):
+    return dict(company=name, lastSeen=seen, source="LinkedIn (aggregator)", kind="lead",
+                title="Backend Engineer", score=45) | fields
+
+data = [candidate("Sprout"), candidate("Sprout Inc.", title="Software Engineer"), candidate("Nova Works"),
+        candidate("Old Co", crawl.days_ago(31)), candidate("Recruitment Agency"),
+        candidate("Walled Cloud"), candidate("Payslow India"), candidate("Co1"),
+        candidate("Foreign", source="company careers/ATS"), candidate("Foo", title="QA Manager"),
+        candidate("TalentSearch", score=90), candidate("Hire Agency"), candidate("Bad\nName"), candidate("<html>"), candidate("https://example.org"),
+        candidate("Already", kind="shortlist"), candidate("Future", crawl.days_ago(-1))]
+archive.write_text(json.dumps({f"https://www.linkedin.com/jobs/view/{i}/": j for i, j in enumerate(data)}))
+state.write_text(json.dumps({"walled": "2026-11-10", "already": crawl.TODAY}))
+ctx = crawl.build_context(args)
+check("one reserved slot prioritizes repeat signals and preserves pinned searches",
+      set(ctx["sweep"]) == set(base[:-1]) | {"Sprout"}, ctx["sweep"])
+check("discovery never invents a tier or pay record", "sprout" not in ctx["lookup"])
+crawl.write_bank(ctx["companies"], {}, ctx["direct"], ctx["sweep"])
+with open(tmp / "output" / f"company-bank-{crawl.TODAY}.csv") as f:
+    bank = {r["company"]: r for r in csv.DictReader(f)}
+check("scheduled employers stay visible when quiet", bank["Sprout"]["covered_by"] == "LinkedIn company sweep"
+      and bank["Sprout"]["pay"] == "unclear")
+crawl.DEEP = True
+deep = crawl.build_context(args)["sweep"]
+check("deep mode rotates more names and excludes duplicates, old leads, staffing, malformed names and aliases",
+      set(deep) - set(base) - {"Co4"} == {"Sprout", "Nova Works"} and len(deep) == 9, deep)
+crawl.DEEP = False
+state.write_text(json.dumps({"walled": "2026-11-10", "already": crawl.TODAY, "sprout": crawl.TODAY}))
+sw = crawl.build_context(args)["sweep"]
+check("resume skips discoveries already searched today", "Nova Works" in sw and "Sprout" not in sw, sw)
+settings["discovery_percent"] = 0
+check("discovery can be disabled", crawl.build_context(args)["sweep"] == base)
+settings["discovery_percent"] = 100
+check("unused slots flow back to the regular rotation", len(crawl.build_context(args)["sweep"]) == len(base))
+check("only eligible discoveries enter the sweep",
+      set(crawl.build_context(args)["sweep"]) - set(base) == {"Nova Works"}, crawl.build_context(args)["sweep"])
+
 crawl.ROOT, crawl.PROFILE = real_root, real_profile
 shutil.rmtree(tmp)
 
