@@ -2264,7 +2264,19 @@
    "type": "Streaming",
    "quality": 11,
    "pay": "unclear",
-   "pay_note": "no levels.fyi India data (checked 10 Nov 2026)"
+   "pay_note": "no levels.fyi India data (checked 10 Nov 2026)",
+   "role_pay": [
+    {
+     "title": "^Software Development Engineer\\s+(?:II|2)\\b",
+     "location": "\\b(?:Bengaluru|Bangalore)\\b",
+     "lower_lpa": 27.5,
+     "note": "Glassdoor JioHotstar SDE-2 estimated total pay 27.5–37 LPA (6 submissions); India offer reports corroborate the 20 LPA floor. Checked 22 Dec 2026.",
+     "sources": [
+      "https://www.glassdoor.co.in/Salary/JioHotstar-SDE-2-Salaries-E10477725_DAO.htm?filter.jobTitleExact=SDE-2",
+      "https://leetcode.com/discuss/post/8023770/jiohotstar-vs-airbase-paylocity-vs-keka-d2dj5/"
+     ]
+    }
+   ]
   },
   {
    "name": "Disney+ Hotstar",
@@ -3697,7 +3709,19 @@
    "quality": 11,
    "pay": "unclear",
    "pay_note": "Levels.fyi India overall and backend SE median TC in the high 20s LPA in the salary FAQs, no SDE II median confirmed (checked 17 Dec 2026)",
-   "site": "amagi.com"
+   "site": "amagi.com",
+   "role_pay": [
+    {
+     "title": "^Software Development Engineer\\s+(?:II|2)\\b",
+     "location": "\\b(?:Bengaluru|Bangalore)\\b",
+     "lower_lpa": 23,
+     "note": "Glassdoor Amagi SDE 2 reported 23–25 LPA; Weekday lists 25 LPA fixed at 3 years. Checked 22 Dec 2026.",
+     "sources": [
+      "https://www.glassdoor.co.in/Salary/Amagi-Salaries-E493135.htm?filter.jobTitleExact=Software+Development+Engineer+%28SDE%29",
+      "https://www.weekday.works/salary/what-salary-does-amagi-pay"
+     ]
+    }
+   ]
   },
   {
    "name": "Pixis",

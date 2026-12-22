@@ -1,0 +1,1671 @@
+{
+ "date": "2026-12-22",
+ "previous_run": "2026-12-20",
+ "source_baseline": "2026-12-20",
+ "shortlist": {
+  "before": 711,
+  "now": 703
+ },
+ "leads": {
+  "before": 561,
+  "now": 562
+ },
+ "added": 50,
+ "added_never_seen_before": 32,
+ "added_seen_in_older_runs": 18,
+ "moved_lead_to_shortlist": 0,
+ "moved_shortlist_to_lead": 0,
+ "left": {
+  "closed: no longer on the company's board": 54,
+  "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 2,
+  "still listed, now filtered out: 6+ yrs asked": 1
+ },
+ "sources_failing": [
+  "BukuWarung",
+  "Capillary Technologies",
+  "Curefit",
+  "Cursor",
+  "Darwinbox",
+  "Delhivery",
+  "Edelweiss",
+  "Eruditus Executive Education",
+  "HealthifyMe",
+  "Innoviti",
+  "InsuranceDekho",
+  "Invesco",
+  "Kotak Securities",
+  "LeadSquared",
+  "LetsVenture",
+  "MPL",
+  "MobiKwik",
+  "OneAssist",
+  "Perfios",
+  "PharmEasy",
+  "PhysicsWallah",
+  "Porter",
+  "Rapido",
+  "Reprise",
+  "Scripbox",
+  "Spinny",
+  "Stanza Living",
+  "Treebo Hotels",
+  "Twitter",
+  "iQuanti",
+  "upGrad"
+ ],
+ "sources_suspect": [
+  "Atlassian"
+ ],
+ "sources_failed_but_carried": [
+  "AMD",
+  "Abnormal AI",
+  "Adobe",
+  "Airbus",
+  "Aptiv",
+  "Ares Management",
+  "Aspen Technology",
+  "Booking.com",
+  "Broadcom",
+  "Cadence Design Systems",
+  "Caterpillar",
+  "Cisco",
+  "Cohesity",
+  "Commonwealth Bank of Australia",
+  "CrowdStrike",
+  "DBS",
+  "DocuSign",
+  "Flexera",
+  "GE Vernova",
+  "Global Payments Inc.",
+  "Guidewire Software",
+  "Haptik",
+  "Intel",
+  "Intercontinental Exchange",
+  "JAGGAER",
+  "Juniper Networks",
+  "KLA",
+  "Keysight Technologies",
+  "Kinaxis",
+  "LSEG",
+  "Light & Wonder",
+  "McAfee",
+  "Medpace",
+  "N-able",
+  "NVIDIA",
+  "Nasdaq",
+  "Northern Trust",
+  "Ocrolus",
+  "PayPal",
+  "Pixxel",
+  "Planview",
+  "Qubrid AI",
+  "Red Hat",
+  "ReliaQuest",
+  "S&P Global",
+  "Samsung",
+  "Sling Media",
+  "Solventum",
+  "TMUS Global Solutions",
+  "Target",
+  "Transaction Network Services (TNS)",
+  "VMware",
+  "Viasat",
+  "Visa",
+  "Xylem",
+  "Zendesk",
+  "blueorigin",
+  "eBay"
+ ],
+ "sources_failed_nothing_missing": [
+  "Agrostar",
+  "BigBasket",
+  "BlackBerry",
+  "Blueshift",
+  "Campaign Monitor",
+  "CarDekho",
+  "Citrix",
+  "Cloud Software Group",
+  "Cvent",
+  "Digit Insurance",
+  "First Citizens India",
+  "Github",
+  "Go Digit",
+  "HomeLane",
+  "Indian Energy Exchange",
+  "KreditBee",
+  "Mad Street Den",
+  "Mizuho",
+  "Moneyview",
+  "Paper Boat Drinks",
+  "Principal",
+  "Qualys",
+  "Samunnati",
+  "Shivalik Small Finance Bank",
+  "Sprinklr",
+  "Tata 1mg",
+  "Trellix",
+  "Vymo",
+  "Western Union",
+  "Yahoo",
+  "ZS",
+  "Zepto"
+ ],
+ "companies_started_hiring": [
+  [
+   "F5",
+   1
+  ],
+  [
+   "Salesforce",
+   1
+  ],
+  [
+   "TrueFoundry",
+   1
+  ]
+ ],
+ "companies_stopped_hiring": [
+  [
+   "ABC Fitness",
+   2
+  ],
+  [
+   "Confluent",
+   1
+  ],
+  [
+   "iRage",
+   2
+  ]
+ ],
+ "source_changes": [
+  {
+   "source": "Cursor",
+   "before": 87,
+   "now": 0,
+   "delta": -87
+  },
+  {
+   "source": "OpenAI",
+   "before": 904,
+   "now": 893,
+   "delta": -11
+  },
+  {
+   "source": "Tekion",
+   "before": 55,
+   "now": 45,
+   "delta": -10
+  },
+  {
+   "source": "Checkout.com",
+   "before": 148,
+   "now": 141,
+   "delta": -7
+  },
+  {
+   "source": "Motorola Solutions",
+   "before": 18,
+   "now": 11,
+   "delta": -7
+  },
+  {
+   "source": "Thermo Fisher Scientific",
+   "before": 10,
+   "now": 3,
+   "delta": -7
+  },
+  {
+   "source": "ClickHouse",
+   "before": 227,
+   "now": 221,
+   "delta": -6
+  },
+  {
+   "source": "JPMorgan Chase & Co.",
+   "before": 27,
+   "now": 21,
+   "delta": -6
+  },
+  {
+   "source": "Oracle",
+   "before": 24,
+   "now": 18,
+   "delta": -6
+  },
+  {
+   "source": "Snowflake",
+   "before": 404,
+   "now": 398,
+   "delta": -6
+  },
+  {
+   "source": "Temporal",
+   "before": 103,
+   "now": 98,
+   "delta": -5
+  },
+  {
+   "source": "GoKwik",
+   "before": 5,
+   "now": 1,
+   "delta": -4
+  },
+  {
+   "source": "NetApp",
+   "before": 14,
+   "now": 10,
+   "delta": -4
+  },
+  {
+   "source": "The Depository Trust & Clearing Corporation (DTCC)",
+   "before": 7,
+   "now": 4,
+   "delta": -3
+  },
+  {
+   "source": "ABC Fitness",
+   "before": 2,
+   "now": 0,
+   "delta": -2
+  },
+  {
+   "source": "Applied Materials India",
+   "before": 45,
+   "now": 43,
+   "delta": -2
+  },
+  {
+   "source": "Bank of America",
+   "before": 11,
+   "now": 9,
+   "delta": -2
+  },
+  {
+   "source": "Cin7",
+   "before": 12,
+   "now": 10,
+   "delta": -2
+  },
+  {
+   "source": "Citi",
+   "before": 46,
+   "now": 44,
+   "delta": -2
+  },
+  {
+   "source": "Duck Creek Technologies",
+   "before": 4,
+   "now": 2,
+   "delta": -2
+  },
+  {
+   "source": "Ema",
+   "before": 40,
+   "now": 38,
+   "delta": -2
+  },
+  {
+   "source": "Enfussion",
+   "before": 18,
+   "now": 16,
+   "delta": -2
+  },
+  {
+   "source": "Ford Motor Company",
+   "before": 2,
+   "now": 0,
+   "delta": -2
+  },
+  {
+   "source": "Google",
+   "before": 84,
+   "now": 82,
+   "delta": -2
+  },
+  {
+   "source": "Meesho",
+   "before": 64,
+   "now": 62,
+   "delta": -2
+  },
+  {
+   "source": "Micron Technology",
+   "before": 26,
+   "now": 24,
+   "delta": -2
+  },
+  {
+   "source": "NCR Corporation",
+   "before": 17,
+   "now": 15,
+   "delta": -2
+  },
+  {
+   "source": "Parspec",
+   "before": 15,
+   "now": 13,
+   "delta": -2
+  },
+  {
+   "source": "Qualcomm",
+   "before": 38,
+   "now": 36,
+   "delta": -2
+  },
+  {
+   "source": "Ramp",
+   "before": 183,
+   "now": 181,
+   "delta": -2
+  },
+  {
+   "source": "Rockwell Automation",
+   "before": 7,
+   "now": 5,
+   "delta": -2
+  },
+  {
+   "source": "Rox",
+   "before": 48,
+   "now": 46,
+   "delta": -2
+  },
+  {
+   "source": "Socure",
+   "before": 69,
+   "now": 67,
+   "delta": -2
+  },
+  {
+   "source": "Tesco",
+   "before": 12,
+   "now": 10,
+   "delta": -2
+  },
+  {
+   "source": "UiPath",
+   "before": 106,
+   "now": 104,
+   "delta": -2
+  },
+  {
+   "source": "iRage",
+   "before": 2,
+   "now": 0,
+   "delta": -2
+  },
+  {
+   "source": "Airwallex",
+   "before": 521,
+   "now": 520,
+   "delta": -1
+  },
+  {
+   "source": "Amadeus",
+   "before": 4,
+   "now": 3,
+   "delta": -1
+  },
+  {
+   "source": "Bidgely",
+   "before": 18,
+   "now": 17,
+   "delta": -1
+  },
+  {
+   "source": "BlackRock",
+   "before": 2,
+   "now": 1,
+   "delta": -1
+  },
+  {
+   "source": "Bosch",
+   "before": 88,
+   "now": 87,
+   "delta": -1
+  },
+  {
+   "source": "Broadcom/VMware",
+   "before": 14,
+   "now": 13,
+   "delta": -1
+  },
+  {
+   "source": "Bureau",
+   "before": 19,
+   "now": 18,
+   "delta": -1
+  },
+  {
+   "source": "Candescent",
+   "before": 3,
+   "now": 2,
+   "delta": -1
+  },
+  {
+   "source": "Cargill",
+   "before": 12,
+   "now": 11,
+   "delta": -1
+  },
+  {
+   "source": "CertifyOS",
+   "before": 20,
+   "now": 19,
+   "delta": -1
+  },
+  {
+   "source": "Chainguard",
+   "before": 1,
+   "now": 0,
+   "delta": -1
+  },
+  {
+   "source": "CommBank",
+   "before": 4,
+   "now": 3,
+   "delta": -1
+  },
+  {
+   "source": "Commure",
+   "before": 67,
+   "now": 66,
+   "delta": -1
+  },
+  {
+   "source": "Confluent",
+   "before": 1,
+   "now": 0,
+   "delta": -1
+  },
+  {
+   "source": "Deutsche Bank",
+   "before": 5,
+   "now": 4,
+   "delta": -1
+  },
+  {
+   "source": "Emerson",
+   "before": 76,
+   "now": 75,
+   "delta": -1
+  },
+  {
+   "source": "GitLab",
+   "before": 17,
+   "now": 16,
+   "delta": -1
+  },
+  {
+   "source": "Goldman Sachs",
+   "before": 21,
+   "now": 20,
+   "delta": -1
+  },
+  {
+   "source": "Ironclad",
+   "before": 27,
+   "now": 26,
+   "delta": -1
+  },
+  {
+   "source": "Koch",
+   "before": 2,
+   "now": 1,
+   "delta": -1
+  },
+  {
+   "source": "Kotak Mahindra Bank",
+   "before": 20,
+   "now": 19,
+   "delta": -1
+  },
+  {
+   "source": "Macquarie Group",
+   "before": 8,
+   "now": 7,
+   "delta": -1
+  },
+  {
+   "source": "Morgan Stanley",
+   "before": 2,
+   "now": 1,
+   "delta": -1
+  },
+  {
+   "source": "Moxie Beauty",
+   "before": 4,
+   "now": 3,
+   "delta": -1
+  },
+  {
+   "source": "Neuron7.ai",
+   "before": 20,
+   "now": 19,
+   "delta": -1
+  },
+  {
+   "source": "NielsenIQ",
+   "before": 2,
+   "now": 1,
+   "delta": -1
+  },
+  {
+   "source": "Nium",
+   "before": 40,
+   "now": 39,
+   "delta": -1
+  },
+  {
+   "source": "Nurix",
+   "before": 3,
+   "now": 2,
+   "delta": -1
+  },
+  {
+   "source": "Paytm",
+   "before": 188,
+   "now": 187,
+   "delta": -1
+  },
+  {
+   "source": "PhonePe",
+   "before": 16,
+   "now": 15,
+   "delta": -1
+  },
+  {
+   "source": "Protegrity",
+   "before": 9,
+   "now": 8,
+   "delta": -1
+  },
+  {
+   "source": "Pure Storage",
+   "before": 35,
+   "now": 34,
+   "delta": -1
+  },
+  {
+   "source": "Scimplify",
+   "before": 3,
+   "now": 2,
+   "delta": -1
+  },
+  {
+   "source": "Singular",
+   "before": 19,
+   "now": 18,
+   "delta": -1
+  },
+  {
+   "source": "Standard Chartered",
+   "before": 5,
+   "now": 4,
+   "delta": -1
+  },
+  {
+   "source": "Teladoc Health",
+   "before": 5,
+   "now": 4,
+   "delta": -1
+  },
+  {
+   "source": "Upstox",
+   "before": 1,
+   "now": 0,
+   "delta": -1
+  },
+  {
+   "source": "Walmart Global Tech India",
+   "before": 9,
+   "now": 8,
+   "delta": -1
+  },
+  {
+   "source": "Wayground",
+   "before": 9,
+   "now": 8,
+   "delta": -1
+  },
+  {
+   "source": "Alphonso",
+   "before": 15,
+   "now": 16,
+   "delta": 1
+  },
+  {
+   "source": "AppZen",
+   "before": 14,
+   "now": 15,
+   "delta": 1
+  },
+  {
+   "source": "Apple",
+   "before": 45,
+   "now": 46,
+   "delta": 1
+  },
+  {
+   "source": "CRED",
+   "before": 14,
+   "now": 15,
+   "delta": 1
+  },
+  {
+   "source": "Caterpillar",
+   "before": 10,
+   "now": 11,
+   "delta": 1
+  },
+  {
+   "source": "Cornerstone OnDemand",
+   "before": 6,
+   "now": 7,
+   "delta": 1
+  },
+  {
+   "source": "DHL",
+   "before": 6,
+   "now": 7,
+   "delta": 1
+  },
+  {
+   "source": "Dassault Systèmes",
+   "before": 9,
+   "now": 10,
+   "delta": 1
+  },
+  {
+   "source": "FM",
+   "before": 4,
+   "now": 5,
+   "delta": 1
+  },
+  {
+   "source": "Foxit",
+   "before": 5,
+   "now": 6,
+   "delta": 1
+  },
+  {
+   "source": "HighLevel",
+   "before": 79,
+   "now": 80,
+   "delta": 1
+  },
+  {
+   "source": "Hive",
+   "before": 75,
+   "now": 76,
+   "delta": 1
+  },
+  {
+   "source": "Ixigo",
+   "before": 0,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "MUFG Pension & Market Services",
+   "before": 5,
+   "now": 6,
+   "delta": 1
+  },
+  {
+   "source": "Metaforms",
+   "before": 3,
+   "now": 4,
+   "delta": 1
+  },
+  {
+   "source": "Moglix",
+   "before": 2,
+   "now": 3,
+   "delta": 1
+  },
+  {
+   "source": "NVIDIA",
+   "before": 15,
+   "now": 16,
+   "delta": 1
+  },
+  {
+   "source": "Neysa",
+   "before": 8,
+   "now": 9,
+   "delta": 1
+  },
+  {
+   "source": "PeopleStrong",
+   "before": 0,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Phenom",
+   "before": 9,
+   "now": 10,
+   "delta": 1
+  },
+  {
+   "source": "Philips",
+   "before": 3,
+   "now": 4,
+   "delta": 1
+  },
+  {
+   "source": "Salesforce",
+   "before": 0,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Sarvam AI",
+   "before": 45,
+   "now": 46,
+   "delta": 1
+  },
+  {
+   "source": "Saviynt",
+   "before": 62,
+   "now": 63,
+   "delta": 1
+  },
+  {
+   "source": "Tata Communications",
+   "before": 10,
+   "now": 11,
+   "delta": 1
+  },
+  {
+   "source": "Trellix",
+   "before": 1,
+   "now": 2,
+   "delta": 1
+  },
+  {
+   "source": "Unisys",
+   "before": 8,
+   "now": 9,
+   "delta": 1
+  },
+  {
+   "source": "Wadhwani AI",
+   "before": 2,
+   "now": 3,
+   "delta": 1
+  },
+  {
+   "source": "bp",
+   "before": 2,
+   "now": 3,
+   "delta": 1
+  },
+  {
+   "source": "eBay",
+   "before": 18,
+   "now": 19,
+   "delta": 1
+  },
+  {
+   "source": "American Airlines",
+   "before": 3,
+   "now": 5,
+   "delta": 2
+  },
+  {
+   "source": "Atlys",
+   "before": 21,
+   "now": 23,
+   "delta": 2
+  },
+  {
+   "source": "F5",
+   "before": 6,
+   "now": 8,
+   "delta": 2
+  },
+  {
+   "source": "Fiserv",
+   "before": 3,
+   "now": 5,
+   "delta": 2
+  },
+  {
+   "source": "GE HealthCare",
+   "before": 6,
+   "now": 8,
+   "delta": 2
+  },
+  {
+   "source": "Gartner",
+   "before": 2,
+   "now": 4,
+   "delta": 2
+  },
+  {
+   "source": "Hewlett Packard Enterprise",
+   "before": 20,
+   "now": 22,
+   "delta": 2
+  },
+  {
+   "source": "Interview Kickstart",
+   "before": 12,
+   "now": 14,
+   "delta": 2
+  },
+  {
+   "source": "Larsen & Toubro",
+   "before": 348,
+   "now": 350,
+   "delta": 2
+  },
+  {
+   "source": "Redis",
+   "before": 24,
+   "now": 26,
+   "delta": 2
+  },
+  {
+   "source": "Refold AI",
+   "before": 12,
+   "now": 14,
+   "delta": 2
+  },
+  {
+   "source": "TrueFoundry",
+   "before": 0,
+   "now": 2,
+   "delta": 2
+  },
+  {
+   "source": "VMware",
+   "before": 14,
+   "now": 16,
+   "delta": 2
+  },
+  {
+   "source": "Bazaarvoice",
+   "before": 16,
+   "now": 19,
+   "delta": 3
+  },
+  {
+   "source": "Cisco",
+   "before": 146,
+   "now": 149,
+   "delta": 3
+  },
+  {
+   "source": "Falcon",
+   "before": 3,
+   "now": 6,
+   "delta": 3
+  },
+  {
+   "source": "Flex",
+   "before": 2,
+   "now": 5,
+   "delta": 3
+  },
+  {
+   "source": "GE Vernova",
+   "before": 52,
+   "now": 55,
+   "delta": 3
+  },
+  {
+   "source": "Gen Digital",
+   "before": 71,
+   "now": 74,
+   "delta": 3
+  },
+  {
+   "source": "ION",
+   "before": 107,
+   "now": 110,
+   "delta": 3
+  },
+  {
+   "source": "Trane Technologies",
+   "before": 7,
+   "now": 10,
+   "delta": 3
+  },
+  {
+   "source": "Zendesk",
+   "before": 1,
+   "now": 4,
+   "delta": 3
+  },
+  {
+   "source": "Notion",
+   "before": 172,
+   "now": 176,
+   "delta": 4
+  },
+  {
+   "source": "Honeywell",
+   "before": 31,
+   "now": 36,
+   "delta": 5
+  },
+  {
+   "source": "Intel",
+   "before": 26,
+   "now": 33,
+   "delta": 7
+  },
+  {
+   "source": "Amazon",
+   "before": 228,
+   "now": 243,
+   "delta": 15
+  }
+ ],
+ "left_roles": {
+  "closed: no longer on the company's board": [
+   {
+    "company": "Google",
+    "title": "Software Engineer, Security/Privacy",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782",
+    "was": "shortlist"
+   },
+   {
+    "company": "Goldman Sachs",
+    "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+    "url": "https://higher.gs.com/roles/189478",
+    "was": "shortlist"
+   },
+   {
+    "company": "Oracle",
+    "title": "Forward Deployed Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354709",
+    "was": "shortlist"
+   },
+   {
+    "company": "Nike",
+    "title": "Software Engineer I, ITC",
+    "url": "https://careers.nike.com/zh-tw/software-engineer-i-itc/job/R-97110",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813496",
+    "was": "shortlist"
+   },
+   {
+    "company": "NetApp",
+    "title": "Software Engineer",
+    "url": "https://careers.netapp.com/job/bengaluru/software-engineer/27600/104754824160",
+    "was": "shortlist"
+   },
+   {
+    "company": "Microsoft",
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
+    "was": "shortlist"
+   },
+   {
+    "company": "Oracle",
+    "title": "Application Solution Developer 1",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352828",
+    "was": "shortlist"
+   },
+   {
+    "company": "Goldman Sachs",
+    "title": "Asset & Wealth Management-AM Mosaic Technology-Hyderabad-Associate-Software Engineering",
+    "url": "https://higher.gs.com/roles/186503",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer II - Java",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817306",
+    "was": "shortlist"
+   },
+   {
+    "company": "Parspec",
+    "title": "Software Engineer - 1 (Backend)",
+    "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
+    "was": "shortlist"
+   },
+   {
+    "company": "Citi",
+    "title": "Java Fullstack Developer",
+    "url": "https://citi.eightfold.ai/careers/job/859038291520",
+    "was": "shortlist"
+   },
+   {
+    "company": "ABC Fitness",
+    "title": "Junior AI Engineer-2",
+    "url": "https://abcfinancial.wd5.myworkdayjobs.com/ABCFinancialServices/job/Hyderabad-Office-India/Junior-AI-Engineer-2_REQ-1701",
+    "was": "shortlist"
+   },
+   {
+    "company": "ABC Fitness",
+    "title": "Junior AI Engineer-1",
+    "url": "https://abcfinancial.wd5.myworkdayjobs.com/ABCFinancialServices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700",
+    "was": "shortlist"
+   },
+   {
+    "company": "Goldman Sachs",
+    "title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru",
+    "url": "https://higher.gs.com/roles/185273",
+    "was": "shortlist"
+   },
+   {
+    "company": "Citi",
+    "title": "Python Developer",
+    "url": "https://citi.eightfold.ai/careers/job/859039106932",
+    "was": "shortlist"
+   },
+   {
+    "company": "Confluent",
+    "title": "Software Developer - Confluent",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=139000",
+    "was": "shortlist"
+   },
+   {
+    "company": "Goldman Sachs",
+    "title": "Software Engineer, Global Investment Research, Agentic Systems",
+    "url": "https://higher.gs.com/roles/187976",
+    "was": "shortlist"
+   },
+   {
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Workplace Productivity",
+    "url": "https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-workplace-productivity",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III - Java, Spring Framework, AWS",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806736",
+    "was": "shortlist"
+   },
+   {
+    "company": "Oracle",
+    "title": "Platform Software Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348618",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III-Java Full Stack",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805374",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III - Java, React, Cloud",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810487",
+    "was": "shortlist"
+   },
+   {
+    "company": "Qualcomm",
+    "title": "Associate Engineer",
+    "url": "https://careers.qualcomm.com/careers/job/446722449458",
+    "was": "shortlist"
+   },
+   {
+    "company": "Walmart Global Tech India",
+    "title": "SOFTWARE ENGINEER III (iOS Engineer)",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SOFTWARE-ENGINEER-III--iOS-Engineer-_R-2604865",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III Java Springboot AWS",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800940",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III ( Java, AWS, SQL)",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806703",
+    "was": "shortlist"
+   },
+   {
+    "company": "Tesco",
+    "title": "Software development Engineer II",
+    "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Software-development-Engineer-II/205276",
+    "was": "shortlist"
+   },
+   {
+    "company": "Amazon",
+    "title": "Software Development Engineer, Tax Engine Services",
+    "url": "https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services",
+    "was": "shortlist"
+   },
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer III - Java , AWS,  Automation Testing",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814716",
+    "was": "shortlist"
+   },
+   {
+    "company": "BlackRock",
+    "title": "Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate",
+    "url": "https://careers.blackrock.com/job/gurgaon/python-developer-and-enterprise-reporting-snowflake-power-bi-sql-blackrock-global-markets-associate/45831/103520748448",
+    "was": "shortlist"
+   },
+   {
+    "company": "Kotak Mahindra Bank",
+    "title": "Software Engineering I_SUPPORT SERVICES-CTO - In House Engineering_Bangalore",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/266823",
+    "was": "shortlist"
+   },
+   {
+    "company": "iRage",
+    "title": "Software Developer (Client Interaction)",
+    "url": "https://irage.in/job_descriptions.php?jd_id=66",
+    "was": "shortlist"
+   },
+   {
+    "company": "Trimble",
+    "title": "Software Engineer II",
+    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/Software-Engineer-II_R56695-1",
+    "was": "shortlist"
+   },
+   {
+    "company": "Parspec",
+    "title": "Software Engineer - 2 (Backend)",
+    "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+    "was": "shortlist"
+   },
+   {
+    "company": "iRage",
+    "title": "Desktop and Data Center Engineer",
+    "url": "https://irage.in/job_descriptions.php?jd_id=25",
+    "was": "shortlist"
+   },
+   {
+    "company": "NetApp",
+    "title": "Software Engineer",
+    "url": "https://careers.netapp.com/job/hyderabad/software-engineer/27600/101580580864",
+    "was": "shortlist"
+   },
+   {
+    "company": "Air Arabia",
+    "title": "Software Engineer-Front End",
+    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18125/Software-Engineer-Front-End",
+    "was": "lead"
+   },
+   {
+    "company": "Air Arabia",
+    "title": "Software Engineer - Sitecore",
+    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18122/Software-Engineer-Sitecore",
+    "was": "lead"
+   },
+   {
+    "company": "Air Arabia",
+    "title": "Software Engineer-iOS",
+    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18123/Software-Engineer-iOS",
+    "was": "lead"
+   },
+   {
+    "company": "Air Arabia",
+    "title": "Crew Optimization Developer - Ahmedabad",
+    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18263/Crew-Optimization-Developer-Ahmedabad",
+    "was": "lead"
+   },
+   {
+    "company": "Air Arabia",
+    "title": "Crew Optimization Developer",
+    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18265/Crew-Optimization-Developer",
+    "was": "lead"
+   },
+   {
+    "company": "Rockwell Automation",
+    "title": "Software Engineer",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Pune-India/Software-Engineer_R26-7485",
+    "was": "lead"
+   },
+   {
+    "company": "Rockwell Automation",
+    "title": "Software Engineer",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Pune-India/Software-Engineer_R26-7483",
+    "was": "lead"
+   },
+   {
+    "company": "Cin7",
+    "title": "Intermediate Software Engineer",
+    "url": "https://jobs.lever.co/cin7/8425c23b-07db-4e15-a713-4af987f539b7",
+    "was": "lead"
+   },
+   {
+    "company": "PUMA Group",
+    "title": "Software Engineer II (Full Stack) - Consumer Intelligence & Engagement",
+    "url": "https://about.puma.com/en/jobs/software-engineer-ii-full-stack-consumer-intelligence-engagement-r43593",
+    "was": "lead"
+   },
+   {
+    "company": "Air Arabia",
+    "title": "Software Engineering-Android",
+    "url": "https://www.airarabiagroupcareers.com/gb/en/job/18121/Software-Engineering-Android",
+    "was": "lead"
+   },
+   {
+    "company": "GoKwik",
+    "title": "Software Development Engineer - II",
+    "url": "https://gokwik.keka.com/careers/jobdetails/173718",
+    "was": "lead"
+   },
+   {
+    "company": "Deutsche Bank",
+    "title": "Technical specialist- Backend Engineer (L3), AS",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/Technical-specialist--Backend-Engineer--L3---AS_R0448756",
+    "was": "lead"
+   },
+   {
+    "company": "GoKwik",
+    "title": "Software Development Engineer II (Backend)",
+    "url": "https://gokwik.keka.com/careers/jobdetails/167257",
+    "was": "lead"
+   },
+   {
+    "company": "Cornerstone OnDemand",
+    "title": "Software Engineer",
+    "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11818?c=cornerstone",
+    "was": "lead"
+   },
+   {
+    "company": "Nurix",
+    "title": "AI Engineer",
+    "url": "https://nurix.keka.com/careers/jobdetails/18025",
+    "was": "lead"
+   },
+   {
+    "company": "DHL",
+    "title": "Data Engineer & Analyst – Data Pipelines & Analytics (Backend)",
+    "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV378103ENAPACEXTERNAL/Data-Engineer-Analyst-Data-Pipelines-Analytics-Backend",
+    "was": "lead"
+   },
+   {
+    "company": "Bosch",
+    "title": "AI & Backend Software Engineer – Intellectual Property Rights(Python / FastAPI / GenAI)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162220979-ai-backend-software-engineer-intellectual-property-rights-python-fastapi-genai-",
+    "was": "lead"
+   }
+  ],
+  "still listed, now filtered out: 6+ yrs asked": [
+   {
+    "company": "Applied Materials India",
+    "title": "C# Developer",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChennaiIND/C--Developer_R2635826",
+    "was": "shortlist"
+   }
+  ],
+  "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": [
+   {
+    "company": "Rockwell Automation",
+    "title": "MDM Engineer – Customer",
+    "url": "https://www.linkedin.com/jobs/view/4504545385/",
+    "was": "lead"
+   },
+   {
+    "company": "Rockwell Automation",
+    "title": "MDM Engineer – Customer",
+    "url": "https://www.linkedin.com/jobs/view/4504549221/",
+    "was": "lead"
+   }
+  ]
+ },
+ "added_roles": [
+  {
+   "company": "Amazon",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "url": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics",
+   "pay_conf": "Strong evidence",
+   "score": 82
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer III, AI/ML, Core",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/78839696687276742",
+   "pay_conf": "Strong evidence",
+   "score": 82
+  },
+  {
+   "company": "Citi",
+   "title": "Junior Angular Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859039588139",
+   "pay_conf": "Strong evidence",
+   "score": 68
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, GroceryX",
+   "url": "https://www.amazon.jobs/en/jobs/10630984/software-development-engineer-ii-groceryx",
+   "pay_conf": "Strong evidence",
+   "score": 66
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, WWGST",
+   "url": "https://www.amazon.jobs/en/jobs/10630985/software-development-engineer-ii-wwgst",
+   "pay_conf": "Strong evidence",
+   "score": 66
+  },
+  {
+   "company": "Salesforce",
+   "title": "Software Engineering MTS",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273",
+   "pay_conf": "Strong evidence",
+   "score": 66
+  },
+  {
+   "company": "TrueFoundry",
+   "title": "Growth Engineer",
+   "url": "https://app.careerpuck.com/job-board/truefoundry/job/5516548008?gh_jid=5516548008",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "Apple",
+   "title": "ML System Software Engineer",
+   "url": "https://jobs.apple.com/en-in/details/200702422/ml-system-software-engineer",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "Trimble",
+   "title": "Software Engineer II",
+   "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/API-Developer_R54701-1",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "Citi",
+   "title": "Junior iOS Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859039586951",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "Nike",
+   "title": "Software Engineer II,ITC",
+   "url": "https://careers.nike.com/zh-tw/software-engineer-ii-itc/job/R-99144",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Asset & Wealth Management-AM Mosaic Technology-Hyderabad-Associate-Software Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4485483062/",
+   "pay_conf": "Strong evidence",
+   "score": 65
+  },
+  {
+   "company": "Citi",
+   "title": "Java Developer",
+   "url": "https://citi.eightfold.ai/careers/job/859039258220",
+   "pay_conf": "Strong evidence",
+   "score": 64
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer 2",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054138",
+   "pay_conf": "Strong evidence",
+   "score": 64
+  },
+  {
+   "company": "Parspec",
+   "title": "Software Engineer - 1 (Backend)",
+   "url": "https://www.linkedin.com/jobs/view/4491702018/",
+   "pay_conf": "Strong evidence",
+   "score": 64
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Fintelligence Agentic",
+   "url": "https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-fintelligence-agentic",
+   "pay_conf": "Strong evidence",
+   "score": 63
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
+   "url": "https://higher.gs.com/roles/169324",
+   "pay_conf": "Strong evidence",
+   "score": 63
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Engineering-L2-Bengaluru-Associate-Software Engineering",
+   "url": "https://higher.gs.com/roles/185238",
+   "pay_conf": "Strong evidence",
+   "score": 63
+  },
+  {
+   "company": "JPMorgan Chase & Co.",
+   "title": "Software Engineer III - Fullstack",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818718",
+   "pay_conf": "Strong evidence",
+   "score": 62
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Smart Commerce, Central Seller Fulfillment",
+   "url": "https://www.amazon.jobs/en/jobs/10634074/software-development-engineer-ii-smart-commerce-central-seller-fulfillment",
+   "pay_conf": "Strong evidence",
+   "score": 61
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Product and Offers Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience",
+   "pay_conf": "Strong evidence",
+   "score": 61
+  },
+  {
+   "company": "Honeywell",
+   "title": "Software Engr II",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161284",
+   "pay_conf": "Strong evidence",
+   "score": 61
+  },
+  {
+   "company": "JPMorgan Chase & Co.",
+   "title": "Software Engineer III - Java, Spring Framework, AWS",
+   "url": "https://www.linkedin.com/jobs/view/4502637915/",
+   "pay_conf": "Strong evidence",
+   "score": 60
+  },
+  {
+   "company": "F5",
+   "title": "Software Development Engineer II - Gainsight",
+   "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Software-Development-Engineer-III_RP1038184",
+   "pay_conf": "Likely",
+   "score": 59
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Networking Software Engineer – Data Plane",
+   "url": "https://careers.hpe.com/us/en/job/1219753/Networking-Software-Engineer-Data-Plane",
+   "pay_conf": "Strong evidence",
+   "score": 59
+  },
+  {
+   "company": "Thales",
+   "title": "Python Backend Developer",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Noida-Berger-Tower/Senior-Technical-Lead---Java_R0348884-1",
+   "pay_conf": "Strong evidence",
+   "score": 59
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Tax Engine Services",
+   "url": "https://www.linkedin.com/jobs/view/4470997141/",
+   "pay_conf": "Strong evidence",
+   "score": 57
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Workplace Productivity",
+   "url": "https://www.linkedin.com/jobs/view/4473558957/",
+   "pay_conf": "Strong evidence",
+   "score": 55
+  },
+  {
+   "company": "WEX",
+   "title": "Software Development Engineer 3",
+   "url": "https://careers.wexinc.com/us/en/job/R17300/Software-Development-Engineer-3",
+   "pay_conf": "Strong evidence",
+   "score": 54
+  },
+  {
+   "company": "Honeywell",
+   "title": "Software Engr II",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163913",
+   "pay_conf": "Strong evidence",
+   "score": 51
+  },
+  {
+   "company": "Air Arabia",
+   "title": "Software Engineer-Front End",
+   "url": "https://www.airarabiagroupcareers.com/sa/ar/job/18125/Software-Engineer-Front-End",
+   "pay_conf": "Unverified",
+   "score": 52
+  },
+  {
+   "company": "bp",
+   "title": "Software Engineer",
+   "url": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/India---Pune/Software-Engineer_RQ116898",
+   "pay_conf": "Unverified",
+   "score": 52
+  },
+  {
+   "company": "Cornerstone OnDemand",
+   "title": "AI Engineer",
+   "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12002?c=cornerstone",
+   "pay_conf": "Unverified",
+   "score": 52
+  },
+  {
+   "company": "Air Arabia",
+   "title": "Software Engineer - Sitecore",
+   "url": "https://www.airarabiagroupcareers.com/sa/ar/job/18122/Software-Engineer-Sitecore",
+   "pay_conf": "Unverified",
+   "score": 51
+  },
+  {
+   "company": "Air Arabia",
+   "title": "Software Engineer-iOS",
+   "url": "https://www.airarabiagroupcareers.com/sa/ar/job/18123/Software-Engineer-iOS",
+   "pay_conf": "Unverified",
+   "score": 51
+  },
+  {
+   "company": "Ixigo",
+   "title": "Backend Engineer (Java / .NET)",
+   "url": "https://jobs.smartrecruiters.com/ixigo/744000168169259-backend-engineer-java-net-",
+   "pay_conf": "Unverified",
+   "score": 50
+  },
+  {
+   "company": "GE Vernova",
+   "title": "Software Engineer",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Software-Engineer_R5061622-2",
+   "pay_conf": "Unverified",
+   "score": 49
+  },
+  {
+   "company": "Cornerstone OnDemand",
+   "title": "Associate AI Engineer",
+   "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11998?c=cornerstone",
+   "pay_conf": "Unverified",
+   "score": 47
+  },
+  {
+   "company": "Air Arabia",
+   "title": "Crew Optimization Developer - Ahmedabad",
+   "url": "https://www.airarabiagroupcareers.com/sa/ar/job/18263/Crew-Optimization-Developer-Ahmedabad",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
+   "company": "Air Arabia",
+   "title": "Crew Optimization Developer",
+   "url": "https://www.airarabiagroupcareers.com/sa/ar/job/18265/Crew-Optimization-Developer",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
+   "company": "PUMA Group",
+   "title": "Software Engineer II (Full stack) - Consumer Intelligence & Engagement",
+   "url": "https://about.puma.com/en/jobs/software-engineer-ii-full-stack-consumer-intelligence-engagement-r44267",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "Rockwell Automation",
+   "title": "MDM Engineer – Customer",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Pune-India/MDM-Engineer---Customer_R26-9316",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "Air Arabia",
+   "title": "Software Engineering-Android",
+   "url": "https://www.airarabiagroupcareers.com/sa/ar/job/18121/Software-Engineering-Android",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
+   "company": "Unisys",
+   "title": "Dotnet Developer",
+   "url": "https://unisys.wd5.myworkdayjobs.com/External/job/Bangalore-KA-India/Dotnet-Developer_REQ576879",
+   "pay_conf": "Unverified",
+   "score": 38
+  },
+  {
+   "company": "AppZen",
+   "title": "AI/ML Engineer",
+   "url": "https://jobs.lever.co/appzen/4db3ad03-1d05-4bff-b371-2667a31595ed",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
+   "company": "FM",
+   "title": "Software Engineer IND",
+   "url": "https://talent500.com/jobs/fmindia/senior-software-engineer-fullstack-bengaluru-T500-31702/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "DHL",
+   "title": "BI & Data Engineer (Frontend & Backend)",
+   "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV396910ENAPACEXTERNAL/BI-Data-Engineer-Frontend-Backend",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "DHL",
+   "title": "Data Engineer & Analyst – Data Pipelines & Analytics (Backend)",
+   "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV398728ENAPACEXTERNAL/Data-Engineer-Analyst-Data-Pipelines-Analytics-Backend",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "American Airlines",
+   "title": "Engineer, IT Software",
+   "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-hyderabad-T500-30613/",
+   "pay_conf": "Unverified",
+   "score": 28
+  },
+  {
+   "company": "American Airlines",
+   "title": "Engineer, IT Software",
+   "url": "https://talent500.com/jobs/aatechhubindia/engineer-it-software-java-fullstack-hyderabad-T500-30728/",
+   "pay_conf": "Unverified",
+   "score": 28
+  }
+ ]
+}
