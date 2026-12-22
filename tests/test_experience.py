@@ -157,19 +157,19 @@ check("a lone number before 'Y' in a title is not years ('Y Combinator')", row i
 row, _ = crawl.evaluate(job("Software Engineer III", "1 year of experience with software development."), company, 30)
 check("a level-III title asking 1 year is kept but is not a sweet spot", row and row["sweet_spot"] == "", row and row["sweet_spot"])
 
-P = crawl.posted_pay_lpa
+P = crawl.posted_pay
 for text in ["Wellbeing that works: INR 10 Lakh medical insurance fully covered by the company",
              "Group Mediclaim insurance coverage of INR 500,000 for employee + spouse",
              "has empowered 5 lakhs+ businesses, including India's leading enterprises",
              "Professional Development: We fund up to INR 1L annually, for your personal growth. What is your expected CTC (in LPA)?"]:
-    check(f"a rupee figure that is not pay is ignored in a description: {text[:45]!r}", P(text, free_text=True) is None, P(text, free_text=True))
+    check(f"a rupee figure that is not pay is ignored in a description: {text[:45]!r}", P(text, free_text=True) == (None, None), P(text, free_text=True))
     r, why = crawl.evaluate(job("Software Engineer", text + ". 1+ years of experience in Java"), company, 30)
     check(f"…and the role is kept: {text[:30]!r}", r is not None and r["pay_conf"] == "Strong evidence", why)
 # (a range written "5.5 - 6.5 LPA" reads as its top, as before: reading the low end would drop "15-25 LPA" roles)
-for text, want in [("Salary Range  5.5 - 6.5 LPA", 6.5), ("CTC / Compensation : ₹3.4 LPA", 3.4), ("Pay is ₹10 lakh to ₹18 lakh a year", 10),
-                   ("Salary Scale   INR 5,00,000 – 16,00,000 per year", 5), ("Full-time · ₹4–6 LPA · 1–2 years", 6), ("CTC: 28 LPA fixed", 28)]:
-    check(f"pay stated in a description is still read: {text!r} -> {want}", P(text, free_text=True) == want, P(text, free_text=True))
-check("a pay field is read as before, with no context needed", P("INR 700000 - INR 1000000 per year") == 7 and P("₹25L - ₹40L") == 25)
+for text, want in [("Salary Range  5.5 - 6.5 LPA", 6.5), ("CTC / Compensation : ₹3.4 LPA", 3.4), ("Pay is ₹10 lakh to ₹18 lakh a year", 18),
+                   ("Salary Scale   INR 5,00,000 – 16,00,000 per year", 16), ("Full-time · ₹4–6 LPA · 1–2 years", 6), ("CTC: 28 LPA fixed", 28)]:
+    check(f"pay stated in a description is still read: {text!r} -> {want}", P(text, free_text=True)[0] == want, P(text, free_text=True))
+check("a pay field is read as before, with no context needed", P("INR 700000 - INR 1000000 per year") == (10, 7) and P("₹25L - ₹40L") == (40, 25))
 
 N = crawl.note_pay_lpa
 for note, want in [("Levels.fyi India L3 44.8, L4 71.8 LPA median TC", 44.8), ("Levels.fyi India L1 18.6, L2 32.3 LPA — benchmark", 32.3),
@@ -195,19 +195,32 @@ check("same role, same evidence class: the company that pays more ranks higher a
 PP = crawl.posted_pay
 for text, free, want in [
     ("₹1.5 Lakh per month", False, (18.0, None)), ("₹10 Lakh per month", False, (120.0, None)), ("₹3 Lakh Crore", False, (None, None)),
-    ("₹1,50,000 - ₹2,50,000 per month", False, (18.0, None)), ("CTC: INR 2,00,000 per month", True, (24.0, None)),
+    ("₹1,50,000 - ₹2,50,000 per month", False, (30.0, 18.0)), ("CTC: INR 2,00,000 per month", True, (24.0, None)),
     ("CTC 25 LPA (22 fixed + 3 variable)", True, (25.0, None)), ("CTC 25 LPA (22 LPA fixed + 3 LPA variable)", True, (22.0, None)),
     ("Salary 30 LPA plus 5 lakh joining bonus and ₹10L ESOPs", True, (30.0, None)),
     ("Salary: 28 LPA. We also give 5 lakh family health insurance", True, (28.0, None)),
     ("CTC ₹ 28 LPA + joining bonus", True, (28.0, None)),
-    ("18-24 LPA", False, (24.0, 18.0)), ("₹ 18-24 LPA", False, (24.0, 18.0)), ("₹25L - ₹40L", False, (25.0, None)),
+    ("Referral bonus\nGreat Place to Work\n\n₹22,00,000 - ₹29,00,000 a year", True, (29, 22)),
+    ("18-24 LPA", False, (24.0, 18.0)), ("₹ 18-24 LPA", False, (24.0, 18.0)), ("₹25L - ₹40L", False, (40.0, 25.0)),
     ("INR 12,00,000.", False, (12.0, None)), ("inr 25 lakh", False, (25.0, None)), ("has empowered 5 lakhs+ businesses", True, (None, None)),
 ]:
     check(f"posted pay: {text!r} -> {want}", PP(text, free_text=free) == want, PP(text, free_text=free))
 jd1 = "1-2 years of software development experience with Java. "
+for amount in ("₹15L – ₹30L • Offers Bonus", "₹15–30L", "INR 15,00,000–30,00,000",
+               "15 lakh to 30 lakh", "₹1.5M — ₹3M", "₹125K–₹250K per month"):
+    role = job("Software Engineer I", jd1)
+    role.pay_posted = amount
+    r, why = crawl.evaluate(role, company, 30)
+    check(f"overlap preserved for {amount}", r and r["pay_conf"] == "Overlap" and r["pay_lpa"] == 15
+          and not r["sweet_spot"] and r["pay"].startswith("15–30"), (PP(amount), why))
+for amount, expected in [("₹20L – ₹30L", "Posted"), ("₹12L – ₹19L", None), ("₹15L–₹20L", "Overlap")]:
+    r, why = crawl.evaluate(job("Software Engineer", jd1 + "Salary " + amount), company, 30)
+    check(f"range boundary for {amount}", (r and r["pay_conf"]) == expected, why)
+for amount in ("Salary ₹15L – ₹30L joining bonus", "Health insurance ₹15L – ₹30L per year"):
+    check("a benefit range is ignored", PP(amount, free_text=True) == (None, None), PP(amount, free_text=True))
 row, why = crawl.evaluate(job("Software Engineer", jd1 + "Salary: 18-24 LPA"), company, 30)
 check("a posted range that reaches the bar is kept, shown as a range and scored on its low end",
-      row is not None and row["pay_conf"] == "Posted" and row["pay"].startswith("18–24") and row["pay_lpa"] == 18.0, (row and (row["pay"], row["pay_lpa"]), why))
+      row is not None and row["pay_conf"] == "Overlap" and not row["sweet_spot"] and row["pay"].startswith("18–24") and row["pay_lpa"] == 18.0, (row and (row["pay"], row["pay_lpa"]), why))
 row, why = crawl.evaluate(job("Software Engineer", jd1 + "Salary: 12-16 LPA"), company, 30)
 check("a posted range wholly below the bar is still dropped", row is None and "below bar" in why, why)
 row, why = crawl.evaluate(job("Software Engineer", jd1 + "CTC 25 LPA (22 fixed + 3 variable)"), company, 30)

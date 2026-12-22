@@ -1257,55 +1257,53 @@ NOT_PAY_CONTEXT = re.compile(r"insur|mediclaim|medical|health|\bcover|reimburs|a
                              r"|raised|revenue|turnover|valuation|customers|businesses|merchants|\busers\b|\bloans?\b|disburs|\baum\b|\bgmv\b|transactions"
                              r"|crore|students|learners|sellers|drivers|employees|members|partners|downloads|volume", re.I)
 PAY_UNIT = r"(?:(?i:lakhs?|lacs?|lpa|crores?|cr)\b|[KkLM]\b)"
-PAY_MONTHLY = re.compile(r"^\s*(?:(?:-|–|to)\s*(?:₹|INR)?\s*[\d,.]+\s*" + PAY_UNIT + r"?\s*)?(?:per month|a month|monthly|/\s*month|p\.?\s?m\b)", re.I)
+PAY_NUMBER = r"\d+(?:,\d+)*(?:\.\d+)?"
+PAY_AMOUNT = re.compile(
+    rf"(?:(?P<currency>₹|(?i:INR))\s*)?(?P<first>{PAY_NUMBER})(?:\s*(?P<unit>{PAY_UNIT}))?"
+    rf"(?:\s*(?:[-–—]|(?i:to))\s*(?:₹|(?i:INR))?\s*(?P<last>{PAY_NUMBER})(?:\s*(?P<last_unit>{PAY_UNIT}))?)?"
+)
+PAY_MONTHLY = re.compile(r"^\s*(?:per month|a month|monthly|/\s*month|p\.?\s?m\b)", re.I)
 # one part of a package, not the package: "25 LPA (22 fixed + 3 variable)", "5 lakh joining bonus", "₹10L ESOPs"
 PAY_PART = re.compile(r"^\s*(?:(?:lpa|lakhs?|lacs?)\s+)?(?:(?:in|of|as|worth of)\s+)?(?:variable|bonus|esops?|stocks?|equity|rsus?|joining|sign[- ]?on|retention|buy[- ]?out|relocation|notice)", re.I)
 
 
 def posted_pay(s, free_text=False):
-    """(LPA, range_low) for a posted INR amount, or (None, None). LPA is the lowest figure that carries a unit, as
-    before: a range written '18-24 LPA' reads as 24, so the keep/drop gate never drops a role whose range reaches
-    the bar; range_low is then 18, for display and scoring. A range with units on both ends ('₹25L - ₹40L') reads as 25.
-    free_text=True is for a whole job description rather than a pay field: only figures in a pay context count."""
+    """Return (upper LPA, lower LPA) for a range, (amount, None) for a single figure."""
     if not s or not re.search(r"₹|INR|LPA|lakh|lac", s, re.I):
         return None, None
-    found = []  # (LPA, start, end, range_low)
 
-    def add(value, m, low=None):
+    def lpa(number, unit):
+        scale = {"k": 1_000, "m": 1_000_000, "": 1}.get(unit.lower(), 100_000)
+        return float(number.replace(",", "")) * scale / 100_000
+
+    found = []
+    for m in PAY_AMOUNT.finditer(s):
+        unit = m["unit"] or m["last_unit"] or ""
+        last_unit = m["last_unit"] or unit
+        if not m["currency"] and not re.fullmatch(r"lpa|lakhs?|lacs?", unit, re.I):
+            continue
+        if unit.lower().startswith("cr") or last_unit.lower().startswith("cr"):
+            continue
         after = s[m.end(): m.end() + 45]
-        if re.match(r"\s*(?:lakhs?\s*)?(?:crores?|cr\b)|\+\s*[a-z]", after, re.I):
-            return  # "₹3 lakh crore" is a business volume; "5 lakhs+ businesses" is a count
-        if PAY_PART.match(after) or (free_text and re.search(r"insur|mediclaim", re.split(r"[.;\n]", after)[0], re.I)):
-            return  # a pay component, or "5 lakh family health insurance" (same sentence only)
-        if PAY_MONTHLY.match(after):  # "INR 2,00,000 per month", "₹1,50,000 - ₹2,50,000 per month"
-            value, low = value * 12, low and low * 12
-        found.append((value, m.start(), m.end(), low))
-
-    for m in re.finditer(r"(?:₹|INR)\s*([\d,.]+)\s*(" + PAY_UNIT + r")?", s):
-        try:
-            n = float(m.group(1).replace(",", "").rstrip("."))
-        except ValueError:
+        if re.match(r"\s*(?:lakhs?\s*)?(?:crores?|cr\b)|\+\s*[a-z]", after, re.I) or PAY_PART.match(after):
             continue
-        unit = (m.group(2) or "").lower()
-        if unit.startswith("cr"):
-            continue
-        n *= {"k": 1e3, "m": 1e6}.get(unit, 1e5 if unit else 1)
-        add(n / 1e5, m)
-    for m in re.finditer(r"(?:(\d+(?:\.\d+)?)\s*(?:-|–|to)\s*)?(\d+(?:\.\d+)?)\s*(?:LPA|lakhs?|lacs?)\b", s, re.I):
-        add(float(m.group(2)), m, float(m.group(1)) if m.group(1) else None)
-    if free_text:  # benefit wording counts before the figure or right after it: "₹28 LPA + joining bonus" is still pay
-        found = [f for f in found if PAY_CONTEXT.search(s[max(0, f[1] - 60): f[2] + 30])
-                 and not NOT_PAY_CONTEXT.search(s[max(0, f[1] - 50): f[2] + 14])]
-    found = [f for f in found if 1 <= f[0] <= 500]
+        if free_text:
+            if not PAY_CONTEXT.search(s[max(0, m.start() - 60): m.end() + 30]):
+                continue
+            before = s[max(0, m.start() - 50):m.start()].rsplit("\n\n", 1)[-1]
+            if NOT_PAY_CONTEXT.search(before + s[m.start():m.end() + 14]):
+                continue
+            if re.search(r"insur|mediclaim", re.split(r"[.;\n]", after)[0], re.I):
+                continue
+        periods = 12 if PAY_MONTHLY.match(after) else 1
+        low = round(lpa(m["first"], unit) * periods, 6)
+        high = round(lpa(m["last"], last_unit) * periods, 6) if m["last"] else low
+        if 1 <= low <= high <= 500:
+            found.append((low, high))
     if not found:
         return None, None
-    value, _, _, low = min(found, key=lambda f: f[0])
-    return value, (low if low is not None and 1 <= low < value else None)
-
-
-def posted_pay_lpa(s, free_text=False):
-    """Lowest INR figure in a posted range, as LPA. None if no INR amount. See posted_pay()."""
-    return posted_pay(s, free_text)[0]
+    low, high = min(found)
+    return high, low if low < high else None
 
 
 WHOLE_LADDER = re.compile(r"overall|all[- ]levels|no level split|^\W*median\b|(?<!associate )(?<!senior )(?<!junior )\b(?:SW?E|software engineer)\s+(?:overall\s+)?(?:median|tc range)", re.I)
@@ -1491,8 +1489,9 @@ def evaluate(job, company, max_age):
     if pay_lpa is not None and pay_lpa < PROFILE["min_pay_lpa"]:
         return None, f"posted pay {pay_lpa:.0f} LPA below bar"
     if pay_lpa is not None:
-        # a range written "18-24 LPA" passes the gate on its top; it is shown as a range and scored on its low end
-        pay_conf, pay_txt = "Posted", (f"{pay_low:g}–{pay_lpa:g}" if pay_low else f"≥{pay_lpa:.0f}") + f" (Posted: {job.pay_posted[:60] or 'JD'})"
+        pay_conf = "Overlap" if pay_low is not None and pay_low < PROFILE["min_pay_lpa"] else "Posted"
+        amount = f"{pay_low:g}–{pay_lpa:g}" if pay_low else f"≥{pay_lpa:g}"
+        pay_txt = f"{amount} ({pay_conf}: {job.pay_posted[:60] or 'JD'})"
         pay_lpa = pay_low or pay_lpa
     elif company["pay"] == "likely" and has_salary_data(company["pay_note"]):
         pay_conf, pay_txt = "Strong evidence", f"Strong — {company['pay_note']} (total comp, not fixed CTC)"
