@@ -244,20 +244,22 @@ def candidates(portfolios, sources):
             names.add(row["company"])
             activity[row["company"]] += int(bool(row["jobs"]))
     failures = {}
+    missing = set()
     for x in sources:
         note = (c.load_raw(x["name"])[1] or {}).get("note", "")
         if note:
             failures[x["name"]] = note[:160]
-            if re.search(r"\b(?:404|403)\b", note):
+            if re.search(r"\b404\b", note):
+                missing.add(x["name"])
                 names.add(x["name"])
     save(c.OUT / "board-health.json", failures)
     history = read(c.OUT / "probe-history.json", {})
     def rank(name):
         tier = tracked.get(c.norm(name), {})
-        return (history.get(name, ""), name not in portfolios, "404" not in failures.get(name, ""),
+        return (history.get(name, ""), name not in missing, name not in portfolios,
                 -activity[name], tier.get("pay") != "likely", name.casefold())
     return sorted((n for n in names if eligible(n) and tracked.get(c.norm(n), {}).get("pay") != "below"
-                   and (n in failures or not any(c.same_or_alias(c.norm(n), k) for k in direct))), key=rank)
+                   and (n in missing or not any(c.same_or_alias(c.norm(n), k) for k in direct))), key=rank)
 
 
 def linked_refs(links):
@@ -301,9 +303,11 @@ def probe(slug, platform, paused):
 def discover(folder, deep):
     yc_scan(folder, deep)
     links = portfolio(folder, deep)
+    portfolio_names = list(links)
     remote_openings(folder, deep)
-    for row in csv_rows(c.OUT / "remote-india.csv"):
-        links.setdefault(row["company"], set())
+    remote_names = [row["company"] for row in csv_rows(c.OUT / "remote-india.csv")]
+    for name in remote_names:
+        links.setdefault(name, set())
     sources = [x for x in c.company_sources() if x["ats"] != "linkedin"]
     known = bank()
     registry = c.OUT / "verified-boards.json"
@@ -317,12 +321,14 @@ def discover(folder, deep):
         queue = [n for n in candidates(links, sources) if history.get(n) != c.TODAY]
         save(plan, queue if deep else queue[:18])
     queue = read(plan, [])
-    fallback = [name for name in read(c.OUT / "board-health.json", {})
-                if eligible(name) and known.get(c.norm(name), {}).get("pay") != "below"]
     startup = [v["company"] for v in read(c.OUT / "yc-discovery.json", {}).values()
                if v["checked"] == c.TODAY and v["jobs"]]
-    additional = list(dict.fromkeys([*links, *startup, *fallback]))
-    save(folder / "extra-searches.json", additional if deep else additional[:8])
+    save(folder / "extra-searches.json", {
+        "portfolio": portfolio_names,
+        "remote": remote_names,
+        "startup": startup,
+        "fallback": list(read(c.OUT / "board-health.json", {})),
+    })
     paused = set()
     for i, name in enumerate(queue, 1):
         if history.get(name) == c.TODAY:
@@ -453,6 +459,33 @@ def boards(folder, deep):
             print(f"Boards {len(done)}/{len(sources)} • {name}", flush=True)
 
 
+def extra_companies(groups, baseline, below, state, deep):
+    """Share normal search slots across feeds, rotating least recently searched employers first."""
+    if isinstance(groups, list):  # A refresh started before grouped checkpoints.
+        groups = {"saved": groups}
+    taken = {c.norm(n) for n in baseline} | below
+
+    def candidates_for(names):
+        for name in sorted(dict.fromkeys(names), key=lambda n: state.get(c.norm(n), "")):
+            key = c.norm(name)
+            if not eligible(name) or state.get(key) == c.TODAY:
+                continue
+            if any(c.same_or_alias(key, k) for k in taken) or c.board_returns_postings(name):
+                continue
+            taken.add(key)
+            yield name
+
+    feeds = collections.deque(candidates_for(names) for names in groups.values())
+    selected = []
+    while feeds and (deep or len(selected) < 8):
+        feed = feeds.popleft()
+        name = next(feed, None)
+        if name:
+            selected.append(name)
+            feeds.append(feed)
+    return selected
+
+
 def linkedin(folder, deep):
     ctx = c.build_context(argparse.Namespace(max_age=c.PROFILE["max_age_days"]))
     sources = [x for x in ctx["companies"] if x["ats"] == "linkedin"]
@@ -466,14 +499,11 @@ def linkedin(folder, deep):
         path = folder / ("sweep.json" if sweep else "roles.json")
         progress = read(path, {"done": 0})
         if sweep:
-            ordered = list(x["sweep_companies"])
-            keys = {c.norm(n) for n in ordered}
-            for name in extra:
-                k = c.norm(name)
-                if k not in keys and k not in x["skip_companies"] and eligible(name) and not c.board_returns_postings(name):
-                    ordered.append(name)
-                    keys.add(k)
-            x["sweep_companies"] = progress.setdefault("companies", ordered)
+            if "companies" not in progress:
+                base = x["sweep_companies"]
+                progress["companies"] = base + extra_companies(
+                    extra, base, x["skip_companies"], ctx["sweep_state"], deep)
+            x["sweep_companies"] = progress["companies"]
         x.update(query_progress=progress, progress_path=path)
         save(path, progress)
     def run(x):
