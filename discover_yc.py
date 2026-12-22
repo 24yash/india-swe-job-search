@@ -84,7 +84,7 @@ def csv_value(value):
     return "'" + text if text.lstrip().startswith(("=", "+", "-", "@")) else text
 
 
-def discover(fetch, out, known, limit):
+def discover(fetch, out, known, limit, checkpoint=False):
     cache = out / "yc-discovery.json"
     previous = json.loads(cache.read_text()) if cache.exists() else {}
     companies = {}
@@ -109,6 +109,9 @@ def discover(fetch, out, known, limit):
                 raise ValueError(f"Malformed job for {slug}")
             jobs.append({k: job.get(k) or "" for k in JOB_FIELDS})
         companies[slug].update(checked=crawl.TODAY, jobs=jobs)
+        if checkpoint:
+            crawl.write_atomic(cache, json.dumps(companies, ensure_ascii=False))
+            print(f"YC {slug} • {len(jobs)} postings", flush=True)
 
     rows = {}
     cutoff = crawl.days_ago(crawl.PROFILE["max_age_days"])
@@ -145,7 +148,7 @@ def main():
             raise ValueError(f"Unexpected HTTP {response.status_code} for {path}")
         return response.text
 
-    boards = json.loads((crawl.ROOT / "companies.json").read_text())["companies"]
+    boards = crawl.company_sources()
     known = {crawl.norm(c["name"]) for c in boards + crawl.TIERS["known"]}
     discover(fetch, crawl.OUT, known, args.limit)
 

@@ -13,3 +13,19 @@ output/raw/.*.tmp
 # Local startup discovery cache and review list
 output/yc-discovery.json
 output/yc-openings.csv
+
+# Private research, per-query checkpoints and recovery state
+output/.refresh-run.lock
+output/refresh-run.json
+output/refresh-run.tmp
+output/refresh-runs/
+output/pre-refresh-*/
+output/.pre-refresh-*/
+output/portfolio-openings.csv
+output/remote-india.csv
+output/pay-review-*.csv
+output/pay-checks.json
+output/board-health.json
+output/probe-history.json
+output/verified-boards.json
+tests/fixtures/golden_texts.json

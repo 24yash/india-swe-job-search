@@ -31,6 +31,8 @@ from pathlib import Path
 
 import requests
 
+import pay_checks
+
 ROOT = Path(__file__).parent
 OUT = ROOT / "output"
 UA = {"User-Agent": "Mozilla/5.0 (job-search research script; read-only)"}
@@ -110,12 +112,27 @@ SESSION = requests.Session()  # some boards (Microsoft) rate-limit cookieless cl
 SESSION.headers.update(UA)
 
 
+def retry_delay(response, attempt):
+    fallback = 3 * 2 ** attempt
+    header = getattr(response, "headers", {}).get("Retry-After", "")
+    if header.isdigit():
+        return max(fallback, int(header))
+    if header:
+        from email.utils import parsedate_to_datetime
+        try:
+            return max(fallback, parsedate_to_datetime(header).timestamp() - time.time())
+        except (ValueError, TypeError, OverflowError):
+            pass
+    return fallback
+
+
 def get(url, **kw):
     for attempt in range(5):
         r = SESSION.get(url, timeout=30, **kw)
         if r.status_code != 429:
             break
-        time.sleep(2 ** attempt * 3)  # rate limited: back off and retry
+        if attempt < 4:
+            time.sleep(retry_delay(r, attempt))
     r.raise_for_status()
     return r.json()
 
@@ -133,7 +150,7 @@ def post(url, body, **kw):
         if r.status_code != 429 and r.status_code < 500:
             break
         if attempt < 4:
-            time.sleep(2 ** attempt * 3)
+            time.sleep(retry_delay(r, attempt))
     r.raise_for_status()
     return r.json()
 
@@ -792,6 +809,8 @@ def li_get(url, **params):
     so stop instead of waiting on it for hours; the caller keeps what it already has."""
     while True:
         with LI_LOCK:
+            if LI_STATE["strikes"] >= 4:
+                raise RateLimited("Stopping both LinkedIn passes after repeated 429s")
             wait = LI_STATE["last"] + PROFILE["linkedin"]["seconds_between_requests"] - time.time()
             if wait > 0:
                 time.sleep(wait)
@@ -803,13 +822,15 @@ def li_get(url, **params):
             LI_STATE["strikes"] += 1
             if LI_STATE["strikes"] >= 4:
                 raise RateLimited("LinkedIn returned 429 four times in a row; stopping LinkedIn for this run")
-            time.sleep(30 * 2 ** (LI_STATE["strikes"] - 1))  # 30s, 60s, 120s
+            time.sleep(max(30 * 2 ** (LI_STATE["strikes"] - 1), retry_delay(r, 0)))
 
 
 def linkedin_cards(params, max_results):
     """One LinkedIn guest search, paged. Yields (job id, title, company, location, date, company LinkedIn page) per card."""
     for start in range(0, max_results, 25):
         r = li_get(f"{LI_API}/seeMoreJobPostings/search", **params, start=start)
+        if r.status_code not in (200, 204):
+            raise requests.HTTPError(f"LinkedIn search status {r.status_code}")
         if r.status_code != 200 or "base-card" not in r.text:
             return
         for card in r.text.split("<li>")[1:]:
@@ -848,7 +869,10 @@ def linkedin(c):
     c["searched"] = []
     label = "company sweep" if c.get("sweep_companies") is not None else "role search"
     last_save = time.time()
+    progress = c.get("query_progress")
     for n, (params, limit, only) in enumerate(searches, 1):
+        if progress is not None and n <= progress["done"]:
+            continue
         if n % 20 == 0 or n == len(searches):  # the LinkedIn passes are the slow part, so show where they are
             print(f"  LinkedIn {label}: {n}/{len(searches)} searches, {len(seen)} postings so far", file=sys.stderr, flush=True)
         if n > 1 and c.get("checkpoint") and time.time() - last_save >= cfg.get("checkpoint_seconds", 120):
@@ -859,6 +883,8 @@ def linkedin(c):
         yield from linkedin_search(c, params, limit, only, seen)
         if only:  # mark a company searched only once its search has finished, so an interrupted one is redone
             c["searched"].extend(only)
+        if progress is not None:
+            c["save_query"](n, len(searches))
 
 
 def linkedin_search(c, params, limit, only, seen):
@@ -937,6 +963,18 @@ def norm(name):
 
 
 TIERS = json.loads((ROOT / "tiers.json").read_text())
+PAY_FILE = OUT / "pay-checks.json"
+PAY_CHECKS = json.loads(PAY_FILE.read_text()) if PAY_FILE.exists() else {}
+
+
+def company_sources():
+    sources = json.loads((ROOT / "companies.json").read_text())["companies"]
+    registry = OUT / "verified-boards.json"
+    if registry.exists():
+        additions = json.loads(registry.read_text())
+        sources = [additions.pop(c["name"], c) for c in sources]
+        sources.extend(additions.values())
+    return sources
 
 
 def words(name):
@@ -1536,6 +1574,15 @@ def evaluate(job, company, max_age):
         amount = f"{pay_low:g}–{pay_lpa:g}" if pay_low else f"≥{pay_lpa:g}"
         pay_txt = f"{amount} ({pay_conf}: {job.pay_posted[:60] or 'JD'})"
         pay_lpa = pay_low or pay_lpa
+    elif (role_pay := next((entry for entry in company.get("role_pay", [])
+                            if entry["lower_lpa"] >= PROFILE["min_pay_lpa"]
+                            and re.search(entry["title"], job.title, re.I)
+                            and re.search(entry["location"], job.location, re.I)), None)) is not None:
+        pay_conf, pay_txt = "Likely", f"Likely ≥{PROFILE['min_pay_lpa']:g} — {role_pay['note']}"
+        pay_lpa = role_pay["lower_lpa"]
+    elif company["pay"] == "unclear" and (verified := pay_checks.match(
+            PAY_CHECKS, job.company, job.title, PROFILE["min_pay_lpa"], TODAY)):
+        pay_conf, pay_txt = "Likely", "Likely — " + verified
     elif company["pay"] == "likely" and has_salary_data(company["pay_note"]):
         pay_conf, pay_txt = "Strong evidence", f"Strong — {company['pay_note']} (total comp, not fixed CTC)"
         pay_lpa = note_pay_lpa(company["pay_note"])
@@ -1702,6 +1749,14 @@ def crawl(company, ctx):
     started = time.time()
     jobs, err, unread = [], None, ""
     is_li = company["ats"] == "linkedin"
+    if is_li and "query_progress" in company:
+        progress = company["query_progress"]
+        jobs = [j for j in load_raw(company["name"])[0] if j.url in progress.get("urls", [])]
+        def save_query(n, total):
+            checkpoint(company, jobs, ctx)
+            progress.update(done=n, total=total, urls=[j.url for j in jobs])
+            write_atomic(company["progress_path"], json.dumps(progress))
+        company["save_query"] = save_query
     if is_li:  # lets the LinkedIn fetcher save progress on a timer, between searches
         company["checkpoint"] = lambda: checkpoint(company, jobs, ctx)
     try:
@@ -1715,6 +1770,10 @@ def crawl(company, ctx):
     except Exception as e:  # one broken board should not kill the run; keep what it fetched before failing
         err = f"{type(e).__name__}: {str(e)[:120]}"
     board_note = ""
+    if is_li and err and "query_progress" in company:
+        checkpoint(company, jobs, ctx)
+        print(f"{company['name']}: paused {err}", flush=True)
+        return company["name"], err
     if is_li:
         kept, st = keep_open_earlier(company["name"], jobs, ctx["max_age"])
         note = (f"{len(jobs)} fresh + {len(kept)} earlier kept ({st['unchecked']} past the window awaiting a check); "
@@ -1779,6 +1838,11 @@ def keep_open_earlier(name, fresh, max_age):
         if status == "error":
             continue  # this posting's page failed; don't let one stuck posting block every later check
         updates[li_job_id(j.url)] = {"status": status, "checked": TODAY}
+        if len(updates) % 20 == 0:
+            with LIVENESS_LOCK:
+                saved = json.loads(LIVENESS_FILE.read_text()) if LIVENESS_FILE.exists() else {}
+                saved.update(updates)
+                write_atomic(LIVENESS_FILE, json.dumps(saved))
     with LIVENESS_LOCK:  # merge only our changes: the other pass may have saved in the meantime
         current = json.loads(LIVENESS_FILE.read_text()) if LIVENESS_FILE.exists() else {}
         current.update(updates)
@@ -1818,7 +1882,8 @@ def checkpoint(company, jobs, ctx):
         state = ctx["sweep_state"]
         state.update({norm(n): TODAY for n in company.get("searched", [])})
         write_atomic(OUT / "sweep-state.json", json.dumps(state, indent=0))
-        evaluate_all(ctx, quiet=jobs is not None)
+        if "query_progress" not in company:
+            evaluate_all(ctx, quiet=jobs is not None)
 
 
 def write_bank(companies, activity, direct, sweep):
@@ -1904,7 +1969,7 @@ def discovery_searches(known, state, max_age, slots):
 
 
 def build_context(args):
-    companies = json.loads((ROOT / "companies.json").read_text())["companies"]
+    companies = company_sources()
     excluded = [x.lower() for x in PROFILE["exclude_companies"]]
     companies = [c for c in companies if c["name"].lower() not in excluded]
 
@@ -1913,7 +1978,7 @@ def build_context(args):
     for c in companies:
         e = evidence.get(norm(c["name"]))
         if e:
-            c.update({k: e[k] for k in ("pay", "pay_note", "below_title") if k in e})
+            c.update({k: e[k] for k in ("pay", "pay_note", "below_title", "role_pay") if k in e})
     direct = {norm(c["name"]) for c in companies if c["ats"] != "linkedin"}
     # A board that is failing or reads no postings at all may be a broken read (a changed API, a 403), not an empty
     # board, so its company stays in the LinkedIn sweep pool; only boards that actually return postings replace it.
