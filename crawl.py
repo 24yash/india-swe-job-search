@@ -1788,8 +1788,9 @@ def write_bank(companies, activity, direct, sweep):
     swept = {norm(n) for n in sweep}
     tracked = {norm(c["name"]): c for c in TIERS["known"]}
     tracked.update({norm(c["name"]): c for c in companies if c["ats"] != "linkedin"})
-    for name, act in activity.items():  # companies discovered this run (not yet in tiers.json)
-        if norm(name) not in tracked and act["leads"]:
+    active = [n for n, act in activity.items() if act["leads"] or act["fitting"]]
+    for name in active + sweep:
+        if norm(name) not in tracked:
             tracked[norm(name)] = {"name": name, "type": "Discovered via LinkedIn — add to tiers.json", "quality": 0,
                                    "pay": "unclear", "pay_note": "not yet checked"}
     rows = []
@@ -1818,6 +1819,46 @@ def board_returns_postings(name):
     jobs, meta = load_raw(name)
     note = (meta or {}).get("note", "")
     return bool(jobs) and (not note or note.startswith("DetailsUnread"))  # some descriptions unread is still a good read
+
+
+def discovery_searches(known, state, max_age, slots):
+    """Rotate recent LinkedIn employers without adding unreviewed names to the pay bank."""
+    archive = OUT / "job-archive.json"
+    if not slots or not archive.exists():
+        return []
+    cutoff = days_ago(max_age)
+    titles = collections.defaultdict(set)
+    best = {}
+    for url, job in json.loads(archive.read_text()).items():
+        if job.get("kind") not in ("lead", "shortlist") or job.get("source") != "LinkedIn (aggregator)":
+            continue
+        if not re.fullmatch(r"https://www\.linkedin\.com/jobs/view/\d+/?", url):
+            continue
+        seen = job.get("lastSeen", "")
+        if not cutoff <= seen <= TODAY or not title_ok(job.get("title", "")):
+            continue
+        name = job.get("company", "").strip()
+        key = norm(name)
+        if not key or key in known or state.get(key) == TODAY:
+            continue
+        if len(name) > 120 or not name.isprintable() or re.search(r"[<>@]|://", name) or is_excluded_company(name):
+            continue
+        # A reposting agency can dominate the archive without representing a hiring team.
+        if re.search(r"\b(?:talent|jobs|hire|recruit|staffing|test company\b)", name, re.I):
+            continue
+        titles[key].add(title_key(job["title"]))
+        best[key] = max(best.get(key, ()), (job.get("score", 0), seen, -len(name), name))
+
+    # Unsearched employers come first. Prefer high-scoring roles and distinct titles over repost volume.
+    candidates = sorted(best, key=lambda k: (state.get(k, ""), -best[k][0], -len(titles[k]), k))
+    result = []
+    for key in candidates:
+        if any(same_or_alias(key, k) for k in known):
+            continue
+        result.append(best[key][-1])
+        if len(result) == slots:
+            break
+    return result
 
 
 def build_context(args):
@@ -1865,8 +1906,13 @@ def build_context(args):
     # every run, on top of the rotating budget: LinkedIn is the only way the pipeline reads them (tiers.json "linkedin_every_run").
     # They are sweep candidates whatever their quality; one that gains a direct source or turns out to pay below the bar drops out.
     every = {norm(c["name"]) for c in TIERS["known"] if c.get("linkedin_every_run")}
-    budget = PROFILE["linkedin"]["company_sweep"]["deep_companies_per_run" if DEEP else "companies_per_run"]
-    sweep = [n for n in sweep if norm(n) in every] + [n for n in sweep if norm(n) not in every][:budget]
+    settings = PROFILE["linkedin"]["company_sweep"]
+    budget = settings["deep_companies_per_run" if DEEP else "companies_per_run"]
+    percent = max(0, min(100, settings.get("discovery_percent", 10)))
+    discoveries = discovery_searches(direct | evidence.keys(), state, args.max_age, int(budget * percent / 100))
+    pinned = [n for n in sweep if norm(n) in every]
+    rotating = [n for n in sweep if norm(n) not in every]
+    sweep = pinned + discoveries + rotating[:budget - len(discoveries)]
     below = {norm(c["name"]) for c in TIERS["known"] if c.get("pay") == "below"}
     # Titles each company lists on its own board: a LinkedIn posting is a duplicate only if its title is
     # there too (some companies post roles on LinkedIn that their board doesn't show).
