@@ -8462,13 +8462,13 @@
   },
   {
    "name": "Abnormal AI",
-   "ats": "greenhouse",
-   "slug": "abnormalsecurity",
+   "ats": "ashby",
+   "slug": "Abnormal.ai",
    "type": "Email-security AI startup",
    "quality": 11,
    "pay": "likely",
    "pay_note": "LeetCode SDE-2 Bangalore offer TC 53 LPA (1 report, Nov 2023); no Levels.fyi India data",
-   "found_by": "pending-companies round (21 Nov 2026)"
+   "found_by": "Ashby public board (22 Dec 2026)"
   },
   {
    "name": "Inovalon",
@@ -9609,6 +9609,486 @@
    "pay": "unclear",
    "pay_note": "not yet checked",
    "found_by": "round eleven (21 Nov 2026)"
+  },
+  {
+   "name": "Abacus Insights",
+   "ats": "greenhouse",
+   "slug": "abacusinsights",
+   "type": "Healthcare data",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "AiPrise",
+   "ats": "ashby",
+   "slug": "aiprise",
+   "type": "Fintech compliance",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Alpaca",
+   "ats": "greenhouse",
+   "slug": "alpaca",
+   "type": "Brokerage infrastructure",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "AlphaSense",
+   "ats": "greenhouse",
+   "slug": "alphasense",
+   "type": "Market intelligence",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Apollo.io",
+   "ats": "ashby",
+   "slug": "apollo",
+   "type": "Sales intelligence",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Appian",
+   "ats": "greenhouse",
+   "slug": "appian",
+   "type": "Enterprise software",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Aria Networks",
+   "ats": "greenhouse",
+   "slug": "arianetworksinc",
+   "type": "AI networking",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Avoca",
+   "ats": "ashby",
+   "slug": "avoca",
+   "type": "AI for home services",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "BJAK",
+   "ats": "ashby",
+   "slug": "bjakcareer",
+   "type": "Insurance technology",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Black Duck",
+   "ats": "greenhouse",
+   "slug": "blackduck",
+   "type": "Application security",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Bloomreach",
+   "ats": "greenhouse",
+   "slug": "bloomreach",
+   "type": "E-commerce software",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Bugcrowd",
+   "ats": "greenhouse",
+   "slug": "bugcrowd",
+   "type": "Crowdsourced security",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Certa",
+   "ats": "ashby",
+   "slug": "certa",
+   "type": "Third-party risk management",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Coupa",
+   "ats": "lever",
+   "slug": "coupa",
+   "type": "Business spend management",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Cyara",
+   "ats": "lever",
+   "slug": "cyara",
+   "type": "Customer experience testing",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "d-Matrix",
+   "ats": "ashby",
+   "slug": "d-Matrix",
+   "type": "AI hardware",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Deliveroo",
+   "ats": "greenhouse",
+   "slug": "deliveroo",
+   "type": "Delivery marketplace",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Drivetrain",
+   "ats": "lever",
+   "slug": "drivetrain",
+   "type": "Financial planning",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "DualEntry",
+   "ats": "ashby",
+   "slug": "dualentry",
+   "type": "Accounting software",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "ElevenLabs",
+   "ats": "ashby",
+   "slug": "elevenlabs",
+   "type": "Voice AI",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Encord",
+   "ats": "ashby",
+   "slug": "encord",
+   "type": "AI data platform",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "FloQast",
+   "ats": "lever",
+   "slug": "floqast",
+   "type": "Accounting software",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "G2",
+   "ats": "ashby",
+   "slug": "g2",
+   "type": "Software marketplace",
+   "quality": 11,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "GoGuardian",
+   "ats": "greenhouse",
+   "slug": "goguardian",
+   "type": "Education technology",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Handshake",
+   "ats": "ashby",
+   "slug": "handshake",
+   "type": "Hiring platform",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Harvey",
+   "ats": "ashby",
+   "slug": "harvey",
+   "type": "Legal AI",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Ivanti",
+   "ats": "greenhouse",
+   "slug": "a3c41b8b71eff8c4",
+   "type": "Enterprise security",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "JumpCloud",
+   "ats": "lever",
+   "slug": "jumpcloud",
+   "type": "Identity management",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Kong",
+   "ats": "ashby",
+   "slug": "kong",
+   "type": "API infrastructure",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Loopio",
+   "ats": "ashby",
+   "slug": "loopio",
+   "type": "Proposal management",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Matillion",
+   "ats": "lever",
+   "slug": "matillion",
+   "type": "Data integration",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Megaport",
+   "ats": "lever",
+   "slug": "megaport",
+   "type": "Cloud networking",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Motive",
+   "ats": "greenhouse",
+   "slug": "gomotive",
+   "type": "Fleet technology",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Omnidian",
+   "ats": "lever",
+   "slug": "omnidian",
+   "type": "Solar technology",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "PDI Technologies",
+   "ats": "lever",
+   "slug": "pditechnologies",
+   "type": "Retail software",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Plane",
+   "ats": "ashby",
+   "slug": "plane",
+   "type": "Project management",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Reo.Dev",
+   "ats": "ashby",
+   "slug": "reo-dev",
+   "type": "Developer marketing",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Samsara",
+   "ats": "greenhouse",
+   "slug": "samsara",
+   "type": "Connected operations",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Showpad",
+   "ats": "greenhouse",
+   "slug": "showpad",
+   "type": "Sales enablement",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "SingleStore",
+   "ats": "greenhouse",
+   "slug": "singlestore",
+   "type": "Database platform",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "SurveyMonkey",
+   "ats": "ashby",
+   "slug": "surveymonkey",
+   "type": "Survey platform",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Tilt Finance",
+   "ats": "ashby",
+   "slug": "tilthq",
+   "type": "Consumer finance",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Veeva Systems",
+   "ats": "lever",
+   "slug": "veeva",
+   "type": "Life sciences software",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Vonage",
+   "ats": "greenhouse",
+   "slug": "vonage",
+   "type": "Cloud communications",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Xometry",
+   "ats": "greenhouse",
+   "slug": "xometry",
+   "type": "Manufacturing marketplace",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Zapier",
+   "ats": "ashby",
+   "slug": "zapier",
+   "type": "Workflow automation",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "Zinnia",
+   "ats": "greenhouse",
+   "slug": "zinnia",
+   "type": "Insurance technology",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "ZoomInfo",
+   "ats": "greenhouse",
+   "slug": "zoominfo",
+   "type": "Sales intelligence",
+   "quality": 10,
+   "pay": "unclear",
+   "pay_note": "not yet checked",
+   "found_by": "India listings on public board (22 Dec 2026)"
   }
  ]
 }

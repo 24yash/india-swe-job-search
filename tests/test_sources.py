@@ -27,6 +27,20 @@ def check(name, cond, detail=""):
         failures.append(name)
 
 
+catalog = json.loads((crawl.ROOT / "companies.json").read_text())["companies"]
+boards = [c for c in catalog if c["ats"] in {"ashby", "greenhouse", "lever"}]
+check("each source owns a distinct cache file", len({crawl.raw_path(c["name"]) for c in catalog}) == len(catalog))
+check("source names are unique after employer normalization", len({crawl.norm(c["name"]) for c in catalog}) == len(catalog))
+check("no duplicate hosted boards under alternate names",
+      len({(c["ats"], c.get("region", ""), c["slug"].casefold()) for c in boards}) == len(boards))
+check("hosted boards have slugs, pay evidence fields and valid quality scores",
+      all(c["slug"].strip() and c["pay"] in {"likely", "unclear", "below"}
+          and (c["pay"] == "unclear" or c["pay_note"].strip()) and 0 <= c["quality"] <= 15 for c in boards))
+abnormal = next(c for c in boards if c["name"] == "Abnormal AI")
+check("Abnormal AI uses the new Ashby board and keeps its original cache key",
+      (abnormal["ats"], abnormal["slug"]) == ("ashby", "Abnormal.ai"))
+
+
 class FakeResponse:
     def __init__(self, text="", data=None):
         self.text, self._data, self.status_code, self.ok = text, data, 200, True
