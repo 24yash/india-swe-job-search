@@ -360,18 +360,29 @@ def lever(c):
             l.get("text", "") + "\n" + strip_html(l.get("content")) for l in j.get("lists", [])
         ) + "\n" + (j.get("additionalPlain") or "")
         yield Job(c["name"], j["text"], " / ".join(locs), j["hostedUrl"], parse_ts(j.get("createdAt")),
-                  text, remote=j.get("workplaceType") == "remote", meta={"commitment": cat.get("commitment", "")})
+                  text, remote=j.get("workplaceType") == "remote",
+                  meta={"commitment": cat.get("commitment", ""), "workplaceType": j.get("workplaceType")})
+
+
+def ashby_location(place):
+    label = place.get("location") or ""
+    address = (place.get("address") or {}).get("postalAddress") or {}
+    if (address.get("addressCountry") or "").lower() in {"in", "india"} and not in_india(label):
+        return ", ".join(filter(None, [address.get("addressLocality"), "India"]))
+    return label
 
 
 def ashby(c):
     d = get(f"https://api.ashbyhq.com/posting-api/job-board/{c['slug']}?includeCompensation=true")
     for j in d["jobs"]:
-        locs = [j.get("location") or ""] + [s.get("location", "") for s in j.get("secondaryLocations", [])]
+        locs = [ashby_location(p) for p in [j, *(j.get("secondaryLocations") or [])]]
         comp = (j.get("compensation") or {}).get("compensationTierSummary") or ""
+        workplace = (j.get("workplaceType") or "").lower()
+        remote = workplace == "remote" if workplace else bool(j.get("isRemote"))
         yield Job(c["name"], j["title"], " / ".join(filter(None, locs)), j["jobUrl"],
                   parse_ts(j.get("publishedAt")), j.get("descriptionPlain", ""),
-                  remote=bool(j.get("isRemote")), pay_posted=comp,
-                  meta={"employmentType": j.get("employmentType", "")})
+                  remote=remote, pay_posted=comp,
+                  meta={"employmentType": j.get("employmentType", ""), "workplaceType": workplace})
 
 
 SMARTRECRUITERS_INDIA_CAP = 3000  # India postings per board; Bosch lists ~670
@@ -907,7 +918,7 @@ def on_own_board(board_titles, *names, title):
 
 def board_titles_now(companies):
     """Titles each company currently lists on its own board, from the latest raw files."""
-    return {norm(c["name"]): {title_key(j.title) for j in load_raw(c["name"])[0]}
+    return {norm(c["name"]): {title_key(j.title) for j in load_raw(c["name"])[0] if india_eligible(j)}
             for c in companies if c["ats"] != "linkedin"}
 
 
@@ -1360,18 +1371,50 @@ def pay_fraction(conf, lpa):
     return min(1.0, f + 0.1) if conf == "Posted" else f
 
 
+REMOTE_REGIONS = {"remote", "worldwide", "global", "anywhere", "apac", "asia", "pacific"}
+REMOTE_INDIA = re.compile(
+    r"\b(?:candidates?|applicants?|you) must (?:already )?be (?:based|located|resident) in India\b"
+    r"|\b(?:this (?:role|position) is |location:\s*)remote (?:within|in|from) India\b", re.I)
+EXCLUDES_INDIA = re.compile(
+    r"\b(?:excluding|except|not (?:available|open|eligible) (?:in|to|from)"
+    r"|(?:cannot|can't|do not) hire (?:in|from)) India\b", re.I)
+
+
+def india_eligible(job):
+    if EXCLUDES_INDIA.search(job.location) or re.search(r"\boutside(?: of)? India\b", job.location, re.I):
+        return False
+    if in_india(job.location):
+        return not EXCLUDES_INDIA.search(job.text or "")
+    if job.meta.get("workplaceType") in ("hybrid", "onsite"):
+        return False
+    regions = set(re.findall(r"\w+", job.location.lower()))
+    if not regions or not regions <= REMOTE_REGIONS or not (job.remote or "remote" in regions):
+        return False
+    text = " ".join((job.text or "").split())
+    return bool(REMOTE_INDIA.search(text) and not EXCLUDES_INDIA.search(text))
+
+
 def location_mode(job, company):
+    if not india_eligible(job):
+        return False, "outside India"
     loc = job.location.lower()
-    text = job.text.lower()
-    mode = "remote" if job.remote or "remote" in loc else "hybrid" if "hybrid" in text or "hybrid" in loc else "on-site/hybrid (check JD)"
+    workplace = job.meta.get("workplaceType")
+    if workplace in ("onsite", "hybrid", "remote"):
+        mode = "on-site" if workplace == "onsite" else workplace
+    elif "hybrid" in loc:
+        mode = "hybrid"
+    elif job.remote or "remote" in loc:
+        mode = "remote"
+    else:
+        mode = "hybrid" if "hybrid" in job.text.lower() else "on-site/hybrid (check JD)"
     if any(k in loc for k in HOME):
         return True, f"Bengaluru, {mode}"
-    if not in_india(job.location):
-        return False, "outside India"
     if mode == "remote":
         return True, "Remote (India)"
     if company["quality"] >= PROFILE["location"]["other_city_min_quality"]:
-        return True, f"{job.location.split('/')[0].strip()} ({mode})"
+        place = next((p.strip() for p in job.location.split("/") if in_india(p)), "India")
+        place = re.sub(r"\bremote\b", "", place, flags=re.I).strip(" ,-()") or "India"
+        return True, f"{place} ({mode})"
     return False, "other Indian city, not remote"
 
 
@@ -1813,10 +1856,10 @@ def write_bank(companies, activity, direct, sweep):
 
 
 def board_returns_postings(name):
-    """The board's last read was clean and kept at least one posting (raw files hold only India, title-matching ones)."""
+    """Only a successful board with India coverage can replace a LinkedIn company search."""
     jobs, meta = load_raw(name)
     note = (meta or {}).get("note", "")
-    return bool(jobs) and (not note or note.startswith("DetailsUnread"))  # some descriptions unread is still a good read
+    return (not note or note.startswith("DetailsUnread")) and any(india_eligible(j) for j in jobs)
 
 
 def build_context(args):
@@ -1923,8 +1966,7 @@ def _evaluate_all(ctx, quiet=False):
         if meta and meta.get("note"):
             errors.append(f"{source['name']}: {meta['note']} (fetched {meta['fetched_at']})")
         for job in jobs:
-            if job.url in seen_urls or best[job.url] is not job \
-                    or not in_india(job.location + (" india" if job.remote and "india" in job.text.lower()[:400] else "")):
+            if job.url in seen_urls or best[job.url] is not job or not india_eligible(job):
                 continue
             seen_urls.add(job.url)
             company = source
