@@ -9,3 +9,7 @@ output/sitemap-cache/
 output/.rebuild.lock
 output/.*.tmp
 output/raw/.*.tmp
+
+# Local startup discovery cache and review list
+output/yc-discovery.json
+output/yc-openings.csv
