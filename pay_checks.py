@@ -15,7 +15,11 @@ def key(name):
 
 
 def level(title):
-    m = re.match(r"^(?:software(?: development)? engineer|sde|swe)\s*[-–:]?\s*(ii|i|1|2)\b", title, re.I)
+    m = re.match(r"^(?:software(?: development)? engineer|sde|swe)\s*[-–:]?\s*(ii?|[12])\b"
+                 r"(?!\s*(?:\+|years?\b|yrs?\b|yoe\b|[./–-]\s*\d|to\s+\d))", title, re.I)
+    if not m:
+        m = re.fullmatch(r"(?:backend|frontend|full[ -]?stack) (?:engineer|developer)\s*"
+                         r"\((?:sde|swe)\s*[-–]?\s*(ii?|[12])\)", title, re.I)
     return (1 if m[1].lower() in ("1", "i") else 2) if m else None
 
 

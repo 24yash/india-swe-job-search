@@ -861,6 +861,14 @@ def linkedin(c):
                     for q in cfg["queries"]]
         searches += [({"keywords": q, "location": loc, "f_TPR": window, "f_E": "2,3,4"}, mode["max_results_per_city"], None)
                      for loc in mode.get("cities", []) for q in mode["city_queries"]]
+        if DEEP:
+            # Startup and remote postings often have no LinkedIn seniority tag.
+            searches += [({"keywords": q, "location": "India", "f_TPR": window, **filters},
+                          cfg["max_results_per_query"], None) for q, filters in (
+                ("founding engineer", {}), ("product engineer", {}), ("SDE II", {}),
+                ("backend developer", {}), ("software engineer", {"f_WT": "2"}),
+                ("full stack developer", {"f_WT": "2"}), ("backend engineer", {"f_WT": "2"}),
+                ("java developer", {"f_WT": "2"}))]
     else:  # one search per company: OR-batching lets the biggest poster crowd out the rest
         pages = cfg["company_sweep"]["deep_pages" if DEEP else "pages"]
         searches = [({"keywords": n, "location": "India", "f_TPR": window}, pages * 25, {norm(n)})
@@ -1898,7 +1906,7 @@ def write_bank(companies, activity, direct, sweep):
     active = [n for n, act in activity.items() if act["leads"] or act["fitting"]]
     for name in active + sweep:
         if norm(name) not in tracked:
-            tracked[norm(name)] = {"name": name, "type": "Discovered via LinkedIn — add to tiers.json", "quality": 0,
+            tracked[norm(name)] = {"name": name, "type": "Discovered employer — add to tiers.json", "quality": 0,
                                    "pay": "unclear", "pay_note": "not yet checked"}
     rows = []
     for key, c in tracked.items():
@@ -2046,6 +2054,26 @@ def evaluate_all(ctx, quiet=False):
         _evaluate_all(ctx, quiet)
 
 
+def remote_jobs(loaded, max_age):
+    """Add fresh, described India roles only when an existing feed does not already cover the title."""
+    path = OUT / "remote-candidates.json"
+    if not path.exists():
+        return
+    data = json.loads(path.read_text())
+    if data["date"] != TODAY:
+        return
+    existing = {(norm(j.company), title_key(j.title)) for _, jobs, _ in loaded
+                for j in jobs if india_eligible(j)}
+    for r in data["jobs"]:
+        if (not r.get("text", "").strip() or not days_ago(max_age) <= r["posted"] <= TODAY < r["expires"]
+                or not r["url"].startswith("https://") or not r["source"].startswith("https://himalayas.app/")
+                or is_excluded_company(r["company"]) or re.search(r"\b(?:China|USA|UK only|US only)\b", r["title"], re.I)
+                or (norm(r["company"]), title_key(r["title"])) in existing):
+            continue
+        yield Job(r["company"], r["title"], "India (Remote)", r["url"], parse_ts(r["posted"]),
+                  r["text"], remote=True, pay_posted=r["salary"], meta={"source": "Himalayas"})
+
+
 def _evaluate_all(ctx, quiet=False):
     companies, lookup, direct = ctx["companies"], ctx["lookup"], ctx["direct"]
 
@@ -2063,6 +2091,9 @@ def _evaluate_all(ctx, quiet=False):
     activity = collections.defaultdict(lambda: {"seen": 0, "fitting": 0, "leads": 0})
     raw_counts, raw_urls, notes = {}, set(), {}  # for the changes report
     loaded = [(source, *load_raw(source["name"])) for source in companies]
+    supplemental = list(remote_jobs(loaded, ctx["max_age"]))
+    if supplemental:
+        loaded.append(({"name": "Himalayas India", "ats": "himalayas"}, supplemental, None))
     # A LinkedIn posting can be in both LinkedIn files, once with its description and once without (the search pass
     # was rate-limited): the fuller copy is the one judged, whichever file comes first.
     best = {}
@@ -2081,7 +2112,11 @@ def _evaluate_all(ctx, quiet=False):
                 continue
             seen_urls.add(job.url)
             company = source
-            if source["ats"] == "linkedin":
+            if source["ats"] == "himalayas":
+                company = lookup.get(norm(job.company))
+                if not company or pay_checks.key(company["name"]) != pay_checks.key(job.company):
+                    company = dict(name=job.company, type="Remote", quality=8, pay="unclear", pay_note="Verify compensation")
+            elif source["ats"] == "linkedin":
                 company = resolve(job.company)
                 if on_own_board(titles, company["name"], job.company, title=job.title) or is_excluded_company(job.company):
                     continue  # the company's own board lists this role, or a services/staffing firm

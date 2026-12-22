@@ -23,6 +23,7 @@ output/pre-refresh-*/
 output/.pre-refresh-*/
 output/portfolio-openings.csv
 output/remote-india.csv
+output/remote-candidates.json
 output/pay-review-*.csv
 output/pay-checks.json
 output/board-health.json
