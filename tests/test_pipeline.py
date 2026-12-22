@@ -240,6 +240,53 @@ check("duplicates: the fuller copy of a LinkedIn posting is judged, whichever fi
 check("names: a spelling variant shows under the bank's name", by.get("li-case", {}).get("company") == "Acme", by.get("li-case"))
 check("aliases: a posting under an employer's other name is a duplicate of its board's", "li-renamed" not in by and "li-renamed" not in rejected, sorted(by))
 
+# Remote eligibility is checked before evaluation and again when displaying the location.
+remote_jd = "Company background. " * 30 + "Candidates must be based in India."
+for loc, text, expected in [
+    ("Remote", remote_jd, True),
+    ("Remote - APAC", "This role is remote within India.", True),
+    ("Worldwide", "Our team has offices in India.", False),
+    ("Remote", "Work with engineers based in India.", False),
+    ("Remote - US", remote_jd, False),
+    ("Remote (APAC)", remote_jd, True),
+    ("Remote except India", remote_jd, False),
+    ("Remote, India", "We cannot hire in India.", False),
+    ("Remote, India", "Applicants outside India cannot apply.", True),
+    ("Remote", "This role is remote in India. We cannot hire in India.", False),
+    ("Remote", "Candidates must be based in India or the US. This role is not available in India.", False),
+    ("Remote", "Candidates must be based in Indiana.", False),
+    ("Remote", "Fully remote, anywhere in the world.", False),
+]:
+    role = crawl.Job("Acme", "Software Engineer", loc, "test", now, text, remote=True)
+    check(f"remote eligibility {loc} / {text[-46:]}", crawl.location_mode(role, companies[0])[0] == expected)
+foreign = crawl.Job("Acme", "Backend Engineer", "Remote - US", "us-only", now, remote_jd, remote=True)
+eligible = crawl.Job("Acme", "Software Engineer", "Remote", "jd-india", now, remote_jd, remote=True)
+crawl.save_raw("Acme", [foreign])
+check("a foreign-only board stays eligible for the LinkedIn sweep", not crawl.board_returns_postings("Acme"))
+crawl.save_raw("Acme", [foreign, eligible])
+check("a board with a confirmed remote India role has coverage", crawl.board_returns_postings("Acme"))
+crawl.save_raw("LinkedIn search", [mkt("Acme", "Backend Engineer", "li-india", long("Team India.", 1))])
+crawl.save_raw("LinkedIn company sweep", [])
+crawl.evaluate_all(ctx, quiet=True)
+rows = {r["url"]: r for r in csv.DictReader(open(tmp / "output" / f"jobs-{crawl.TODAY}.csv"))}
+check("remote: explicit India requirement survives the full pipeline", rows.get("jd-india", {}).get("location") == "Remote (India)", sorted(rows))
+check("remote: US board title does not hide an India posting", "us-only" not in rows and "li-india" in rows, sorted(rows))
+
+ashby_job = dict(title="Software Engineer", location="Bengaluru", jobUrl="u", isRemote=True)
+for kind, expected in [("Hybrid", "Bengaluru, hybrid"), ("OnSite", "Bengaluru, on-site"),
+                       ("Remote", "Bengaluru, remote"), (None, "Bengaluru, remote")]:
+    crawl.get = lambda url: {"jobs": [dict(ashby_job, workplaceType=kind)]}
+    role = next(crawl.ashby({"slug": "acme", "name": "Acme"}))
+    check(f"Ashby workplace type {kind} takes priority over isRemote", crawl.location_mode(role, companies[0])[1] == expected)
+india = {"location": "Office", "address": {"postalAddress": {"addressCountry": "IN", "addressLocality": "Pune"}}}
+crawl.get = lambda url: {"jobs": [dict(ashby_job, location="New York", workplaceType="Hybrid", secondaryLocations=[india])]}
+role = next(crawl.ashby({"slug": "acme", "name": "Acme"}))
+check("Ashby: structured secondary India location wins over a foreign primary", crawl.location_mode(role, companies[0]) == (True, "Pune, India (hybrid)"), role.location)
+crawl.get = lambda url: [dict(text="Software Engineer", hostedUrl="u", categories={"location": "Bangalore"}, workplaceType="hybrid")]
+role = next(crawl.lever({"slug": "acme", "name": "Acme"}))
+check("Lever preserves hybrid without relying on description keywords", crawl.location_mode(role, companies[0]) == (True, "Bengaluru, hybrid"))
+crawl.get = orig_get
+
 # ---------------------------------------------------------------- LinkedIn sweep: unreadable boards every run
 import argparse  # noqa: E402
 (tmp / "companies.json").write_text(json.dumps({"companies": [{"name": "LinkedIn sweep", "ats": "linkedin", "mode": "sweep"}]}))
