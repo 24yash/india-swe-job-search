@@ -47,7 +47,7 @@ def latest(prefix):
 
 def main():
     bank = latest("company-bank")
-    companies = json.loads((ROOT / "companies.json").read_text())["companies"]
+    companies = crawl.company_sources()
     direct = {crawl.norm(c["name"]): c for c in companies if c["ats"] != "linkedin"}
     notes = json.loads((OUT / "coverage-notes.json").read_text()) if (OUT / "coverage-notes.json").exists() else {}
     cache = json.loads((OUT / "careers-sites.json").read_text()) if (OUT / "careers-sites.json").exists() else {}
