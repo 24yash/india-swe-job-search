@@ -1,6 +1,6 @@
 # Shortlist table — 2026-12-22
 
-699 roles passed every filter; showing the top 40 (max 3 per company). 571 more pass everything except pay evidence (leads file).
+704 roles passed every filter; showing the top 40 (max 3 per company). 562 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -66,6 +66,7 @@
 | Air Arabia | Software Engineer-iOS | Pune, India (on-site/hybrid (check JD)) | 1+ yrs | 51 | [link](https://www.airarabiagroupcareers.com/sa/ar/job/18123/Software-Engineer-iOS) |
 | Purplle.com | Software Development Engineer I- Fullstack | Pune Division, Maharashtra, India (on-site/hybrid (check JD)) | 1+ yrs | 51 | [link](https://www.linkedin.com/jobs/view/4502078088/) |
 | Arise TechGlobal | Python Developer | Pune City, Maharashtra, India (on-site/hybrid (check JD)) | 1+ yrs | 51 | [link](https://www.linkedin.com/jobs/view/4503642464/) |
+| SRS Consulting Inc | MuleSoft Developer+Java Programming( 1 to 2 Years) | Hyderabad, Telangana, India (on-site/hybrid (check JD)) | 1+ yrs | 51 | [link](https://www.linkedin.com/jobs/view/4505150205/) |
 | Ixigo | Backend Engineer (Java / .NET) | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 50 | [link](https://jobs.smartrecruiters.com/ixigo/744000168169259-backend-engineer-java-net-) |
 | Ares Management | Analyst, Full Stack Developer (Credit Technology) | Mumbai, India (on-site/hybrid (check JD)) | 1+ yrs | 50 | [link](https://aresmgmt.wd1.myworkdayjobs.com/External/job/Mumbai-India/Analyst--Full-Stack-Developer--Credit-Technology-_R8709) |
 | JAGGAER | Associate Developer, Agentic AI | Hyderabad, UNAVAILABLE, IN (hybrid) | 1+ yrs | 50 | [link](https://incareers-jaggaer.icims.com/jobs/4197/associate-developer%2c-agentic-ai/job) |
@@ -73,16 +74,15 @@
 | GE Vernova | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 49 | [link](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Software-Engineer_R5061622-2) |
 | GE Vernova | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 49 | [link](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Software-Engineer_R5061653-2) |
 | Qualys | Software Engineer | Pune (on-site/hybrid (check JD)) | 2+ yrs | 49 | [link](https://qualys.wd5.myworkdayjobs.com/Careers/job/Pune/Software-Engineer_R0004998) |
-| Aftershoot | Cloud Platform Engineer (SDE 1) | Delhi, Delhi, India (on-site/hybrid (check JD)) | 1+ yrs | 49 | [link](https://careers.aftershoot.com/o/cloud-platform-engineer-sde-1) |
 
 ## Rejected after the title filter, by reason
 
-- title doesn't say software: 1016
-- pay below bar: 313
-- 5+ yrs asked: 251
-- 4+ yrs asked: 248
+- title doesn't say software: 1018
+- pay below bar: 306
+- 4+ yrs asked: 249
+- 5+ yrs asked: 249
 - embedded role: 161
-- 6+ yrs asked: 94
+- 6+ yrs asked: 91
 - 8+ yrs asked: 85
 - 7+ yrs asked: 74
 - crm platform role: 70
@@ -136,10 +136,9 @@ Examples:
 - Worknique Technologies: Back End Developer (India) → posted pay 4 LPA below bar
 - Gohil Technologies Pvt Ltd: Software engineer (C++, pyqt, Qt, VC++) (Vadodara, Gujarat, India) → posted pay 12 LPA below bar
 - SAP: Forward Deployed Engineering Expert - Application/AI/ML Engineering, SAP Industry AI (Bengaluru, Karnataka, India) → 14+ yrs asked
+- ITBEES GLOBAL PRIVATE LIMITED: Backend Engineer(Python/FastAPI) (Hyderabad, Telangana, India) → posted pay 7 LPA below bar
 - RecruitBots AI: Python Developer(AI) (India) → posted pay 12 LPA below bar
 - Vertex Inc.: Software Engineer (Hyderabad, Telangana, India) → posted pay 9 LPA below bar
-- ITBEES GLOBAL PRIVATE LIMITED: Backend Engineer(Python/FastAPI) (Hyderabad, Telangana, India) → posted pay 7 LPA below bar
-- Jansoft Global: Software Developer (Ahmedabad, Gujarat, India) → posted pay 2 LPA below bar
 - Bhawani Estates: Junior Developer (Mumbai, Maharashtra, India) → posted pay 4 LPA below bar
 - ArkOne: Associate AI Engineer (Bengaluru, Karnataka, India) → posted pay 10 LPA below bar
 - The Alter Office: SDE II (Bengaluru, Karnataka, India) → posted pay 14 LPA below bar
