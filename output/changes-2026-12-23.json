@@ -4,19 +4,20 @@
  "source_baseline": "2026-12-22",
  "shortlist": {
   "before": 704,
-  "now": 719
+  "now": 722
  },
  "leads": {
   "before": 562,
-  "now": 575
+  "now": 566
  },
- "added": 83,
- "added_never_seen_before": 76,
+ "added": 92,
+ "added_never_seen_before": 85,
  "added_seen_in_older_runs": 7,
  "moved_lead_to_shortlist": 21,
  "moved_shortlist_to_lead": 0,
  "left": {
   "closed: no longer on the company's board": 43,
+  "closed on LinkedIn (checked)": 15,
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 10,
   "still listed, now filtered out: 10+ yrs asked": 1
  },
@@ -120,15 +121,15 @@
   [
    "JioHotstar",
    15
+  ],
+  [
+   "LinkedIn",
+   1
   ]
  ],
  "companies_stopped_hiring": [
   [
    "Caterpillar",
-   1
-  ],
-  [
-   "Salesforce",
    1
   ],
   [
@@ -141,6 +142,12 @@
   ]
  ],
  "source_changes": [
+  {
+   "source": "LinkedIn search",
+   "before": 768,
+   "now": 745,
+   "delta": -23
+  },
   {
    "source": "Cisco",
    "before": 149,
@@ -784,6 +791,12 @@
    "delta": 4
   },
   {
+   "source": "LinkedIn company sweep",
+   "before": 241,
+   "now": 245,
+   "delta": 4
+  },
+  {
    "source": "Citi",
    "before": 44,
    "now": 49,
@@ -1330,6 +1343,98 @@
     "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Noida-Berger-Tower/Senior-Technical-Lead---Java_R0348884-1",
     "was": "shortlist"
    }
+  ],
+  "closed on LinkedIn (checked)": [
+   {
+    "company": "Visa",
+    "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
+    "url": "https://www.linkedin.com/jobs/view/4493988645/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Arise TechGlobal",
+    "title": "Python Developer",
+    "url": "https://www.linkedin.com/jobs/view/4495019544/",
+    "was": "lead"
+   },
+   {
+    "company": "Alaan",
+    "title": "Backend Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493883928/",
+    "was": "lead"
+   },
+   {
+    "company": "JioStar",
+    "title": "Software Development Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4495594287/",
+    "was": "lead"
+   },
+   {
+    "company": "Ditto Insurance",
+    "title": "Backend Developer (Python and Django)",
+    "url": "https://www.linkedin.com/jobs/view/4495381150/",
+    "was": "lead"
+   },
+   {
+    "company": "Yotuh Energy",
+    "title": "Full Stack SDE",
+    "url": "https://www.linkedin.com/jobs/view/4495372442/",
+    "was": "lead"
+   },
+   {
+    "company": "Data Eminence",
+    "title": "Backend Developer",
+    "url": "https://www.linkedin.com/jobs/view/4495098643/",
+    "was": "lead"
+   },
+   {
+    "company": "Data Eminence",
+    "title": "Software Engineer I",
+    "url": "https://www.linkedin.com/jobs/view/4495304150/",
+    "was": "lead"
+   },
+   {
+    "company": "Adrta Technologies Private Limited",
+    "title": "Full Stack Engineer (Angular, .Net Core, MSSQL)",
+    "url": "https://www.linkedin.com/jobs/view/4494280464/",
+    "was": "lead"
+   },
+   {
+    "company": "JobSPhere",
+    "title": "MERN Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4504427641/",
+    "was": "lead"
+   },
+   {
+    "company": "Tracqd",
+    "title": "Software Developer",
+    "url": "https://www.linkedin.com/jobs/view/4494281365/",
+    "was": "lead"
+   },
+   {
+    "company": "Tracqd",
+    "title": "Software Developer",
+    "url": "https://www.linkedin.com/jobs/view/4494284619/",
+    "was": "lead"
+   },
+   {
+    "company": "IQWorks",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494527798/",
+    "was": "lead"
+   },
+   {
+    "company": "Vanguard",
+    "title": "Application Engineer - II Data - ESG/Reference GIFS",
+    "url": "https://www.linkedin.com/jobs/view/4486041532/",
+    "was": "lead"
+   },
+   {
+    "company": "AstroKarma",
+    "title": "Django Backend Developer",
+    "url": "https://www.linkedin.com/jobs/view/4495035462/",
+    "was": "lead"
+   }
   ]
  },
  "added_roles": [
@@ -1355,6 +1460,13 @@
    "score": 78
   },
   {
+   "company": "Goldman Sachs",
+   "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4489557654/",
+   "pay_conf": "Strong evidence",
+   "score": 78
+  },
+  {
    "company": "AiPrise",
    "title": "Software Engineer II (Bangalore, India)",
    "url": "https://jobs.ashbyhq.com/aiprise/02112df8-70fa-4133-a860-151b5f585ed9",
@@ -1376,16 +1488,16 @@
    "score": 75
   },
   {
-   "company": "Goldman Sachs",
-   "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
-   "url": "https://www.linkedin.com/jobs/view/4489557654/",
-   "pay_conf": "Strong evidence",
-   "score": 75
-  },
-  {
    "company": "Rippling",
    "title": "Software Engineer - Time & Attendance",
    "url": "https://ats.rippling.com/rippling/jobs/d0ff0be8-1616-4005-9e84-b4690bcc7b68",
+   "pay_conf": "Strong evidence",
+   "score": 72
+  },
+  {
+   "company": "Delta Technology Hub",
+   "title": "Software Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496280529/",
    "pay_conf": "Strong evidence",
    "score": 72
   },
@@ -1425,10 +1537,24 @@
    "score": 66
   },
   {
+   "company": "Oracle",
+   "title": "Application Software Engineer 1",
+   "url": "https://www.linkedin.com/jobs/view/4503105897/",
+   "pay_conf": "Strong evidence",
+   "score": 66
+  },
+  {
    "company": "Citi",
    "title": "Java Full Stack Developer – Spring Boot & Angular",
    "url": "https://citi.eightfold.ai/careers/job/859039372554",
    "pay_conf": "Strong evidence",
+   "score": 66
+  },
+  {
+   "company": "LinkedIn",
+   "title": "Software Engineer- Full stack (MSFT)",
+   "url": "https://www.linkedin.com/jobs/view/4503037962/",
+   "pay_conf": "Likely",
    "score": 66
   },
   {
@@ -1456,6 +1582,13 @@
    "company": "JPMorgan Chase & Co.",
    "title": "Software Engineer III - Fullstack, Insurance",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986",
+   "pay_conf": "Strong evidence",
+   "score": 63
+  },
+  {
+   "company": "SalesForce-ad",
+   "title": "Software Engineering MTS",
+   "url": "https://www.linkedin.com/jobs/view/4504564848/",
    "pay_conf": "Strong evidence",
    "score": 63
   },
@@ -1544,6 +1677,13 @@
    "score": 46
   },
   {
+   "company": "IDX™",
+   "title": "Drupal Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504453271/",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
    "company": "Drivetrain",
    "title": "Frontend Engineer",
    "url": "https://jobs.lever.co/drivetrain/cd39cc4e-056e-444c-8c17-9f97e34ddbce",
@@ -1570,6 +1710,13 @@
    "url": "https://jobs.lever.co/omnidian/e4bd2d30-9fb0-443f-a7c6-628851828074",
    "pay_conf": "Unverified",
    "score": 45
+  },
+  {
+   "company": "The Magnum Ice Cream Company",
+   "title": "Automation Developer",
+   "url": "https://www.linkedin.com/jobs/view/4500728119/",
+   "pay_conf": "Unverified",
+   "score": 44
   },
   {
    "company": "Avoca",
@@ -1603,6 +1750,13 @@
    "company": "Truveta",
    "title": "Software Engineer II, Data Processing",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6304220004",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
+   "company": "DKS Sports – ACC",
+   "title": "Software Engineer II - Android [T500-31339]",
+   "url": "https://www.linkedin.com/jobs/view/4499228803/",
    "pay_conf": "Unverified",
    "score": 39
   },
@@ -1740,6 +1894,13 @@
    "score": 36
   },
   {
+   "company": "JobSPhere",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504492466/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
    "company": "Aria Networks",
    "title": "Software Engineering, Productivity",
    "url": "https://job-boards.greenhouse.io/arianetworksinc/jobs/4526857009",
@@ -1759,6 +1920,13 @@
    "url": "https://jobs.ashbyhq.com/plane/188f905e-3f6f-4569-9a32-d8ec48dfe656",
    "pay_conf": "Unverified",
    "score": 35
+  },
+  {
+   "company": "JobSPhere",
+   "title": "MERN Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504485733/",
+   "pay_conf": "Unverified",
+   "score": 34
   },
   {
    "company": "BJAK",
