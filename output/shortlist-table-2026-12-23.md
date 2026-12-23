@@ -1,11 +1,11 @@
 # Shortlist table — 2026-12-23
 
-725 roles passed every filter; showing the top 40 (max 3 per company). 633 more pass everything except pay evidence (leads file).
+730 roles passed every filter; showing the top 40 (max 3 per company). 626 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Rubrik | Public data-security product | Software Engineer - Enterprise Apps | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India L3 68.9 LPA median TC (total comp, not fixed CTC) | Java, Kubernetes, AWS, Distributed systems, Microservices, Docker, Python | 90 | Go, C++, Scala, GCP, Azure | [apply](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) | 2026-12-03 |
-| 2 | Google | Global product MNC (public) | Cloud Web Application Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India L3 44.8, L4 71.8 LPA median TC (total comp, not fixed CTC) | Java, Kubernetes, Python | 86 | GCP | [apply](https://www.google.com/about/careers/applications/jobs/results/94433747981476550) | 2026-12-15 |
+| 2 | Google | Global product MNC (public) | Cloud Web Application Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India L3 44.8, L4 71.8 LPA median TC (total comp, not fixed CTC) | Java, Kubernetes, Python | 85 | GCP | [apply](https://www.google.com/about/careers/applications/jobs/results/94433747981476550) | 2026-12-15 |
 | 3 | Google | Global product MNC (public) | Web Solutions Engineer I, YouTube | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India L3 44.8, L4 71.8 LPA median TC (total comp, not fixed CTC) | Java, SQL, REST APIs, CI/CD, Python, TypeScript/React | 84 | C++, ML/LLM | [apply](https://www.google.com/about/careers/applications/jobs/results/82556746068828870) | 2026-12-03 |
 | 4 | Amazon | Global product MNC (public) | System Development Engineer, Amazon Global Logistics (3 reqs) | Hyderabad, Telangana, IND (on-site/hybrid (check JD)) | 1+ yrs | Strong — Levels.fyi L4 median TC 29.7 LPA (total comp, not fixed CTC) | Java, AWS, Distributed systems, CI/CD, Python | 82 | Go, C++, Rust, C#/.NET | [apply](https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics) | 2026-12-21 |
 | 5 | Google | Global product MNC (public) | Software Engineer III, Networking, Google Cloud | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India L3 44.8, L4 71.8 LPA median TC (total comp, not fixed CTC) | Distributed systems | 82 | GCP | [apply](https://www.google.com/about/careers/applications/jobs/results/127964514711675590) | 2026-12-02 |
@@ -50,9 +50,9 @@
 | Company | Role | Location | Exp | Score | Link |
 |---|---|---|---|---|---|
 | Cognite | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 55 | [link](https://www.linkedin.com/jobs/view/4450239176/) |
-| Aerospike | Software Development Engineer II - Connectors & Data Integration | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 54 | [link](https://ats.rippling.com/aerospike-inc/jobs/ab74ebfd-a8b1-48eb-a53f-d202927681e7) |
 | Loylogic | Java Software Engineer | Pune District, Maharashtra, India (hybrid) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4495458640/) |
 | myKaarma | Software Developer I | Noida, Uttar Pradesh, India (on-site/hybrid (check JD)) | 1+ yrs | 54 | [link](https://www.linkedin.com/jobs/view/4498511263/) |
+| Aerospike | Software Development Engineer II - Connectors & Data Integration | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | 53 | [link](https://ats.rippling.com/aerospike-inc/jobs/ab74ebfd-a8b1-48eb-a53f-d202927681e7) |
 | Astranova Mobility | Full Stack Engineer | Gurugram, Haryana, India (hybrid) | 1+ yrs | 53 | [link](https://www.linkedin.com/jobs/view/4490199339/) |
 | M2P Fintech | SDE 1 - Java | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 53 | [link](https://www.linkedin.com/jobs/view/4503155797/) |
 | Northern Trust | Quantitative Engineer - Associate | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 52 | [link](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Quantitative-Engineer---Associate_R162452) |
@@ -137,6 +137,7 @@ Examples:
 - Roma: Junior Engineer (Gurugram, Haryana, India) → posted pay 10 LPA below bar
 - Worknique Technologies: Back End Developer (India) → posted pay 4 LPA below bar
 - SAP: Forward Deployed Engineering Expert - Application/AI/ML Engineering, SAP Industry AI (Bengaluru, Karnataka, India) → 14+ yrs asked
+- Expertrons Delhi: Software Engineer – Full Stack (Python / React) (Greater Kolkata Area) → posted pay below bar (Posted • reviewed 2026-12-23 • ₹6.00–12.00 LPA • LinkedIn annual base range for this job ID • https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-full-stack-python-react-at-expertrons-delhi-4502366554)
 - Gohil Technologies Pvt Ltd: Software engineer (C++, pyqt, Qt, VC++) (Vadodara, Gujarat, India) → posted pay 12 LPA below bar
 - ITBEES GLOBAL PRIVATE LIMITED: Backend Engineer(Python/FastAPI) (Hyderabad, Telangana, India) → posted pay 7 LPA below bar
 - RecruitBots AI: Python Developer(AI) (India) → posted pay 12 LPA below bar

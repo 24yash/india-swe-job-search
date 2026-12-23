@@ -4,14 +4,14 @@
  "source_baseline": "2026-12-22",
  "shortlist": {
   "before": 704,
-  "now": 725
+  "now": 730
  },
  "leads": {
   "before": 562,
-  "now": 633
+  "now": 626
  },
- "added": 166,
- "added_never_seen_before": 159,
+ "added": 164,
+ "added_never_seen_before": 157,
  "added_seen_in_older_runs": 7,
  "moved_lead_to_shortlist": 21,
  "moved_shortlist_to_lead": 0,
@@ -115,6 +115,10 @@
    2
   ],
   [
+   "Deliveroo",
+   1
+  ],
+  [
    "GoKwik",
    1
   ],
@@ -123,7 +127,15 @@
    15
   ],
   [
+   "JioStar",
+   1
+  ],
+  [
    "LinkedIn",
+   1
+  ],
+  [
+   "SupplyHouse",
    1
   ]
  ],
@@ -1686,6 +1698,13 @@
    "score": 68
   },
   {
+   "company": "Tsenta (YC S26)",
+   "title": "Founding Product Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502943175/",
+   "pay_conf": "Posted",
+   "score": 67
+  },
+  {
    "company": "Visa",
    "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
    "url": "https://www.linkedin.com/jobs/view/4495251814/",
@@ -1763,6 +1782,13 @@
    "score": 63
   },
   {
+   "company": "Omnidian",
+   "title": "Software Engineer I/II",
+   "url": "https://jobs.lever.co/omnidian/e4bd2d30-9fb0-443f-a7c6-628851828074",
+   "pay_conf": "Overlap",
+   "score": 63
+  },
+  {
    "company": "Amazon",
    "title": "Software Development Engineer, Alexa Kids Experience",
    "url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience",
@@ -1812,6 +1838,20 @@
    "score": 57
   },
   {
+   "company": "SupplyHouse",
+   "title": "Frontend Engineer",
+   "url": "https://boards.greenhouse.io/supplyhouse/jobs/6300638004?gh_jid=6300638004",
+   "pay_conf": "Posted",
+   "score": 55
+  },
+  {
+   "company": "Deliveroo",
+   "title": "Software Engineer- (Market Accelerator)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
+   "pay_conf": "Likely",
+   "score": 55
+  },
+  {
    "company": "Citi",
    "title": "Applications Development Programmer Analyst",
    "url": "https://citi.eightfold.ai/careers/job/859039575286",
@@ -1824,6 +1864,13 @@
    "url": "https://www.linkedin.com/jobs/view/4485220458/",
    "pay_conf": "Strong evidence",
    "score": 53
+  },
+  {
+   "company": "30 Sundays",
+   "title": "Software Engineer- Applied AI",
+   "url": "https://www.linkedin.com/jobs/view/4503976794/",
+   "pay_conf": "Likely",
+   "score": 49
   },
   {
    "company": "Curefit",
@@ -1952,20 +1999,6 @@
    "score": 45
   },
   {
-   "company": "Omnidian",
-   "title": "Software Engineer I/II",
-   "url": "https://jobs.lever.co/omnidian/e4bd2d30-9fb0-443f-a7c6-628851828074",
-   "pay_conf": "Unverified",
-   "score": 45
-  },
-  {
-   "company": "Expertrons Delhi",
-   "title": "Software Engineer – Full Stack (Python / React)",
-   "url": "https://www.linkedin.com/jobs/view/4502366554/",
-   "pay_conf": "Unverified",
-   "score": 44
-  },
-  {
    "company": "The Magnum Ice Cream Company",
    "title": "Automation Developer",
    "url": "https://www.linkedin.com/jobs/view/4500728119/",
@@ -1999,13 +2032,6 @@
    "url": "https://jobs.ashbyhq.com/avoca/ec05c135-ab26-437a-8fe9-f7a5c4da08e5",
    "pay_conf": "Unverified",
    "score": 43
-  },
-  {
-   "company": "JioStar",
-   "title": "Software Development Engineer II",
-   "url": "https://www.linkedin.com/jobs/view/4496461171/",
-   "pay_conf": "Unverified",
-   "score": 42
   },
   {
    "company": "iVoyant",
@@ -2232,13 +2258,6 @@
    "score": 37
   },
   {
-   "company": "Deliveroo",
-   "title": "Software Engineer- (Market Accelerator)",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
-   "pay_conf": "Unverified",
-   "score": 37
-  },
-  {
    "company": "Ivanti",
    "title": "iOS Software Engineer",
    "url": "https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8231988003",
@@ -2262,7 +2281,7 @@
   {
    "company": "Mobility Global",
    "title": "Software Engineer",
-   "url": "/jobs/software-engineer-location-gurugram-haryana-jobs-category-information-technology-797",
+   "url": "https://www.careers.mobilityglobal.com/jobs/software-engineer-location-gurugram-haryana-jobs-category-information-technology-797",
    "pay_conf": "Unverified",
    "score": 36
   },
@@ -2321,13 +2340,6 @@
    "url": "https://jobs.ashbyhq.com/plane/188f905e-3f6f-4569-9a32-d8ec48dfe656",
    "pay_conf": "Unverified",
    "score": 35
-  },
-  {
-   "company": "Tsenta (YC S26)",
-   "title": "Founding Product Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4502943175/",
-   "pay_conf": "Unverified",
-   "score": 34
   },
   {
    "company": "JobSPhere",
@@ -2435,13 +2447,6 @@
    "score": 33
   },
   {
-   "company": "SupplyHouse",
-   "title": "Frontend Engineer",
-   "url": "https://boards.greenhouse.io/supplyhouse/jobs/6300638004?gh_jid=6300638004",
-   "pay_conf": "Unverified",
-   "score": 33
-  },
-  {
    "company": "Drivetrain",
    "title": "Backend Engineer",
    "url": "https://jobs.lever.co/drivetrain/e2aafad8-a785-4515-9e3f-2b4981b727b8",
@@ -2461,13 +2466,6 @@
    "url": "https://job-boards.greenhouse.io/eudia/jobs/4020070009",
    "pay_conf": "Unverified",
    "score": 33
-  },
-  {
-   "company": "30 Sundays",
-   "title": "Software Engineer- Applied AI",
-   "url": "https://www.linkedin.com/jobs/view/4503976794/",
-   "pay_conf": "Unverified",
-   "score": 32
   },
   {
    "company": "Brainwonders",

@@ -28,6 +28,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import requests
 
@@ -104,6 +105,13 @@ class Job:
     remote: bool = False
     pay_posted: str = ""
     meta: dict = field(default_factory=dict)
+
+    def __post_init__(self):
+        # Some JobPosting feeds give a relative canonical URL even on the saved detail page.
+        page = self.meta.get("page") or ""
+        if self.url and self.url.startswith("/") and page.startswith("https://"):
+            if not self.url.startswith("//") and self.url == urlsplit(page).path:
+                self.url = page
 
 
 # ---------------------------------------------------------------- fetchers
@@ -378,6 +386,7 @@ def lever(c):
         ) + "\n" + (j.get("additionalPlain") or "")
         yield Job(c["name"], j["text"], " / ".join(locs), j["hostedUrl"], parse_ts(j.get("createdAt")),
                   text, remote=j.get("workplaceType") == "remote",
+                  pay_posted=pay_checks.lever_salary(j.get("salaryRange")),
                   meta={"commitment": cat.get("commitment", ""), "workplaceType": j.get("workplaceType")})
 
 
@@ -895,6 +904,15 @@ def linkedin(c):
             c["save_query"](n, len(searches))
 
 
+def description_key(job):
+    text = html.unescape(job.text or "").lower()
+    if job.meta.get("source", "").startswith("LinkedIn"):
+        # Cached LinkedIn descriptions start inside the markup tag. Ignore that wrapper and pay header.
+        text = re.sub(r"^(?:base pay range:[^\n]*\s+)?show-more-less-html__markup[^>]{0,400}>", "", text)
+    text = re.sub(r"[^a-z0-9]+", "", text)
+    return hashlib.md5(text[:1500].encode()).hexdigest() if len(text) >= 600 else None
+
+
 def linkedin_search(c, params, limit, only, seen):
     """The postings from one LinkedIn guest search that pass the cheap filters, with their descriptions."""
     skip = c.get("skip_companies", set())
@@ -911,6 +929,8 @@ def linkedin_search(c, params, limit, only, seen):
             d = li_get(f"{LI_API}/jobPosting/{jid}")
             i = d.text.find("show-more-less-html__markup") if d.ok else -1
             text = strip_html(d.text[i:i + 20000]) if i > 0 else ""
+            if i > 0 and (salary := pay_checks.linkedin_salary(strip_html(d.text[:i]))):
+                text = f"Base pay range: {salary}\n\n{text}"
             if i > 0 or d.status_code in (404, 410):  # cache only a real answer: a failed or walled fetch is retried next run
                 LI_DETAILS[jid] = text
         yield Job(comp, title, loc, f"https://www.linkedin.com/jobs/view/{jid}/", parse_ts(date),
@@ -971,6 +991,10 @@ def norm(name):
 
 
 TIERS = json.loads((ROOT / "tiers.json").read_text())
+PUBLIC_PAY_FILE = ROOT / "pay-reviewed.json"
+PUBLIC_PAY = json.loads(PUBLIC_PAY_FILE.read_text()) if PUBLIC_PAY_FILE.exists() else {}
+REVIEW_PAY_FILE = OUT / "pay-reviewed.json"
+REVIEW_PAY = json.loads(REVIEW_PAY_FILE.read_text()) if REVIEW_PAY_FILE.exists() else {}
 PAY_FILE = OUT / "pay-checks.json"
 PAY_CHECKS = json.loads(PAY_FILE.read_text()) if PAY_FILE.exists() else {}
 
@@ -1582,6 +1606,12 @@ def evaluate(job, company, max_age):
         amount = f"{pay_low:g}–{pay_lpa:g}" if pay_low else f"≥{pay_lpa:g}"
         pay_txt = f"{amount} ({pay_conf}: {job.pay_posted[:60] or 'JD'})"
         pay_lpa = pay_low or pay_lpa
+    elif (manual := pay_checks.reviewed_salary(
+            REVIEW_PAY if job.url in REVIEW_PAY.get("listings", {}) else PUBLIC_PAY,
+            job, TODAY, PROFILE["min_pay_lpa"])):
+        pay_conf, pay_lpa, upper, pay_txt = manual
+        if upper < PROFILE["min_pay_lpa"]:
+            return None, f"posted pay below bar ({pay_txt})"
     elif (role_pay := next((entry for entry in company.get("role_pay", [])
                             if entry["lower_lpa"] >= PROFILE["min_pay_lpa"]
                             and re.search(entry["title"], job.title, re.I)
@@ -2139,17 +2169,13 @@ def _evaluate_all(ctx, quiet=False):
     write_bank(companies, activity, direct, ctx["sweep"])
     keep.sort(key=lambda r: "" if r["posted"] == "unknown" else r["posted"], reverse=True)  # ties: newest first, unknown dates last
     keep.sort(key=lambda r: -r["score"])
-    def jd_key(url):
-        text = re.sub(r"[^a-z0-9]+", "", html.unescape(best[url].text or "").lower())  # '&nbsp;' in one copy is not a different job
-        return hashlib.md5(text[:1500].encode()).hexdigest() if len(text) >= 600 else None
-
     # One row per requisition text. Postings merge when the same description sits under the same title in the same place,
     # whatever company name is on it (a repost, HPE / Juniper listing one req twice, a LinkedIn copy). Until 30 Nov 2026
     # the key was company + title + place, which folded 27 different Cisco 'Software Engineer' jobs (asks from 0 to 3
     # years) into one row. Without a readable description: same company, title, place and years asked.
     groups = {}
     for r in keep:
-        title, fp = re.sub(r"\W+", " ", r["title"].lower()).strip(), jd_key(r["url"])
+        title, fp = re.sub(r"\W+", " ", r["title"].lower()).strip(), description_key(best[r["url"]])
         key = (title, r["location"], fp) if fp else (r["company"], title, r["location"], r["exp_asked"])
         if key in groups:
             groups[key]["reqs"] += 1

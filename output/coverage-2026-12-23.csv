@@ -34,6 +34,7 @@ Cloudflare,A1,2 shortlisted,greenhouse:cloudflare
 Coinbase,A1,1 shortlisted,greenhouse:coinbase
 Commvault,A1,1 shortlisted,greenhouse:commvault
 Databricks,A1,4 shortlisted,greenhouse:databricks
+Deliveroo,A1,1 shortlisted,greenhouse:deliveroo
 Disney,A1,2 shortlisted,portal:sitemap
 DoorDash,A1,2 shortlisted,greenhouse:doordashindia
 eBay,A1,2 shortlisted,workday:ebay
@@ -85,6 +86,7 @@ Nike,A1,4 shortlisted,portal:sitemap
 NK Securities Research,A1,3 shortlisted,greenhouse:nksecuritiesresearch
 Nomura,A1,4 shortlisted,portal:successfactors
 NVIDIA,A1,4 shortlisted,workday:nvidia
+Omnidian,A1,1 shortlisted,lever:omnidian
 Onehouse,A1,2 shortlisted,lever:Onehouse
 Oracle,A1,14 shortlisted,oracle:eeho.fa.us2.oraclecloud.com
 Parspec,A1,1 shortlisted,ashby:parspec
@@ -110,6 +112,7 @@ Snapmint,A1,8 shortlisted,portal:zwayam
 Snowflake,A1,1 shortlisted,ashby:snowflake
 Standard Chartered,A1,1 shortlisted,portal:successfactors
 StarTree,A1,1 shortlisted,greenhouse:startree
+SupplyHouse,A1,1 shortlisted,greenhouse:supplyhouse
 Teladoc Health,A1,1 shortlisted,workday:teladoc
 Teradata,A1,1 shortlisted,portal:sitemap
 Tesco,A1,2 shortlisted,portal:links
@@ -169,7 +172,6 @@ Cornerstone OnDemand,A2,7 leads (pay not yet evidenced),portal:csod
 CoRover,A2,1 leads (pay not yet evidenced),portal:links
 Credgenics,A2,1 leads (pay not yet evidenced),portal:zappyhire
 Decentro,A2,3 leads (pay not yet evidenced),portal:keka
-Deliveroo,A2,1 leads (pay not yet evidenced),greenhouse:deliveroo
 Deutsche Bank,A2,1 leads (pay not yet evidenced),workday:db
 Dexcom,A2,2 leads (pay not yet evidenced),eightfold:careers.dexcom.com
 DHL,A2,7 leads (pay not yet evidenced),portal:sitemap
@@ -226,7 +228,6 @@ Newsweek,A2,1 leads (pay not yet evidenced),greenhouse:newsweek
 Nexthop AI,A2,2 leads (pay not yet evidenced),portal:bamboohr
 Nokia,A2,3 leads (pay not yet evidenced),portal:sitemap
 Northern Trust,A2,2 leads (pay not yet evidenced),workday:ntrs
-Omnidian,A2,1 leads (pay not yet evidenced),lever:omnidian
 OpenFX,A2,1 leads (pay not yet evidenced),greenhouse:openfx
 Orvera AI,A2,2 leads (pay not yet evidenced),portal:links
 PAR Technology,A2,3 leads (pay not yet evidenced),ashby:PAR Technology
@@ -260,7 +261,6 @@ SolarSquare,A2,1 leads (pay not yet evidenced),portal:keka
 SonicWall,A2,1 leads (pay not yet evidenced),greenhouse:sonicwall
 Sprinto ,A2,2 leads (pay not yet evidenced),lever:Sprinto
 Stable Money,A2,1 leads (pay not yet evidenced),lever:stable-money1
-SupplyHouse,A2,2 leads (pay not yet evidenced),greenhouse:supplyhouse
 Sutherland,A2,1 leads (pay not yet evidenced),smartrecruiters:sutherland
 Take-Two Interactive,A2,1 leads (pay not yet evidenced),greenhouse:taketwo
 Team Pumpkin,A2,1 leads (pay not yet evidenced),smartrecruiters:teampumpkin
@@ -1490,7 +1490,6 @@ Equisoft,E4,never studied by discovery,
 Eton Technologies,E4,never studied by discovery,
 Evolute Group,E4,never studied by discovery,
 Execo,E4,never studied by discovery,
-Expertrons Delhi,E4,never studied by discovery,
 Extuent,E4,never studied by discovery,
 EYEGLOBAL SOLUTIONS PVT. LTD.,E4,never studied by discovery,
 FDE Times,E4,never studied by discovery,

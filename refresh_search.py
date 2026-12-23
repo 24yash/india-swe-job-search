@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import socket
 import time
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 import requests
 import crawl as c
@@ -189,12 +189,14 @@ def remote_openings(folder, deep):
                         continue
                     low, high = j.get("minSalary"), j.get("maxSalary")
                     salary, confidence = "", "Unverified"
-                    if (j.get("currency") == "INR" and j.get("salaryPeriod") == "annual" and
-                            isinstance(low, (int, float)) and isinstance(high, (int, float)) and 0 < low <= high):
-                        if high < 100000 * c.PROFILE["min_pay_lpa"]:
+                    months = {"annual": 1, "monthly": 12}.get(j.get("salaryPeriod"))
+                    if j.get("currency") == "INR" and months:
+                        salary = pay.inr_range(low, high, months)
+                        floor = 100000 * c.PROFILE["min_pay_lpa"]
+                        if salary and high * months < floor:
                             continue
-                        salary = f"₹{low / 100000:g}–{high / 100000:g} LPA"
-                        confidence = "Posted" if low >= 100000 * c.PROFILE["min_pay_lpa"] else "Overlap"
+                        if salary:
+                            confidence = "Posted" if low * months >= floor else "Overlap"
                     batch.append(dict(company=name, title=yc.csv_value(title), posted=posted, expires=expires,
                                       pay=confidence, salary=salary, source=guid, url=url,
                                       text=c.strip_html(j.get("description") or "")))
@@ -393,6 +395,29 @@ def discover(folder, deep):
         print(f"Discovery {i}/{len(queue)} • {name}", flush=True)
 
 
+def write_pay_queue(leads, cache):
+    groups = collections.defaultdict(list)
+    for row in leads:
+        if pay.match(cache, row["company"], row["title"], c.PROFILE["min_pay_lpa"], c.TODAY):
+            continue
+        groups[row["company"], row["title"], row["location"]].append(row)
+    rows = []
+    for (company, title, location), group in groups.items():
+        best = max(group, key=lambda r: (r.get("new") == "NEW", r["posted"]))
+        history = cache.get(pay.key(company), {})
+        status = history.get("status", {})
+        query = urlencode({"q": f'"{company}" "{title}" India salary {location}'})
+        rows.append(dict(company=yc.csv_value(company), role=yc.csv_value(title), location=yc.csv_value(location),
+                         leads=len(group), new=sum(r.get("new") == "NEW" for r in group),
+                         level=pay.level(title) or "", posted=best["posted"], job=yc.csv_value(best["url"]),
+                         attempted=history.get("attempted", ""),
+                         sources=", ".join(f"{k} {v}" for k, v in status.items()),
+                         search="https://www.google.com/search?" + query))
+    rows.sort(key=lambda r: (-r["new"], -r["leads"], not r["level"], r["company"], r["role"]))
+    fields = ("company", "role", "location", "leads", "new", "level", "posted", "job", "attempted", "sources", "search")
+    c.write_atomic(c.OUT / f"pay-priority-{c.TODAY}.csv", c.csv_text(fields, rows))
+
+
 def salaries(folder, deep):
     leads = recent_leads()
     counts = collections.Counter(r["company"] for r in leads)
@@ -413,8 +438,9 @@ def salaries(folder, deep):
     path = folder / "pay-plan.json"
     if not path.exists():
         history = read(c.OUT / "pay-checks.json", {})
-        names = sorted(counts, key=lambda n: (history.get(pay.key(n), {}).get("attempted", ""),
-                                             n not in ranked, -counts[n], n))
+        new = collections.Counter(r["company"] for r in leads if r.get("new") == "NEW")
+        names = sorted(counts, key=lambda n: (not new[n], n not in ranked, -new[n],
+                                             history.get(pay.key(n), {}).get("attempted", ""), -counts[n], n))
         names = [n for n in names if history.get(pay.key(n), {}).get("attempted") != c.TODAY
                  and not pay.current(history.get(pay.key(n), {}).get("checked", ""), c.TODAY,
                                      29 if history.get(pay.key(n), {}).get("evidence") else 6)]
@@ -423,6 +449,7 @@ def salaries(folder, deep):
     pending = [n for n in names if c.PAY_CHECKS.get(pay.key(n), {}).get("attempted") != c.TODAY]
     wait_online()
     cache = pay.check(c, pending, deep, online=wait_online)
+    write_pay_queue(leads, cache)
     rows = []
     for row in leads:
         name = row["company"]
