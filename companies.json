@@ -10089,6 +10089,719 @@
    "pay": "unclear",
    "pay_note": "not yet checked",
    "found_by": "India listings on public board (22 Dec 2026)"
+  },
+  {
+   "name": "99brightminds",
+   "ats": "portal",
+   "slug": "99brightminds",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "portal": "workable"
+  },
+  {
+   "name": "Newsweek",
+   "ats": "greenhouse",
+   "slug": "newsweek",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Albert-Learning",
+   "ats": "smartrecruiters",
+   "slug": "albert-learning",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "BigBinary",
+   "ats": "smartrecruiters",
+   "slug": "bigbinary",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Cognition Technologies",
+   "ats": "ashby",
+   "slug": "cognition",
+   "quality": 9,
+   "type": "US AI lab (Devin/Windsurf), India mostly partner/sales roles",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Esyconnect",
+   "ats": "smartrecruiters",
+   "slug": "esyconnect",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Eudia",
+   "ats": "greenhouse",
+   "slug": "eudia",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Fictiv",
+   "ats": "greenhouse",
+   "slug": "fictiv",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Hyde",
+   "ats": "ashby",
+   "slug": "hyde",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Luceats",
+   "ats": "smartrecruiters",
+   "slug": "luceats",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Makerble",
+   "ats": "smartrecruiters",
+   "slug": "makerble",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Nebius",
+   "ats": "greenhouse",
+   "slug": "nebius",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Prodigal",
+   "ats": "greenhouse",
+   "slug": "prodigal",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Sprinto",
+   "ats": "lever",
+   "slug": "Sprinto",
+   "quality": 10,
+   "type": "Compliance SaaS",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Sutherland",
+   "ats": "smartrecruiters",
+   "slug": "sutherland",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Team Pumpkin",
+   "ats": "smartrecruiters",
+   "slug": "teampumpkin",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Together AI",
+   "ats": "greenhouse",
+   "slug": "togetherai",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Vectra",
+   "ats": "greenhouse",
+   "slug": "vectranetworks",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "DISCO",
+   "ats": "greenhouse",
+   "slug": "disco",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Kodo",
+   "ats": "smartrecruiters",
+   "slug": "kodo",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Scopely",
+   "ats": "greenhouse",
+   "slug": "scopely",
+   "quality": 8,
+   "type": "Discovered product company",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "hoichoi",
+   "ats": "smartrecruiters",
+   "slug": "hoichoi",
+   "quality": 10,
+   "type": "",
+   "pay": "unclear",
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Arcfront",
+   "ats": "ashby",
+   "slug": "Arcfront",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Blitzy",
+   "ats": "ashby",
+   "slug": "blitzy",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Collinear AI",
+   "ats": "ashby",
+   "slug": "collinear-ai",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "ConnectWise",
+   "ats": "greenhouse",
+   "slug": "connectwise",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Dun & Bradstreet",
+   "ats": "lever",
+   "slug": "dnb",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Entrata",
+   "ats": "lever",
+   "slug": "entrata",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Everbridge",
+   "ats": "lever",
+   "slug": "everbridge",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Genios AI",
+   "ats": "rippling",
+   "slug": "genios-ai",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "HackerOne",
+   "ats": "ashby",
+   "slug": "hackerone",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Headout",
+   "ats": "ashby",
+   "slug": "headout",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Hinge Health",
+   "ats": "ashby",
+   "slug": "hinge-health",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "KlearNow.ai",
+   "ats": "lever",
+   "slug": "klearnow",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Konovo",
+   "ats": "greenhouse",
+   "slug": "konovo",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Meraki Labs",
+   "ats": "ashby",
+   "slug": "Meraki-Labs",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Merkle Science",
+   "ats": "lever",
+   "slug": "merklescience",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Neural Concept",
+   "ats": "ashby",
+   "slug": "neuralconcept",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Ontic",
+   "ats": "ashby",
+   "slug": "ontic",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Oscilar",
+   "ats": "ashby",
+   "slug": "oscilar",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Outmarket AI",
+   "ats": "ashby",
+   "slug": "outmarket",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Pramaana Labs",
+   "ats": "ashby",
+   "slug": "pramaana-labs",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Pravāh",
+   "ats": "ashby",
+   "slug": "pravah",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Proximity Works",
+   "ats": "portal",
+   "slug": "prox-works",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product",
+   "portal": "workable"
+  },
+  {
+   "name": "Reactive Markets",
+   "ats": "ashby",
+   "slug": "reactivemarkets",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Sanas",
+   "ats": "rippling",
+   "slug": "sanas",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Sieve",
+   "ats": "ashby",
+   "slug": "sieve",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Supa",
+   "ats": "ashby",
+   "slug": "supa",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "SuperApp",
+   "ats": "greenhouse",
+   "slug": "superapp",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Trail",
+   "ats": "ashby",
+   "slug": "trailhq",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Triomics",
+   "ats": "ashby",
+   "slug": "triomics",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Vinci",
+   "ats": "ashby",
+   "slug": "vinci",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Vultr",
+   "ats": "ashby",
+   "slug": "vultr",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Zimperium",
+   "ats": "lever",
+   "slug": "zimperium",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Cerebras Systems",
+   "ats": "ashby",
+   "slug": "cerebras",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "CUBE",
+   "ats": "ashby",
+   "slug": "CUBE",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Doxel",
+   "ats": "lever",
+   "slug": "doxel",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Dozee",
+   "ats": "lever",
+   "slug": "dozee",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Firstwork",
+   "ats": "ashby",
+   "slug": "firstwork",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Freehand",
+   "ats": "ashby",
+   "slug": "freehand",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Glomopay",
+   "ats": "ashby",
+   "slug": "glomo",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Gradera",
+   "ats": "ashby",
+   "slug": "gradera",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Indegene",
+   "ats": "smartrecruiters",
+   "slug": "INDEGENELIMITED",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Juniper Square",
+   "ats": "ashby",
+   "slug": "junipersquare",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Kantiv",
+   "ats": "ashby",
+   "slug": "kantiv",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Kobie Marketing",
+   "ats": "lever",
+   "slug": "kobie",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Mitratech",
+   "ats": "greenhouse",
+   "slug": "mitratech",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "MoonPay",
+   "ats": "lever",
+   "slug": "moonpay",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "NETGEAR",
+   "ats": "ashby",
+   "slug": "netgear",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Onit",
+   "ats": "lever",
+   "slug": "onit",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "OpenGov",
+   "ats": "ashby",
+   "slug": "opengov",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "qlub",
+   "ats": "ashby",
+   "slug": "qlub",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Saturn Labs",
+   "ats": "ashby",
+   "slug": "saturnlabs",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Sauce Labs",
+   "ats": "greenhouse",
+   "slug": "saucelabs",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Soulside AI",
+   "ats": "ashby",
+   "slug": "Soulside AI",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "SPAN",
+   "ats": "ashby",
+   "slug": "span",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "The Agency Fund",
+   "ats": "ashby",
+   "slug": "The Agency Fund",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "UptimeAI",
+   "ats": "ashby",
+   "slug": "uptimeai",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Veeam",
+   "ats": "greenhouse",
+   "slug": "veeamsoftware",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
   }
  ]
 }

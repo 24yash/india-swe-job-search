@@ -23,9 +23,15 @@ output/pre-refresh-*/
 output/.pre-refresh-*/
 output/portfolio-openings.csv
 output/remote-india.csv
+output/remote-candidates.json
 output/pay-review-*.csv
 output/pay-checks.json
 output/board-health.json
 output/probe-history.json
 output/verified-boards.json
 tests/fixtures/golden_texts.json
+
+# Local pay research may contain private source URLs
+output/pay-priority-*.csv
+output/pay-reviewed.json
+output/manual-openings.json

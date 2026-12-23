@@ -15,7 +15,11 @@ def key(name):
 
 
 def level(title):
-    m = re.match(r"^(?:software(?: development)? engineer|sde|swe)\s*[-–:]?\s*(ii|i|1|2)\b", title, re.I)
+    m = re.match(r"^(?:software(?: development)? engineer|sde|swe)\s*[-–:]?\s*(ii?|[12])\b"
+                 r"(?!\s*(?:\+|years?\b|yrs?\b|yoe\b|(?:[./–—-]|to\b)\s*(?:\d|i{1,3}\b|iv\b)))", title, re.I)
+    if not m:
+        m = re.fullmatch(r"(?:backend|frontend|full[ -]?stack) (?:engineer|developer)\s*"
+                         r"\((?:sde|swe)\s*[-–]?\s*(ii?|[12])\)", title, re.I)
     return (1 if m[1].lower() in ("1", "i") else 2) if m else None
 
 
@@ -124,3 +128,67 @@ def check(c, names, deep, wait=time.sleep, online=None):
         if len(blocked) == 2:
             break
     return cache
+
+
+def inr_range(low, high, months=1):
+    if not all(type(x) in (int, float) for x in (low, high)):
+        return ""
+    if not 100_000 <= low * months <= high * months <= 50_000_000:
+        return ""
+    amounts = [f"{x * months / 100000:.6f}".rstrip("0").rstrip(".") for x in (low, high)]
+    return f"₹{amounts[0]}–{amounts[1]} LPA"
+
+
+def lever_salary(data):
+    if (isinstance(data, dict) and data.get("interval") == "per-year-salary"
+            and data.get("currency") == "INR"):
+        return inr_range(data.get("min"), data.get("max"))
+    return ""
+
+
+def linkedin_salary(header):
+    amount = r"₹\s*(\d{1,3}(?:,\d{3}){1,2}|\d{1,2}(?:,\d{2}){1,2},\d{3}|\d{1,8})(?:\.00)?"
+    match = re.search(r"\bBase pay range\s+" + amount + r"\s*/(yr|mo)\s*[-–]\s*"
+                      + amount + r"\s*/\2\b", " ".join(header.split()), re.I)
+    if not match:
+        return ""
+    low, high = (int(n.replace(",", "")) for n in (match[1], match[3]))
+    return inr_range(low, high, 12 if match[2].lower() == "mo" else 1)
+
+
+def reviewed_salary(data, job, today, floor):
+    """Reviewed values are annual amounts in original currency. A new JD salary takes priority."""
+    row = data.get("listings", {}).get(job.url)
+    if not row or not current(row.get("checked"), today, 90):
+        return None
+    if any(row.get(k) != getattr(job, k) for k in ("company", "title", "location")):
+        return None
+    if row.get("kind") not in ("posted", "benchmark") or not row.get("source", "").startswith("https://"):
+        return None
+    low, high = row.get("low"), row.get("high")
+    if not all(type(v) in (int, float) for v in (low, high)):
+        return None
+    note = row.get("note")
+    if not note:
+        return None
+    if row.get("currency") == "USD":
+        fx = data.get("usd_inr", {})
+        rate = fx.get("rate")
+        if (not current(fx.get("date"), today, 7) or type(rate) not in (float, int)
+                or not 0 < rate < 1000 or not fx.get("source", "").startswith("https://")):
+            return None
+        low, high = low * rate, high * rate
+        note += f" at ₹{rate}/USD on {fx['date']} (approx.)"
+    elif row.get("currency") != "INR":
+        return None
+    if not inr_range(low, high):
+        return None
+    low, high = low / 100000, high / 100000
+    if row["kind"] == "benchmark":
+        if low < floor:
+            return None
+        confidence = "Likely"
+    else:
+        confidence = "Overlap" if low < floor <= high else "Posted"
+    amount = f"{low:.2f}" if low == high else f"{low:.2f}–{high:.2f}"
+    return confidence, round(low, 6), high, f"{confidence} • reviewed {row['checked']} • ₹{amount} LPA • {note} • {row['source']}"

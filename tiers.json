@@ -2,6 +2,13 @@
  "_comment": "Company bank. type/quality(0-15)/pay(likely|unclear|below)/pay_note. pay=likely with a 'Levels.fyi' note is evidence-backed (India total comp, not fixed CTC); without it, it's a tier judgement. Add companies freely.",
  "known": [
   {
+   "name": "Eternal Robotics",
+   "type": "Robotics",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Separate employer from Eternal (Zomato). Verify India engineering compensation."
+  },
+  {
    "name": "Google",
    "type": "Global product MNC (public)",
    "quality": 15,
@@ -1912,7 +1919,18 @@
    "type": "E-com checkout fintech",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "AmbitionBox SE II 11-25 LPA (low confidence); self-reported CTCs 27-39 LPA — borderline; no levels.fyi India data (checked 11 Nov 2026)"
+   "pay_note": "AmbitionBox SE II 11-25 LPA (low confidence); self-reported CTCs 27-39 LPA — borderline; no levels.fyi India data (checked 11 Nov 2026)",
+   "role_pay": [
+    {
+     "title": "^Software Development Engineer\\s*[-–]?\\s*(?:II|2)\\b",
+     "location": "\\b(?:Bengaluru|Bangalore)\\b",
+     "lower_lpa": 24.3,
+     "note": "Glassdoor Bengaluru SDE II total pay estimates start at 24.3 LPA. Other India estimates vary. Confirm the offer. Checked 23 Dec 2026.",
+     "sources": [
+      "https://www.glassdoor.co.in/Salary/GoKwik-Software-Development-Engineer-SDE-II-Bangalore-Salaries-E4716786_DAO.htm?filter.jobTitleExact=Software+Development+Engineer+%28SDE%29+II&selectedLocationString=M%2C1091"
+     ]
+    }
+   ]
   },
   {
    "name": "Simpl",
@@ -3591,7 +3609,18 @@
    "pay": "unclear",
    "pay_note": "borderline: overall 26.0; overall-only 20-30 stays unclear (levels.fyi India, checked 11 Nov 2026)",
    "linkedin_every_run": true,
-   "board_note": "Darwinbox job API blocked to scripts by a Cloudflare firewall rule (403 on /ms/candidateapi/, all tenants, 20 Nov 2026); searched on LinkedIn every run"
+   "board_note": "Darwinbox job API blocked to scripts by a Cloudflare firewall rule (403 on /ms/candidateapi/, all tenants, 20 Nov 2026); searched on LinkedIn every run",
+   "role_pay": [
+    {
+     "title": "^SDE\\s*[-–]?\\s*(?:II|2)$",
+     "location": "\\b(?:Bengaluru|Bangalore)\\b",
+     "lower_lpa": 31.5,
+     "note": "Levels.fyi Greater Bengaluru SDE 2 median package shows 31.5 LPA base. This is an estimate, not a guaranteed minimum. Checked 23 Dec 2026.",
+     "sources": [
+      "https://www.levels.fyi/companies/curefit/salaries/software-engineer/locations/greater-bengaluru"
+     ]
+    }
+   ]
   },
   {
    "name": "HealthifyMe",

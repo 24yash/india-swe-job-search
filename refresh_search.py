@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import socket
 import time
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 import requests
 import crawl as c
@@ -64,7 +64,7 @@ def bank():
 
 
 def board_id(x):
-    return x["ats"], x.get("slug", "").lower()
+    return x.get("portal") or x["ats"], x.get("slug", "").lower()
 
 
 def identity(name, platform, slug, board_name, linked):
@@ -144,13 +144,23 @@ def portfolio(folder, deep):
 
 
 def remote_openings(folder, deep):
-    """Private review queue with the source and original apply links required by Himalayas."""
+    """Keep the source and original apply link. Descriptions stay in the private scoring cache."""
     output = c.OUT / "remote-india.csv"
     columns = ("company", "title", "posted", "expires", "pay", "salary", "source", "url")
     rows = {}
+    candidates = c.OUT / "remote-candidates.json"
+    prior = read(candidates, {})
+    if deep and prior.get("date") == c.TODAY:
+        rows.update({r["source"]: r for r in prior["jobs"]})
+
+    def checkpoint():
+        save(candidates, {"date": c.TODAY, "jobs": list(rows.values())})
+        c.write_atomic(output, c.csv_text(columns, [{k: r[k] for k in columns} for r in rows.values()]))
+
     queries = ["software engineer", "backend"] + (["platform", "full stack", "developer", "founding engineer"] if deep else [])
     tracked = bank()
     for query in queries:
+        previous = None
         for page in range(1, 1001 if deep else 3):
             cache = folder / f"remote-{query}-{page}.json"
             if not cache.exists():
@@ -164,7 +174,7 @@ def remote_openings(folder, deep):
                     jobs = response.json()["jobs"]
                 except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
                     print(f"Remote search paused • {exc}", flush=True)
-                    c.write_atomic(output, c.csv_text(columns, rows.values()))
+                    checkpoint()
                     return
                 batch = []
                 for j in jobs:
@@ -179,21 +189,25 @@ def remote_openings(folder, deep):
                         continue
                     low, high = j.get("minSalary"), j.get("maxSalary")
                     salary, confidence = "", "Unverified"
-                    if (j.get("currency") == "INR" and j.get("salaryPeriod") == "annual" and
-                            isinstance(low, (int, float)) and isinstance(high, (int, float)) and 0 < low <= high):
-                        if high < 100000 * c.PROFILE["min_pay_lpa"]:
+                    months = {"annual": 1, "monthly": 12}.get(j.get("salaryPeriod"))
+                    if j.get("currency") == "INR" and months:
+                        salary = pay.inr_range(low, high, months)
+                        floor = 100000 * c.PROFILE["min_pay_lpa"]
+                        if salary and high * months < floor:
                             continue
-                        salary = f"₹{low / 100000:g}–{high / 100000:g} LPA"
-                        confidence = "Posted" if low >= 100000 * c.PROFILE["min_pay_lpa"] else "Overlap"
+                        if salary:
+                            confidence = "Posted" if low * months >= floor else "Overlap"
                     batch.append(dict(company=name, title=yc.csv_value(title), posted=posted, expires=expires,
-                                      pay=confidence, salary=salary, source=guid, url=url))
-                save(cache, dict(count=len(jobs), batch=batch))
+                                      pay=confidence, salary=salary, source=guid, url=url,
+                                      text=c.strip_html(j.get("description") or "")))
+                save(cache, dict(count=len(jobs), batch=batch, ids=[j.get("guid") for j in jobs]))
             result = read(cache, {})
-            if not result["count"]:
+            if not result["count"] or (result.get("ids") and previous == result["ids"]):
                 break
+            previous = result.get("ids")
             rows.update({item["source"]: item for item in result["batch"] if item["expires"] > c.TODAY})
             print(f"Remote India {query} page {page} • {len(rows)} review candidates", flush=True)
-    c.write_atomic(output, c.csv_text(columns, rows.values()))
+    checkpoint()
 
 
 def yc_scan(folder, deep):
@@ -265,7 +279,7 @@ def candidates(portfolios, sources):
 def linked_refs(links):
     hosts = {"jobs.ashbyhq.com": "ashby", "jobs.lever.co": "lever",
              "job-boards.greenhouse.io": "greenhouse", "boards.greenhouse.io": "greenhouse",
-             "jobs.smartrecruiters.com": "smartrecruiters"}
+             "jobs.smartrecruiters.com": "smartrecruiters", "apply.workable.com": "workable"}
     for link in links:
         try:
             url = urlsplit(link)
@@ -338,7 +352,8 @@ def discover(folder, deep):
         urls = links.get(name, set()) | {tier.get("careers_url") or ""}
         refs = set(linked_refs(urls))
         variants = ats.slug_variants(name)[:2 if deep else 1]
-        probes = sorted(refs) + [(a, s) for s in variants for a in ("greenhouse", "smartrecruiters", "ashby", "lever")]
+        # Lever and Ashby do not identify the employer in their responses. Only follow sourced links there.
+        probes = sorted(refs) + [(a, s) for s in variants for a in ("greenhouse", "smartrecruiters", "workable")]
         owner = owners.get(c.raw_path(name))
         if named.get(c.norm(name), name) != name:
             continue
@@ -356,8 +371,10 @@ def discover(folder, deep):
             proposed = dict(name=name, ats=platform, slug=slug, quality=tier.get("quality", 8),
                             type=tier.get("type", "Discovered product company"), pay="unclear",
                             pay_note="Verify compensation")
+            if platform == "workable":
+                proposed.update(ats="portal", portal="workable")
             try:
-                jobs = list(c.FETCHERS[platform](proposed))
+                jobs = list(c.FETCHERS[proposed["ats"]](proposed))
             except Exception as e:
                 print(f"Could not validate {name} • {type(e).__name__}", flush=True)
                 continue
@@ -378,6 +395,29 @@ def discover(folder, deep):
         print(f"Discovery {i}/{len(queue)} • {name}", flush=True)
 
 
+def write_pay_queue(leads, cache):
+    groups = collections.defaultdict(list)
+    for row in leads:
+        if pay.match(cache, row["company"], row["title"], c.PROFILE["min_pay_lpa"], c.TODAY):
+            continue
+        groups[row["company"], row["title"], row["location"]].append(row)
+    rows = []
+    for (company, title, location), group in groups.items():
+        best = max(group, key=lambda r: (r.get("new") == "NEW", r["posted"]))
+        history = cache.get(pay.key(company), {})
+        status = history.get("status", {})
+        query = urlencode({"q": f'"{company}" "{title}" India salary {location}'})
+        rows.append(dict(company=yc.csv_value(company), role=yc.csv_value(title), location=yc.csv_value(location),
+                         leads=len(group), new=sum(r.get("new") == "NEW" for r in group),
+                         level=pay.level(title) or "", posted=best["posted"], job=yc.csv_value(best["url"]),
+                         attempted=history.get("attempted", ""),
+                         sources=", ".join(f"{k} {v}" for k, v in status.items()),
+                         search="https://www.google.com/search?" + query))
+    rows.sort(key=lambda r: (-r["new"], -r["leads"], not r["level"], r["company"], r["role"]))
+    fields = ("company", "role", "location", "leads", "new", "level", "posted", "job", "attempted", "sources", "search")
+    c.write_atomic(c.OUT / f"pay-priority-{c.TODAY}.csv", c.csv_text(fields, rows))
+
+
 def salaries(folder, deep):
     leads = recent_leads()
     counts = collections.Counter(r["company"] for r in leads)
@@ -385,6 +425,8 @@ def salaries(folder, deep):
     for row in csv_rows(c.OUT / "portfolio-openings.csv"):
         if c.days_ago(c.PROFILE["max_age_days"]) <= row["posted"] <= c.TODAY and eligible(row["company"]):
             counts[row["company"]] += 1
+            if pay.level(row["title"]):
+                ranked.add(row["company"])
     for row in csv_rows(c.OUT / "remote-india.csv"):
         if row["pay"] == "Unverified" and eligible(row["company"]):
             counts[row["company"]] += 1
@@ -396,8 +438,9 @@ def salaries(folder, deep):
     path = folder / "pay-plan.json"
     if not path.exists():
         history = read(c.OUT / "pay-checks.json", {})
-        names = sorted(counts, key=lambda n: (history.get(pay.key(n), {}).get("attempted", ""),
-                                             n not in ranked, -counts[n], n))
+        new = collections.Counter(r["company"] for r in leads if r.get("new") == "NEW")
+        names = sorted(counts, key=lambda n: (not new[n], n not in ranked, -new[n],
+                                             history.get(pay.key(n), {}).get("attempted", ""), -counts[n], n))
         names = [n for n in names if history.get(pay.key(n), {}).get("attempted") != c.TODAY
                  and not pay.current(history.get(pay.key(n), {}).get("checked", ""), c.TODAY,
                                      29 if history.get(pay.key(n), {}).get("evidence") else 6)]
@@ -406,6 +449,7 @@ def salaries(folder, deep):
     pending = [n for n in names if c.PAY_CHECKS.get(pay.key(n), {}).get("attempted") != c.TODAY]
     wait_online()
     cache = pay.check(c, pending, deep, online=wait_online)
+    write_pay_queue(leads, cache)
     rows = []
     for row in leads:
         name = row["company"]

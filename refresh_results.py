@@ -46,7 +46,10 @@ def report(folder, stage, day, out=None):
         leads = rows(out / f"leads-unverified-pay-{day}.csv")
         before = rows(folder / f"before-{stage}.csv")
         promoted = {row["url"] for row in before} & {row["url"] for row in jobs}
-        result.update(shortlist=len(jobs), unverified=len(leads), pay_promotions=len(promoted))
+        result.update(shortlist=len(jobs), unverified=len(leads), pay_promotions=len(promoted),
+                      reviewed_pay_matches=sum("• reviewed " in r.get("pay", "") for r in jobs),
+                      remote_shortlisted=sum(r.get("source") == "Himalayas" for r in jobs),
+                      remote_leads=sum(r.get("source") == "Himalayas" for r in leads))
     if stage in ("normal", "deep"):
         for name in ("roles", "sweep"):
             data = read(work / f"{name}.json", {})

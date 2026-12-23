@@ -28,6 +28,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import requests
 
@@ -104,6 +105,13 @@ class Job:
     remote: bool = False
     pay_posted: str = ""
     meta: dict = field(default_factory=dict)
+
+    def __post_init__(self):
+        # Some JobPosting feeds give a relative canonical URL even on the saved detail page.
+        page = self.meta.get("page") or ""
+        if self.url and self.url.startswith("/") and page.startswith("https://"):
+            if not self.url.startswith("//") and self.url == urlsplit(page).path:
+                self.url = page
 
 
 # ---------------------------------------------------------------- fetchers
@@ -349,7 +357,8 @@ def greenhouse(c):
         meta = [str(v) for m in j.get("metadata") or [] if "location" in (m.get("name") or "").lower()
                 for v in (m.get("value") if isinstance(m.get("value"), list) else [m.get("value")]) if v]
         loc = " / ".join(dict.fromkeys(filter(None, [loc, *meta])))
-        if not (title_ok(j["title"]) and (in_india(loc) or "remote" in loc.lower())):
+        screen_title = reviewed_title(c["name"], j["title"], loc, j["absolute_url"])
+        if not (title_ok(screen_title) and (in_india(loc) or "remote" in loc.lower())):
             continue
         try:
             detail = get(f"{base}/{j['id']}")
@@ -378,6 +387,7 @@ def lever(c):
         ) + "\n" + (j.get("additionalPlain") or "")
         yield Job(c["name"], j["text"], " / ".join(locs), j["hostedUrl"], parse_ts(j.get("createdAt")),
                   text, remote=j.get("workplaceType") == "remote",
+                  pay_posted=pay_checks.lever_salary(j.get("salaryRange")),
                   meta={"commitment": cat.get("commitment", ""), "workplaceType": j.get("workplaceType")})
 
 
@@ -847,6 +857,10 @@ def linkedin_cards(params, max_results):
                        loc.group(1) if loc else "India", date.group(1) if date else None, link.group(1) if link else "")
 
 
+JUNIOR_TITLES = ("SDE I", "junior backend engineer", "associate software engineer")
+JUNIOR_QUERIES = JUNIOR_TITLES + ("software engineer 1 year", "software engineer 2 years")
+
+
 def linkedin(c):
     """LinkedIn's public guest job search (no sign-in). The role pass searches role keywords across
     India and per city (LinkedIn returns different sets per location). The sweep pass searches the
@@ -861,6 +875,21 @@ def linkedin(c):
                     for q in cfg["queries"]]
         searches += [({"keywords": q, "location": loc, "f_TPR": window, "f_E": "2,3,4"}, mode["max_results_per_city"], None)
                      for loc in mode.get("cities", []) for q in mode["city_queries"]]
+        searches += [({"keywords": q, "location": "India", "f_TPR": window},
+                      cfg["max_results_per_query"], None) for q in JUNIOR_QUERIES]
+        if DEEP:
+            searches += [({"keywords": q, "location": loc, "f_TPR": window},
+                          mode["max_results_per_city"], None)
+                         for loc in mode["cities"] for q in JUNIOR_TITLES]
+            searches += [({"keywords": q, "location": "India", "f_TPR": window, "f_WT": "2"},
+                          cfg["max_results_per_query"], None) for q in JUNIOR_QUERIES]
+            # Startup and remote postings often have no LinkedIn seniority tag.
+            searches += [({"keywords": q, "location": "India", "f_TPR": window, **filters},
+                          cfg["max_results_per_query"], None) for q, filters in (
+                ("founding engineer", {}), ("product engineer", {}), ("SDE II", {}),
+                ("backend developer", {}), ("software engineer", {"f_WT": "2"}),
+                ("full stack developer", {"f_WT": "2"}), ("backend engineer", {"f_WT": "2"}),
+                ("java developer", {"f_WT": "2"}))]
     else:  # one search per company: OR-batching lets the biggest poster crowd out the rest
         pages = cfg["company_sweep"]["deep_pages" if DEEP else "pages"]
         searches = [({"keywords": n, "location": "India", "f_TPR": window}, pages * 25, {norm(n)})
@@ -887,6 +916,15 @@ def linkedin(c):
             c["save_query"](n, len(searches))
 
 
+def description_key(job):
+    text = html.unescape(job.text or "").lower()
+    if job.meta.get("source", "").startswith("LinkedIn"):
+        # Cached LinkedIn descriptions start inside the markup tag. Ignore that wrapper and pay header.
+        text = re.sub(r"^(?:base pay range:[^\n]*\s+)?show-more-less-html__markup[^>]{0,400}>", "", text)
+    text = re.sub(r"[^a-z0-9]+", "", text)
+    return hashlib.md5(text[:1500].encode()).hexdigest() if len(text) >= 600 else None
+
+
 def linkedin_search(c, params, limit, only, seen):
     """The postings from one LinkedIn guest search that pass the cheap filters, with their descriptions."""
     skip = c.get("skip_companies", set())
@@ -903,6 +941,8 @@ def linkedin_search(c, params, limit, only, seen):
             d = li_get(f"{LI_API}/jobPosting/{jid}")
             i = d.text.find("show-more-less-html__markup") if d.ok else -1
             text = strip_html(d.text[i:i + 20000]) if i > 0 else ""
+            if i > 0 and (salary := pay_checks.linkedin_salary(strip_html(d.text[:i]))):
+                text = f"Base pay range: {salary}\n\n{text}"
             if i > 0 or d.status_code in (404, 410):  # cache only a real answer: a failed or walled fetch is retried next run
                 LI_DETAILS[jid] = text
         yield Job(comp, title, loc, f"https://www.linkedin.com/jobs/view/{jid}/", parse_ts(date),
@@ -963,6 +1003,10 @@ def norm(name):
 
 
 TIERS = json.loads((ROOT / "tiers.json").read_text())
+PUBLIC_PAY_FILE = ROOT / "pay-reviewed.json"
+PUBLIC_PAY = json.loads(PUBLIC_PAY_FILE.read_text()) if PUBLIC_PAY_FILE.exists() else {}
+REVIEW_PAY_FILE = OUT / "pay-reviewed.json"
+REVIEW_PAY = json.loads(REVIEW_PAY_FILE.read_text()) if REVIEW_PAY_FILE.exists() else {}
 PAY_FILE = OUT / "pay-checks.json"
 PAY_CHECKS = json.loads(PAY_FILE.read_text()) if PAY_FILE.exists() else {}
 
@@ -1525,7 +1569,7 @@ def score_parts(stack, level, pay_frac, quality, fresh):
 def evaluate(job, company, max_age):
     if "<" in job.company or len(job.company) > 120:
         return None, "malformed company name (parser)"
-    family = title_family(job.title)
+    family = title_family(reviewed_title(job.company, job.title, job.location, job.url))
     if family is None:
         return None, "title/level"
     says_developer = bool(re.search(r"\bdevelopers?\b|\bprogrammers?\b", job.title.lower()))
@@ -1574,6 +1618,12 @@ def evaluate(job, company, max_age):
         amount = f"{pay_low:g}–{pay_lpa:g}" if pay_low else f"≥{pay_lpa:g}"
         pay_txt = f"{amount} ({pay_conf}: {job.pay_posted[:60] or 'JD'})"
         pay_lpa = pay_low or pay_lpa
+    elif (manual := pay_checks.reviewed_salary(
+            REVIEW_PAY if job.url in REVIEW_PAY.get("listings", {}) else PUBLIC_PAY,
+            job, TODAY, PROFILE["min_pay_lpa"])):
+        pay_conf, pay_lpa, upper, pay_txt = manual
+        if upper < PROFILE["min_pay_lpa"]:
+            return None, f"posted pay below bar ({pay_txt})"
     elif (role_pay := next((entry for entry in company.get("role_pay", [])
                             if entry["lower_lpa"] >= PROFILE["min_pay_lpa"]
                             and re.search(entry["title"], job.title, re.I)
@@ -1898,7 +1948,7 @@ def write_bank(companies, activity, direct, sweep):
     active = [n for n, act in activity.items() if act["leads"] or act["fitting"]]
     for name in active + sweep:
         if norm(name) not in tracked:
-            tracked[norm(name)] = {"name": name, "type": "Discovered via LinkedIn — add to tiers.json", "quality": 0,
+            tracked[norm(name)] = {"name": name, "type": "Discovered employer — add to tiers.json", "quality": 0,
                                    "pay": "unclear", "pay_note": "not yet checked"}
     rows = []
     for key, c in tracked.items():
@@ -2046,6 +2096,72 @@ def evaluate_all(ctx, quiet=False):
         _evaluate_all(ctx, quiet)
 
 
+def reviewed_title(company, title, location, url):
+    """Only waive the campus shorthand for an individually checked professional opening."""
+    suffix = " (Early Careers)"
+    if title.endswith(suffix):
+        review = REVIEW_PAY.get("listings", {}).get(url, {})
+        if (review.get("professional_entry") and review.get("company") == company
+                and review.get("title") == title and review.get("location") == location
+                and pay_checks.current(review.get("checked"), TODAY, 30)):
+            return title.removesuffix(suffix)
+    return title
+
+
+def manual_jobs(loaded, max_age):
+    """Private, short-lived Wellfound reviews. Prefer live feeds for the same employer and role."""
+    path = OUT / "manual-openings.json"
+    if not path.is_file():
+        return
+    existing = {(pay_checks.key(j.company), title_key(j.title)) for _, jobs, _ in loaded
+                for j in jobs if india_eligible(j)}
+    for r in json.loads(path.read_text()):
+        checked = r.get("checked")
+        age = r.get("age_at_check")
+        if (not pay_checks.current(checked, TODAY, 13) or type(age) is not int or age < 0
+                or r.get("employment") != "Full Time" or not r.get("summary")
+                or not re.fullmatch(r"https://wellfound\.com/jobs/[0-9]+-[a-z0-9-]+", r.get("url", ""))
+                or not in_india(r.get("location", "")) or is_excluded_company(r["company"])
+                or r.get("mode") not in ("remote", "hybrid", "onsite")):
+            continue
+        elapsed = (datetime.fromisoformat(TODAY) - datetime.fromisoformat(checked)).days
+        if age + elapsed > max_age:
+            continue
+        key = pay_checks.key(r["company"]), title_key(r["title"])
+        if key in existing:
+            continue
+        existing.add(key)
+        salary = ""
+        if r.get("low_lpa") is not None and r.get("high_lpa") is not None:
+            low, high = r["low_lpa"], r["high_lpa"]
+            if all(type(x) in (int, float) for x in (low, high)) and 1 <= low <= high <= 500:
+                salary = f"₹{low:g}–{high:g} LPA"
+        yield Job(r["company"], r["title"], r["location"], r["url"], parse_ts(days_ago(age + elapsed)),
+                  r["summary"], remote=r["mode"] == "remote", pay_posted=salary,
+                  meta={"source": "Wellfound (manual)", "workplaceType": r["mode"],
+                        "liveness": f"Checked {checked}. Posting or repost date estimated from displayed age."})
+
+
+def remote_jobs(loaded, max_age):
+    """Add fresh, described India roles only when an existing feed does not already cover the title."""
+    path = OUT / "remote-candidates.json"
+    if not path.exists():
+        return
+    data = json.loads(path.read_text())
+    if data["date"] != TODAY:
+        return
+    existing = {(norm(j.company), title_key(j.title)) for _, jobs, _ in loaded
+                for j in jobs if india_eligible(j)}
+    for r in data["jobs"]:
+        if (not r.get("text", "").strip() or not days_ago(max_age) <= r["posted"] <= TODAY < r["expires"]
+                or not r["url"].startswith("https://") or not r["source"].startswith("https://himalayas.app/")
+                or is_excluded_company(r["company"]) or re.search(r"\b(?:China|USA|UK only|US only)\b", r["title"], re.I)
+                or (norm(r["company"]), title_key(r["title"])) in existing):
+            continue
+        yield Job(r["company"], r["title"], "India (Remote)", r["url"], parse_ts(r["posted"]),
+                  r["text"], remote=True, pay_posted=r["salary"], meta={"source": "Himalayas"})
+
+
 def _evaluate_all(ctx, quiet=False):
     companies, lookup, direct = ctx["companies"], ctx["lookup"], ctx["direct"]
 
@@ -2063,6 +2179,12 @@ def _evaluate_all(ctx, quiet=False):
     activity = collections.defaultdict(lambda: {"seen": 0, "fitting": 0, "leads": 0})
     raw_counts, raw_urls, notes = {}, set(), {}  # for the changes report
     loaded = [(source, *load_raw(source["name"])) for source in companies]
+    supplemental = list(remote_jobs(loaded, ctx["max_age"]))
+    if supplemental:
+        loaded.append(({"name": "Himalayas India", "ats": "himalayas"}, supplemental, None))
+    manual = list(manual_jobs(loaded, ctx["max_age"]))
+    if manual:
+        loaded.append(({"name": "Wellfound reviews", "ats": "manual"}, manual, None))
     # A LinkedIn posting can be in both LinkedIn files, once with its description and once without (the search pass
     # was rate-limited): the fuller copy is the one judged, whichever file comes first.
     best = {}
@@ -2081,7 +2203,12 @@ def _evaluate_all(ctx, quiet=False):
                 continue
             seen_urls.add(job.url)
             company = source
-            if source["ats"] == "linkedin":
+            if source["ats"] in ("himalayas", "manual"):
+                company = lookup.get(norm(job.company))
+                if not company or pay_checks.key(company["name"]) != pay_checks.key(job.company):
+                    company = dict(name=job.company, type="Remote" if source["ats"] == "himalayas" else "Startup",
+                                   quality=8, pay="unclear", pay_note="Verify compensation")
+            elif source["ats"] == "linkedin":
                 company = resolve(job.company)
                 if on_own_board(titles, company["name"], job.company, title=job.title) or is_excluded_company(job.company):
                     continue  # the company's own board lists this role, or a services/staffing firm
@@ -2104,17 +2231,13 @@ def _evaluate_all(ctx, quiet=False):
     write_bank(companies, activity, direct, ctx["sweep"])
     keep.sort(key=lambda r: "" if r["posted"] == "unknown" else r["posted"], reverse=True)  # ties: newest first, unknown dates last
     keep.sort(key=lambda r: -r["score"])
-    def jd_key(url):
-        text = re.sub(r"[^a-z0-9]+", "", html.unescape(best[url].text or "").lower())  # '&nbsp;' in one copy is not a different job
-        return hashlib.md5(text[:1500].encode()).hexdigest() if len(text) >= 600 else None
-
     # One row per requisition text. Postings merge when the same description sits under the same title in the same place,
     # whatever company name is on it (a repost, HPE / Juniper listing one req twice, a LinkedIn copy). Until 30 Nov 2026
     # the key was company + title + place, which folded 27 different Cisco 'Software Engineer' jobs (asks from 0 to 3
     # years) into one row. Without a readable description: same company, title, place and years asked.
     groups = {}
     for r in keep:
-        title, fp = re.sub(r"\W+", " ", r["title"].lower()).strip(), jd_key(r["url"])
+        title, fp = re.sub(r"\W+", " ", r["title"].lower()).strip(), description_key(best[r["url"]])
         key = (title, r["location"], fp) if fp else (r["company"], title, r["location"], r["exp_asked"])
         if key in groups:
             groups[key]["reqs"] += 1
