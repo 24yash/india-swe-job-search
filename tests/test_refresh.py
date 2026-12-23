@@ -111,8 +111,8 @@ class RefreshTests(unittest.TestCase):
             company["query_progress"] = json.loads(path.read_text())
             self.assertEqual(company["query_progress"]["done"], 1)
             self.assertIsNone(c.crawl(company, context)[1])
-        self.assertEqual(seen, ["one", "two", "two"])
-        self.assertEqual(len(c.load_raw(company["name"])[0]), 2)
+        self.assertEqual(seen, ["one", "two", "two", *c.JUNIOR_QUERIES])
+        self.assertEqual(len(c.load_raw(company["name"])[0]), 2 + len(c.JUNIOR_QUERIES))
 
     def test_remote_expiry_pay_and_attribution(self):
         sample = dict(companyName="Acme", title="Backend Engineer", guid="https://himalayas.app/1",

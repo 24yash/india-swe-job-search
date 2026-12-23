@@ -357,7 +357,8 @@ def greenhouse(c):
         meta = [str(v) for m in j.get("metadata") or [] if "location" in (m.get("name") or "").lower()
                 for v in (m.get("value") if isinstance(m.get("value"), list) else [m.get("value")]) if v]
         loc = " / ".join(dict.fromkeys(filter(None, [loc, *meta])))
-        if not (title_ok(j["title"]) and (in_india(loc) or "remote" in loc.lower())):
+        screen_title = reviewed_title(c["name"], j["title"], loc, j["absolute_url"])
+        if not (title_ok(screen_title) and (in_india(loc) or "remote" in loc.lower())):
             continue
         try:
             detail = get(f"{base}/{j['id']}")
@@ -856,6 +857,10 @@ def linkedin_cards(params, max_results):
                        loc.group(1) if loc else "India", date.group(1) if date else None, link.group(1) if link else "")
 
 
+JUNIOR_TITLES = ("SDE I", "junior backend engineer", "associate software engineer")
+JUNIOR_QUERIES = JUNIOR_TITLES + ("software engineer 1 year", "software engineer 2 years")
+
+
 def linkedin(c):
     """LinkedIn's public guest job search (no sign-in). The role pass searches role keywords across
     India and per city (LinkedIn returns different sets per location). The sweep pass searches the
@@ -870,7 +875,14 @@ def linkedin(c):
                     for q in cfg["queries"]]
         searches += [({"keywords": q, "location": loc, "f_TPR": window, "f_E": "2,3,4"}, mode["max_results_per_city"], None)
                      for loc in mode.get("cities", []) for q in mode["city_queries"]]
+        searches += [({"keywords": q, "location": "India", "f_TPR": window},
+                      cfg["max_results_per_query"], None) for q in JUNIOR_QUERIES]
         if DEEP:
+            searches += [({"keywords": q, "location": loc, "f_TPR": window},
+                          mode["max_results_per_city"], None)
+                         for loc in mode["cities"] for q in JUNIOR_TITLES]
+            searches += [({"keywords": q, "location": "India", "f_TPR": window, "f_WT": "2"},
+                          cfg["max_results_per_query"], None) for q in JUNIOR_QUERIES]
             # Startup and remote postings often have no LinkedIn seniority tag.
             searches += [({"keywords": q, "location": "India", "f_TPR": window, **filters},
                           cfg["max_results_per_query"], None) for q, filters in (
@@ -1557,7 +1569,7 @@ def score_parts(stack, level, pay_frac, quality, fresh):
 def evaluate(job, company, max_age):
     if "<" in job.company or len(job.company) > 120:
         return None, "malformed company name (parser)"
-    family = title_family(job.title)
+    family = title_family(reviewed_title(job.company, job.title, job.location, job.url))
     if family is None:
         return None, "title/level"
     says_developer = bool(re.search(r"\bdevelopers?\b|\bprogrammers?\b", job.title.lower()))
@@ -2084,6 +2096,52 @@ def evaluate_all(ctx, quiet=False):
         _evaluate_all(ctx, quiet)
 
 
+def reviewed_title(company, title, location, url):
+    """Only waive the campus shorthand for an individually checked professional opening."""
+    suffix = " (Early Careers)"
+    if title.endswith(suffix):
+        review = REVIEW_PAY.get("listings", {}).get(url, {})
+        if (review.get("professional_entry") and review.get("company") == company
+                and review.get("title") == title and review.get("location") == location
+                and pay_checks.current(review.get("checked"), TODAY, 30)):
+            return title.removesuffix(suffix)
+    return title
+
+
+def manual_jobs(loaded, max_age):
+    """Private, short-lived Wellfound reviews. Prefer live feeds for the same employer and role."""
+    path = OUT / "manual-openings.json"
+    if not path.is_file():
+        return
+    existing = {(pay_checks.key(j.company), title_key(j.title)) for _, jobs, _ in loaded
+                for j in jobs if india_eligible(j)}
+    for r in json.loads(path.read_text()):
+        checked = r.get("checked")
+        age = r.get("age_at_check")
+        if (not pay_checks.current(checked, TODAY, 13) or type(age) is not int or age < 0
+                or r.get("employment") != "Full Time" or not r.get("summary")
+                or not re.fullmatch(r"https://wellfound\.com/jobs/[0-9]+-[a-z0-9-]+", r.get("url", ""))
+                or not in_india(r.get("location", "")) or is_excluded_company(r["company"])
+                or r.get("mode") not in ("remote", "hybrid", "onsite")):
+            continue
+        elapsed = (datetime.fromisoformat(TODAY) - datetime.fromisoformat(checked)).days
+        if age + elapsed > max_age:
+            continue
+        key = pay_checks.key(r["company"]), title_key(r["title"])
+        if key in existing:
+            continue
+        existing.add(key)
+        salary = ""
+        if r.get("low_lpa") is not None and r.get("high_lpa") is not None:
+            low, high = r["low_lpa"], r["high_lpa"]
+            if all(type(x) in (int, float) for x in (low, high)) and 1 <= low <= high <= 500:
+                salary = f"₹{low:g}–{high:g} LPA"
+        yield Job(r["company"], r["title"], r["location"], r["url"], parse_ts(days_ago(age + elapsed)),
+                  r["summary"], remote=r["mode"] == "remote", pay_posted=salary,
+                  meta={"source": "Wellfound (manual)", "workplaceType": r["mode"],
+                        "liveness": f"Checked {checked}. Posting or repost date estimated from displayed age."})
+
+
 def remote_jobs(loaded, max_age):
     """Add fresh, described India roles only when an existing feed does not already cover the title."""
     path = OUT / "remote-candidates.json"
@@ -2124,6 +2182,9 @@ def _evaluate_all(ctx, quiet=False):
     supplemental = list(remote_jobs(loaded, ctx["max_age"]))
     if supplemental:
         loaded.append(({"name": "Himalayas India", "ats": "himalayas"}, supplemental, None))
+    manual = list(manual_jobs(loaded, ctx["max_age"]))
+    if manual:
+        loaded.append(({"name": "Wellfound reviews", "ats": "manual"}, manual, None))
     # A LinkedIn posting can be in both LinkedIn files, once with its description and once without (the search pass
     # was rate-limited): the fuller copy is the one judged, whichever file comes first.
     best = {}
@@ -2142,10 +2203,11 @@ def _evaluate_all(ctx, quiet=False):
                 continue
             seen_urls.add(job.url)
             company = source
-            if source["ats"] == "himalayas":
+            if source["ats"] in ("himalayas", "manual"):
                 company = lookup.get(norm(job.company))
                 if not company or pay_checks.key(company["name"]) != pay_checks.key(job.company):
-                    company = dict(name=job.company, type="Remote", quality=8, pay="unclear", pay_note="Verify compensation")
+                    company = dict(name=job.company, type="Remote" if source["ats"] == "himalayas" else "Startup",
+                                   quality=8, pay="unclear", pay_note="Verify compensation")
             elif source["ats"] == "linkedin":
                 company = resolve(job.company)
                 if on_own_board(titles, company["name"], job.company, title=job.title) or is_excluded_company(job.company):

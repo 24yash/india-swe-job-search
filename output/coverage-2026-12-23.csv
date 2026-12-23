@@ -94,6 +94,7 @@ PayPal,A1,8 shortlisted,workday:paypal
 PayU,A1,4 shortlisted,portal:successfactors
 PhonePe,A1,7 shortlisted,smartrecruiters:phonepelimited
 Postman,A1,2 shortlisted,workday:postman
+Pravāh,A1,1 shortlisted,ashby:pravah
 project44,A1,1 shortlisted,greenhouse:project44
 Pure Storage,A1,7 shortlisted,greenhouse:purestorage
 Quadeye,A1,1 shortlisted,portal:sitemap
@@ -146,6 +147,7 @@ Anaplan,A2,1 leads (pay not yet evidenced),greenhouse:anaplan
 Anyscale,A2,2 leads (pay not yet evidenced),ashby:anyscale
 AppZen,A2,1 leads (pay not yet evidenced),lever:appzen
 Aptiv,A2,1 leads (pay not yet evidenced),workday:aptiv
+Arcfront,A2,1 leads (pay not yet evidenced),ashby:Arcfront
 Ares Management,A2,2 leads (pay not yet evidenced),workday:aresmgmt
 Aria Networks,A2,2 leads (pay not yet evidenced),greenhouse:arianetworksinc
 Astra Security,A2,1 leads (pay not yet evidenced),portal:links
@@ -162,12 +164,15 @@ Bottemline Technologies,A2,2 leads (pay not yet evidenced),greenhouse:bottomline
 bp,A2,1 leads (pay not yet evidenced),workday:bpinternational
 Bugcrowd,A2,2 leads (pay not yet evidenced),greenhouse:bugcrowd
 Cashflo,A2,5 leads (pay not yet evidenced),portal:freshteam
+Cerebras Systems,A2,1 leads (pay not yet evidenced),ashby:cerebras
 Certa,A2,3 leads (pay not yet evidenced),ashby:certa
 Classplus,A2,1 leads (pay not yet evidenced),portal:jsonlist
 CleanStart,A2,1 leads (pay not yet evidenced),portal:sitemap
 CLO Virtual Fashion,A2,1 leads (pay not yet evidenced),portal:sitemap
 Cognite,A2,1 leads (pay not yet evidenced),portal:links
+Collinear AI,A2,3 leads (pay not yet evidenced),ashby:collinear-ai
 Commure,A2,1 leads (pay not yet evidenced),ashby:commure
+ConnectWise,A2,2 leads (pay not yet evidenced),greenhouse:connectwise
 Cornerstone OnDemand,A2,7 leads (pay not yet evidenced),portal:csod
 CoRover,A2,1 leads (pay not yet evidenced),portal:links
 Credgenics,A2,1 leads (pay not yet evidenced),portal:zappyhire
@@ -178,9 +183,11 @@ DHL,A2,7 leads (pay not yet evidenced),portal:sitemap
 Diagrid,A2,1 leads (pay not yet evidenced),ashby:diagrid
 DISCO,A2,1 leads (pay not yet evidenced),greenhouse:disco
 Ditto Insurance,A2,1 leads (pay not yet evidenced),ashby:ditto
+Doxel,A2,1 leads (pay not yet evidenced),lever:doxel
 Drip Capital,A2,2 leads (pay not yet evidenced),portal:recruiterbox
 Drivetrain,A2,3 leads (pay not yet evidenced),lever:drivetrain
 Enterpret,A2,1 leads (pay not yet evidenced),greenhouse:enterpret
+Entrata,A2,2 leads (pay not yet evidenced),lever:entrata
 Esyconnect,A2,5 leads (pay not yet evidenced),smartrecruiters:esyconnect
 Eudia,A2,1 leads (pay not yet evidenced),greenhouse:eudia
 Experity,A2,3 leads (pay not yet evidenced),workday:experity
@@ -193,18 +200,23 @@ Foxit,A2,1 leads (pay not yet evidenced),lever:foxitsoftware
 Franklin Templeton,A2,1 leads (pay not yet evidenced),portal:sitemap
 GE Vernova,A2,8 leads (pay not yet evidenced),workday:gevernova
 GeeksForGeeks,A2,2 leads (pay not yet evidenced),portal:zohorecruit
+Genios AI,A2,3 leads (pay not yet evidenced),rippling:genios-ai
 Global Payments Inc.,A2,1 leads (pay not yet evidenced),workday:tsys
+Glomopay,A2,2 leads (pay not yet evidenced),ashby:glomo
 Gnani.ai,A2,1 leads (pay not yet evidenced),portal:jsonlist
 graph ai,A2,1 leads (pay not yet evidenced),portal:cards
 Handshake,A2,3 leads (pay not yet evidenced),ashby:handshake
 IBEE Solutions,A2,1 leads (pay not yet evidenced),portal:zohorecruit
+Indegene,A2,1 leads (pay not yet evidenced),smartrecruiters:INDEGENELIMITED
 Interview Kickstart,A2,1 leads (pay not yet evidenced),ashby:interview-kickstart
 isolved,A2,2 leads (pay not yet evidenced),portal:sitemap
 Ivanti,A2,4 leads (pay not yet evidenced),greenhouse:a3c41b8b71eff8c4
 Ixigo,A2,1 leads (pay not yet evidenced),smartrecruiters:ixigo
 Keywords Studios,A2,5 leads (pay not yet evidenced),portal:filterstream
+Kobie Marketing,A2,1 leads (pay not yet evidenced),lever:kobie
 Kodo,A2,1 leads (pay not yet evidenced),smartrecruiters:kodo
 Kong,A2,1 leads (pay not yet evidenced),ashby:kong
+Konovo,A2,1 leads (pay not yet evidenced),greenhouse:konovo
 Licious,A2,1 leads (pay not yet evidenced),portal:mynexthire
 Light & Wonder,A2,2 leads (pay not yet evidenced),workday:lnw
 Linde,A2,3 leads (pay not yet evidenced),portal:csod
@@ -218,18 +230,21 @@ Lyzr,A2,1 leads (pay not yet evidenced),portal:sitemap
 Makerble,A2,1 leads (pay not yet evidenced),smartrecruiters:makerble
 MaxIQ,A2,1 leads (pay not yet evidenced),portal:keka
 MEDFAR,A2,1 leads (pay not yet evidenced),smartrecruiters:medfar
+Meraki Labs,A2,1 leads (pay not yet evidenced),ashby:Meraki-Labs
 MetLife,A2,1 leads (pay not yet evidenced),portal:links
 Mobility Global,A2,2 leads (pay not yet evidenced),portal:sitemap
 Modulr,A2,1 leads (pay not yet evidenced),greenhouse:modulrfinance
 Moglix,A2,1 leads (pay not yet evidenced),portal:jsonlist
 MyGlamm,A2,1 leads (pay not yet evidenced),portal:freshteam
 Navera Ventures Pvt. Ltd.,A2,1 leads (pay not yet evidenced),portal:jsonlist
+NETGEAR,A2,2 leads (pay not yet evidenced),ashby:netgear
 Newsweek,A2,1 leads (pay not yet evidenced),greenhouse:newsweek
 Nexthop AI,A2,2 leads (pay not yet evidenced),portal:bamboohr
 Nokia,A2,3 leads (pay not yet evidenced),portal:sitemap
 Northern Trust,A2,2 leads (pay not yet evidenced),workday:ntrs
 OpenFX,A2,1 leads (pay not yet evidenced),greenhouse:openfx
 Orvera AI,A2,2 leads (pay not yet evidenced),portal:links
+Outmarket AI,A2,3 leads (pay not yet evidenced),ashby:outmarket
 PAR Technology,A2,3 leads (pay not yet evidenced),ashby:PAR Technology
 Paytm,A2,1 leads (pay not yet evidenced),lever:paytm
 PDI Technologies,A2,1 leads (pay not yet evidenced),lever:pditechnologies
@@ -237,12 +252,14 @@ Pearson,A2,3 leads (pay not yet evidenced),oracle:hccz.fa.em3.oraclecloud.com
 Plane,A2,3 leads (pay not yet evidenced),ashby:plane
 Platform Science,A2,1 leads (pay not yet evidenced),greenhouse:platformscience
 Plum HQ,A2,1 leads (pay not yet evidenced),portal:kula
+Pramaana Labs,A2,3 leads (pay not yet evidenced),ashby:pramaana-labs
 Prodigal,A2,2 leads (pay not yet evidenced),greenhouse:prodigal
 Proofpoint,A2,4 leads (pay not yet evidenced),workday:proofpoint
 PTC,A2,4 leads (pay not yet evidenced),workday:ptc
 PUMA Group,A2,14 leads (pay not yet evidenced),portal:sitemap
 Qualys,A2,7 leads (pay not yet evidenced),workday:qualys
 QuinStreet,A2,1 leads (pay not yet evidenced),greenhouse:quinstreet
+Reactive Markets,A2,1 leads (pay not yet evidenced),ashby:reactivemarkets
 Reelo,A2,2 leads (pay not yet evidenced),portal:keka
 Refold AI,A2,1 leads (pay not yet evidenced),ashby:refoldai
 Rocketlane,A2,1 leads (pay not yet evidenced),portal:kula
@@ -250,6 +267,7 @@ Rockwell Automation,A2,4 leads (pay not yet evidenced),workday:rockwellautomatio
 Rohde & Schwarz,A2,8 leads (pay not yet evidenced),portal:sitemap
 Rox,A2,1 leads (pay not yet evidenced),ashby:rox-data-corp
 SanDisk,A2,2 leads (pay not yet evidenced),portal:sitemap
+Sauce Labs,A2,1 leads (pay not yet evidenced),greenhouse:saucelabs
 Scopely,A2,1 leads (pay not yet evidenced),greenhouse:scopely
 Secfix,A2,1 leads (pay not yet evidenced),ashby:secfix
 Shipsy,A2,1 leads (pay not yet evidenced),smartrecruiters:shipsy
@@ -259,8 +277,11 @@ Smallest.ai,A2,2 leads (pay not yet evidenced),ashby:smallest
 Smartsheet,A2,3 leads (pay not yet evidenced),greenhouse:smartsheet
 SolarSquare,A2,1 leads (pay not yet evidenced),portal:keka
 SonicWall,A2,1 leads (pay not yet evidenced),greenhouse:sonicwall
+Soulside AI,A2,1 leads (pay not yet evidenced),ashby:Soulside AI
+SPAN,A2,1 leads (pay not yet evidenced),ashby:span
 Sprinto ,A2,2 leads (pay not yet evidenced),lever:Sprinto
 Stable Money,A2,1 leads (pay not yet evidenced),lever:stable-money1
+SuperApp,A2,1 leads (pay not yet evidenced),greenhouse:superapp
 Sutherland,A2,1 leads (pay not yet evidenced),smartrecruiters:sutherland
 Take-Two Interactive,A2,1 leads (pay not yet evidenced),greenhouse:taketwo
 Team Pumpkin,A2,1 leads (pay not yet evidenced),smartrecruiters:teampumpkin
@@ -270,12 +291,15 @@ The Depository Trust & Clearing Corporation (DTCC),A2,1 leads (pay not yet evide
 The ePlane Company,A2,3 leads (pay not yet evidenced),portal:zohorecruit
 Thomson Reuters,A2,1 leads (pay not yet evidenced),workday:thomsonreuters
 Together AI,A2,1 leads (pay not yet evidenced),greenhouse:togetherai
+Trail,A2,1 leads (pay not yet evidenced),ashby:trailhq
 Transaction Network Services (TNS),A2,2 leads (pay not yet evidenced),workday:tnsi
 Transak C-Corp,A2,1 leads (pay not yet evidenced),portal:links
 TriNet,A2,1 leads (pay not yet evidenced),eightfold:jobs.trinet.com
+Triomics,A2,1 leads (pay not yet evidenced),ashby:triomics
 Truveta,A2,6 leads (pay not yet evidenced),greenhouse:truveta
 Turvo,A2,1 leads (pay not yet evidenced),lever:turvo
 Unisys,A2,2 leads (pay not yet evidenced),workday:unisys
+UptimeAI,A2,1 leads (pay not yet evidenced),ashby:uptimeai
 Vanguard,A2,11 leads (pay not yet evidenced),portal:sitemap
 Wadhwani AI Global,A2,1 leads (pay not yet evidenced),portal:zohorecruit
 Western Digital,A2,1 leads (pay not yet evidenced),smartrecruiters:westerndigital
@@ -284,6 +308,7 @@ Xometry,A2,1 leads (pay not yet evidenced),greenhouse:xometry
 Yulu Bikes,A2,1 leads (pay not yet evidenced),portal:mynexthire
 Zema Global Data Corporation,A2,1 leads (pay not yet evidenced),portal:deel
 Zetwerk,A2,1 leads (pay not yet evidenced),portal:freshteam
+Zimperium,A2,1 leads (pay not yet evidenced),lever:zimperium
 Zoid Technologies Private Limited,A2,1 leads (pay not yet evidenced),portal:pyjamahr
 6sense,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:6sense
 ABB,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -305,6 +330,7 @@ Axis Bank,A3,"23 India software openings at your level by title, none fit (years
 Bank of America,A3,"9 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Billdesk,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:billdesk
 Black Duck,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:blackduck
+Blitzy,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:blitzy
 BMC software,A3,"6 India software openings at your level by title, none fit (years / pay)",portal:avature
 Botsync,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:workable
 Brevan Howard,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -336,6 +362,7 @@ DeepIntent,A3,"3 India software openings at your level by title, none fit (years
 Deltek,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 Dezerv,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 Duck Creek Technologies,A3,"3 India software openings at your level by title, none fit (years / pay)",workday:duckcreek
+Dun & Bradstreet,A3,"2 India software openings at your level by title, none fit (years / pay)",lever:dnb
 dunnhumby,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:dunnhumby
 e6data,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Easebuzz,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:recruiterbox
@@ -357,6 +384,7 @@ Foodhub,A3,"4 India software openings at your level by title, none fit (years / 
 Ford Motor Company,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Forescout,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jobvite
 Fortinet,A3,"5 India software openings at your level by title, none fit (years / pay)",oracle:edel.fa.us2.oraclecloud.com
+Freehand,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:freehand
 Gartner,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Garuda Aerospace private Ltd,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 GE HealthCare,A3,"7 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -378,6 +406,7 @@ IP Infusion,A3,"1 India software openings at your level by title, none fit (year
 IRIS Business Services Limited,A3,"9 India software openings at your level by title, none fit (years / pay)",portal:keka
 Kaleyra,A3,"11 India software openings at your level by title, none fit (years / pay)",portal:spire2grow
 KLA Tencor,A3,"12 India software openings at your level by title, none fit (years / pay)",workday:kla
+KlearNow.ai,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:klearnow
 Koch,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:avature
 Lam Research,A3,"4 India software openings at your level by title, none fit (years / pay)",eightfold:lamresearch.eightfold.ai
 Lenskart,A3,"6 India software openings at your level by title, none fit (years / pay)",recruitee:lenskartcareers
@@ -391,6 +420,8 @@ Megaport,A3,"2 India software openings at your level by title, none fit (years /
 Meril,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Metaforms,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:metaforms
 Mindtickle,A3,"4 India software openings at your level by title, none fit (years / pay)",lever:mindtickle
+Mitratech,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:mitratech
+MoonPay,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:moonpay
 Morgan Stanley,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:ms
 Motive,A3,"5 India software openings at your level by title, none fit (years / pay)",greenhouse:gomotive
 Motorola Solutions,A3,"10 India software openings at your level by title, none fit (years / pay)",workday:motorolasolutions
@@ -399,12 +430,15 @@ MUFG Pension & Market Services,A3,"6 India software openings at your level by ti
 Nationwide,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 NCR Corporation,A3,"14 India software openings at your level by title, none fit (years / pay)",workday:ncr
 Nebius,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:nebius
+Neural Concept,A3,"2 India software openings at your level by title, none fit (years / pay)",ashby:neuralconcept
 Neysa,A3,"9 India software openings at your level by title, none fit (years / pay)",portal:kula
 NielsenIQ,A3,"2 India software openings at your level by title, none fit (years / pay)",smartrecruiters:nielseniq
 Novartis,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Nurix,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:keka
+Onit,A3,"3 India software openings at your level by title, none fit (years / pay)",lever:onit
 Onsitego,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:keka
 OpenAI,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:openai
+OpenGov,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:opengov
 Optiver,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Palo Alto Networks,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:paloaltonetworks
 PayPay,A3,"3 India software openings at your level by title, none fit (years / pay)",greenhouse:pay2dc
@@ -412,6 +446,8 @@ Phenom,A3,"10 India software openings at your level by title, none fit (years / 
 Philips,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 PPFAS Mutual Fund,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:links
 Protegrity,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:protegrity
+Proximity Works,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:workable
+qlub,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:qlub
 Qure.ai,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Renesas,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Rentomojo,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:pyjamahr
@@ -422,9 +458,11 @@ Sabre,A3,"2 India software openings at your level by title, none fit (years / pa
 Sahi,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 Samsara,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:samsara
 Samsung,A3,"5 India software openings at your level by title, none fit (years / pay)",workday:sec
+Sanas,A3,"1 India software openings at your level by title, none fit (years / pay)",rippling:sanas
 SAP,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Sardine,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:sardine
 Sarla Aviation,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
+Saturn Labs,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:saturnlabs
 Scimplify,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:keka
 SerpApi,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Signzy,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
@@ -435,6 +473,7 @@ Spreetail,A3,"1 India software openings at your level by title, none fit (years 
 Sprinklr,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:sprinklr
 Squarepoint Capital,A3,"6 India software openings at your level by title, none fit (years / pay)",greenhouse:squarepointcapital
 Stripe,A3,"4 India software openings at your level by title, none fit (years / pay)",greenhouse:stripe
+Supa,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:supa
 Sureify,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:sureify
 SurveyMonkey,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:surveymonkey
 Syfe,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:links
@@ -443,6 +482,7 @@ TE Connectivity,A3,"1 India software openings at your level by title, none fit (
 Teachmint,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 Teleradiology Solutions,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Testsigma,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
+The Agency Fund,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:The Agency Fund
 Thermo Fisher Scientific,A3,"10 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Tracxn,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Tradl AI,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
@@ -456,10 +496,13 @@ unacadamy,A3,"1 India software openings at your level by title, none fit (years 
 ValGenesis,A3,"2 India software openings at your level by title, none fit (years / pay)",lever:valgenesis
 Vecmocon Technologies,A3,"8 India software openings at your level by title, none fit (years / pay)",portal:keka
 Vectra,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:vectranetworks
+Veeam,A3,"2 India software openings at your level by title, none fit (years / pay)",greenhouse:veeamsoftware
 Veeva Systems,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:veeva
 Venwiz,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
+Vinci,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:vinci
 VMware,A3,"13 India software openings at your level by title, none fit (years / pay)",workday:broadcom
 Vontier,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Vultr,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:vultr
 Workday,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:workday
 X-Rite,A3,"7 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Xylem,A3,"17 India software openings at your level by title, none fit (years / pay)",workday:xylem
@@ -563,6 +606,7 @@ Coupa,A4,source works; no India software openings at your level today (40 other 
 Coupang,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:coupang
 CRED,A4,source works; no India software openings at your level today (15 other roles read),lever:cred
 CSS Corp,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+CUBE,A4,source works; no India software openings at your level today (17 other roles read),ashby:CUBE
 cult.fit,A4,source works; no India software openings at your level today (0 other roles read),portal:zwayam
 d-Matrix,A4,source works; no India software openings at your level today (38 other roles read),ashby:d-Matrix
 D. E. Shaw & Co.,A4,source works; no India software openings at your level today (0 other roles read),portal:links
@@ -582,6 +626,7 @@ Discord,A4,source works; no India software openings at your level today (0 other
 Discovery inc,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Docyt,A4,source works; no India software openings at your level today (0 other roles read),portal:workable
 dolby,A4,source works; no India software openings at your level today (0 other roles read),eightfold:jobs.dolby.com
+Dozee,A4,source works; no India software openings at your level today (38 other roles read),lever:dozee
 DP World,A4,source works; no India software openings at your level today (0 other roles read),oracle:ehpv.fa.em2.oraclecloud.com
 DrinkPrime,A4,source works; no India software openings at your level today (0 other roles read),portal:zohorecruit
 Dropbox,A4,source works; no India software openings at your level today (0 other roles read),portal:links
@@ -602,11 +647,13 @@ Entain India,A4,source works; no India software openings at your level today (0 
 Entytle,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Equinix,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Ethos,A4,source works; no India software openings at your level today (1 other roles read),greenhouse:ethoslife
+Everbridge,A4,source works; no India software openings at your level today (23 other roles read),lever:everbridge
 Experian,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:experian
 Exponent Energy,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Facilio,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Fi,A4,source works; no India software openings at your level today (0 other roles read),lever:epifi
 Figma,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:figma
+Firstwork,A4,source works; no India software openings at your level today (13 other roles read),ashby:firstwork
 Flexport,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:flexport
 FloQast,A4,source works; no India software openings at your level today (43 other roles read),lever:floqast
 Flynote,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
@@ -628,17 +675,21 @@ Go Pro,A4,source works; no India software openings at your level today (0 other 
 GoDaddy,A4,source works; no India software openings at your level today (1 other roles read),greenhouse:godaddy
 Gojek,A4,source works; no India software openings at your level today (29 other roles read),lever:GoToGroup
 Grab,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:grab
+Gradera,A4,source works; no India software openings at your level today (4 other roles read),ashby:gradera
 Grafana Labs,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:grafanalabs
 Groq,A4,source works; no India software openings at your level today (0 other roles read),portal:gem
 Groww,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:groww
 Gushwork,A4,source works; no India software openings at your level today (10 other roles read),lever:gushwork
 Haber,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
+HackerOne,A4,source works; no India software openings at your level today (13 other roles read),ashby:hackerone
 Happay,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Harness,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:harnessinc
 Harvey,A4,source works; no India software openings at your level today (317 other roles read),ashby:harvey
 Hasura,A4,source works; no India software openings at your level today (0 other roles read),portal:gem
 HBO,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+Headout,A4,source works; no India software openings at your level today (15 other roles read),ashby:headout
 Highspot,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+Hinge Health,A4,source works; no India software openings at your level today (79 other roles read),ashby:hinge-health
 Hive,A4,source works; no India software openings at your level today (76 other roles read),lever:hive
 Houseeazy,A4,source works; no India software openings at your level today (0 other roles read),portal:cards
 HSBC,A4,source works; no India software openings at your level today (0 other roles read),eightfold:portal.careers.hsbc.com
@@ -664,8 +715,10 @@ Josh,A4,source works; no India software openings at your level today (0 other ro
 Jumbotail,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Jump Trading,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:jumptrading
 JumpCloud,A4,source works; no India software openings at your level today (30 other roles read),lever:jumpcloud
+Juniper Square,A4,source works; no India software openings at your level today (41 other roles read),ashby:junipersquare
 Jupiter,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Kantar,A4,source works; no India software openings at your level today (0 other roles read),workday:kantar
+Kantiv,A4,source works; no India software openings at your level today (4 other roles read),ashby:kantiv
 Kiwi,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 KredX,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:kredx
 Kroger,A4,source works; no India software openings at your level today (0 other roles read),oracle:eluq.fa.us2.oraclecloud.com
@@ -683,6 +736,7 @@ MatrixCare,A4,source works; no India software openings at your level today (0 ot
 Media.net,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Meolaa,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Meragi,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
+Merkle Science,A4,source works; no India software openings at your level today (23 other roles read),lever:merklescience
 Mesh,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
 Middleware,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Mintoak,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
@@ -713,11 +767,13 @@ Nutanix,A4,source works; no India software openings at your level today (0 other
 Observe.AI,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:observeai
 Okta,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:okta
 Olx,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+Ontic,A4,source works; no India software openings at your level today (13 other roles read),ashby:ontic
 Open Financial Technologies,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Openhouse,A4,source works; no India software openings at your level today (0 other roles read),portal:freshteam
 OpenText,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Optimized Electrotech,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Optym,A4,source works; no India software openings at your level today (0 other roles read),rippling:optymcareers
+Oscilar,A4,source works; no India software openings at your level today (20 other roles read),ashby:oscilar
 Ozonetel,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Payfinia,A4,source works; no India software openings at your level today (0 other roles read),portal:zohorecruit
 Peoplebox.ai,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
@@ -763,6 +819,7 @@ Setu,A4,source works; no India software openings at your level today (0 other ro
 Shaadi.com,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Shell,A4,source works; no India software openings at your level today (0 other roles read),workday:shell
 Shiprocket,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+Sieve,A4,source works; no India software openings at your level today (37 other roles read),ashby:sieve
 SiftHub,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 SingleStore,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:singlestore
 Slack,A4,source works; no India software openings at your level today (0 other roles read),workday:salesforce
@@ -977,7 +1034,6 @@ LogicFruit,B,"Logic Fruit Technologies is an FPGA/ASIC and hardware design house
 LPL Financial,B,pay below the bar,
 MakeMyTrip,B,pay below the bar,
 Maq Software,B,MAQ Software is a Microsoft consulting/software services firm (builds for clients); careers link to careers.jobscore.com/careers/maqsoftware,
-Mitratech,B,pay below the bar,
 Mount talent,B,"Mount Talent Consulting (mounttalent.com, title 'MTC | Reputed Recruitment Company Noida') is a recruitment/staffing firm (full-time hiring, contract staffing, RPO, IT staffing); its 'current openings' are clients' jobs.",
 MTX,B,MTX Group is a Salesforce/cloud consulting and systems-integration firm (IT services); careers page is a Salesforce Experience site,
 Mygate,B,pay below the bar,
@@ -992,7 +1048,6 @@ Nordson Corporation,B,pay below the bar,
 NRG Foods Pvt.Ltd.,B,food exporter with no software roles (3 plant/office jobs on nrgfoods.in),
 Ola Electric,B,pay below the bar,
 Olive Crypto Systems Pvt. Ltd.,B,pay below the bar,
-Onit,B,pay below the bar,
 Optum,B,pay below the bar,
 Orange Business,B,pay below the bar,
 Osheeva,B,"osheeva.com (Dehradun) sells maintenance of clients legacy .NET & PHP apps (title: Legacy .NET & PHP, kept alive. Extended on AWS.): IT services; posting is a fresher junior dev role, pay below bar.",
@@ -1465,7 +1520,6 @@ Closeloop Technologies,E4,never studied by discovery,
 CloudLIMS,E4,never studied by discovery,
 CogniTensor,E4,never studied by discovery,
 Commotion,E4,never studied by discovery,
-ConnectWise,E4,never studied by discovery,
 Convatec,E4,never studied by discovery,
 Coram AI,E4,never studied by discovery,
 CRUX,E4,never studied by discovery,
@@ -1487,10 +1541,10 @@ Employia,E4,never studied by discovery,
 Empower India,E4,never studied by discovery,
 "Eqtechnologic India Private Limited,Pune",E4,never studied by discovery,
 Equisoft,E4,never studied by discovery,
+Eternal Robotics,E4,never studied by discovery,
 Eton Technologies,E4,never studied by discovery,
 Evolute Group,E4,never studied by discovery,
 Execo,E4,never studied by discovery,
-Extuent,E4,never studied by discovery,
 EYEGLOBAL SOLUTIONS PVT. LTD.,E4,never studied by discovery,
 FDE Times,E4,never studied by discovery,
 Fidelity International,E4,never studied by discovery,
@@ -1675,7 +1729,6 @@ SkillVertex,F-dead,"skillvertex.com resolves (139.59.3.47) but every request tim
 Spacejoy,F-dead,dead: parked / for sale,
 TATA Advanced Sysytems Ltd,F-dead,dead: HTTP 404,
 Teabox,F-dead,teabox.freshteam.com account no longer exists (Freshteam 404 'claim it now'),
-Trail,F-dead,"Real early-stage Bengaluru AI startup ('Trail is the context layer AI agents run on', FDE posting on Foundit 15 days ago) but no website could be tied to it: searches found none, trail.ai serves a blank page titled 'trail-ai' (even rendered), trailhq.ai/trail.co.in unrelated/parked. Keep on LinkedIn",
 Trinkerr,F-dead,"trinkerr.com redirects to a GoDaddy parked-domain lander (""trinkerr.com is parked free"").",
 Vogo,F-dead,Vogo was acquired by Chalo (Mar 2022); https://www.vogo.in and vogo.in fail TLS (cert doesn't match host) and http://www.vogo.in serves only 'Error. Page cannot be displayed. Please contact your service provider'. Chalo is not in existing-sources/tiers.,
 Agnikul Cosmos,F-retryable,"agnikul.in and www.agnikul.in timed out on connect 3 times over ~40 minutes (possibly blocking non-Indian IPs). A web-search snapshot of the careers page shows 4 Chennai roles (Power Electronics Engineer, Mission Design Software Developer, Launch Vehicle Operations Strategist, ERPNext Developer) wit",

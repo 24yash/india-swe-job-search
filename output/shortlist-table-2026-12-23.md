@@ -1,6 +1,6 @@
 # Shortlist table — 2026-12-23
 
-730 roles passed every filter; showing the top 40 (max 3 per company). 626 more pass everything except pay evidence (leads file).
+730 roles passed every filter; showing the top 40 (max 3 per company). 662 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -33,17 +33,17 @@
 | 27 | Pure Storage | Public storage/infra | Member of Technical Staff - Flash Array (Files) (2 reqs) | Bengaluru, on-site/hybrid (check JD) | 3+ yrs | Strong — Levels.fyi India MTS3 50+ LPA; LeetCode report: fresh-grad MTS II 59 LPA (total comp, not fixed CTC) | Java, Distributed systems, Docker, Python | 76 | Go, C++, Kafka | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8395019) | 2026-12-17 |
 | 28 | Pure Storage | Public storage/infra | Member of Technical Staff, Flash Blade (File Protocols) (2 reqs) | Bengaluru, on-site/hybrid (check JD) | 3+ yrs | Strong — Levels.fyi India MTS3 50+ LPA; LeetCode report: fresh-grad MTS II 59 LPA (total comp, not fixed CTC) | Java, Distributed systems, Docker, Python | 76 | Go, C++, Kafka | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8437587) | 2026-12-17 |
 | 29 | WEX | Payments/fintech product | Software Development Engineer 1 | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India SE II median TC 32.1 LPA (total comp, not fixed CTC) | Java, Spring, AWS, CI/CD, Python | 76 | GCP, Azure | [apply](https://careers.wexinc.com/us/en/job/R22750/Software-Development-Engineer-1) | 2026-12-17 |
-| 30 | Eternal Robotics | Indian consumer tech (listed; Zomato/Blinkit) | Software Engineer-I | Delhi, India (hybrid) | 1+ yrs | Strong — Levels.fyi (Zomato) SWE median TC 50.4 LPA, all levels (total comp, not fixed CTC) | AWS, Microservices, Docker, REST APIs, CI/CD, Python, TypeScript/React | 76 | Kafka, GCP, Azure, Node.js | [apply](https://www.linkedin.com/jobs/view/4501660257/) (via LinkedIn) | 2026-12-17 |
-| 31 | Pure Storage | Public storage/infra | Member of Technical Staff - FlashArray | Bengaluru, on-site/hybrid (check JD) | not stated | Strong — Levels.fyi India MTS3 50+ LPA; LeetCode report: fresh-grad MTS II 59 LPA (total comp, not fixed CTC) | Java, AWS, Distributed systems, Docker, Python | 76 | Go, C++ | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8226163) | 2026-10-07 |
-| 32 | Abnormal AI | Email-security AI startup | Software Engineer 1 | Bengaluru, hybrid | 2+ yrs | Likely ≥20 — LeetCode SDE-2 Bangalore offer TC 53 LPA (1 report, Nov 2023); no Levels.fyi India data (tier judgement, no direct data) | SQL, Kubernetes, AWS, Distributed systems, Docker, REST APIs, Python, TypeScript/React | 75 | Go, Kafka, GCP, Azure | [apply](https://jobs.ashbyhq.com/Abnormal.ai/85e6838f-44a9-4cce-b55f-9728eab51469) | 2026-12-09 |
-| 33 | Cisco | Global product MNC | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi Grade 6 median TC 24.7 LPA (total comp, not fixed CTC) | Kubernetes, AWS, Docker, REST APIs, Python | 75 | Go, C++, GCP, Azure, ML/LLM | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032521-1) | 2026-12-07 |
-| 34 | Cisco | Global product MNC | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi Grade 6 median TC 24.7 LPA (total comp, not fixed CTC) | SQL, Kubernetes, Docker, REST APIs, CI/CD, Python, TypeScript/React | 75 | Go | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031354) | 2026-12-02 |
-| 35 | Tower Research Capital | HFT firm | Quantitative Developer | Gurgaon (hybrid) | 2+ yrs | Strong — Levels.fyi India overall median TC 72.7 LPA (all levels) (total comp, not fixed CTC) | Python | 75 | C++, ML/LLM | [apply](https://www.tower-research.com/open-positions/?gh_jid=7102180) | 2025-08-04 |
-| 36 | Cisco | Global product MNC | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi Grade 6 median TC 24.7 LPA (total comp, not fixed CTC) | Java, Kubernetes, Docker, REST APIs, CI/CD, Python, TypeScript/React | 74 | Go, ML/LLM, C#/.NET | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031093-1) | 2026-12-16 |
-| 37 | Postman | Late-stage devtools | Software Engineer | Hyderabad, India (on-site/hybrid (check JD)) | 2+ yrs | Strong — Levels.fyi India IC1 29.1 LPA median TC (total comp, not fixed CTC) | Java, Distributed systems, Microservices, REST APIs, Python | 74 | Go, Node.js | [apply](https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067) | 2026-12-07 |
-| 38 | PhonePe | Late-stage Indian fintech | Software Engineer - iOS | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi India SE1 median TC 28.9 LPA (total comp, not fixed CTC) |  | 74 | none obvious | [apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750-software-engineer-ios-) | 2026-12-03 |
-| 39 | Amazon | Global product MNC (public) | Software Dev Engineer II, Paragon | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi L4 median TC 29.7 LPA (total comp, not fixed CTC) | AWS, Distributed systems | 74 | ML/LLM | [apply](https://www.amazon.jobs/en/jobs/10528516/software-dev-engineer-ii-paragon) | 2026-09-03 |
-| 40 | Goldman Sachs | Global bank engineering | The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru (Software Engineering) | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India Analyst median TC 32.9 LPA (total comp, not fixed CTC) | Java, SQL, Kubernetes, REST APIs, TypeScript/React | 74 | Kafka, ML/LLM | [apply](https://higher.gs.com/roles/171543) | unknown |
+| 30 | Pure Storage | Public storage/infra | Member of Technical Staff - FlashArray | Bengaluru, on-site/hybrid (check JD) | not stated | Strong — Levels.fyi India MTS3 50+ LPA; LeetCode report: fresh-grad MTS II 59 LPA (total comp, not fixed CTC) | Java, AWS, Distributed systems, Docker, Python | 76 | Go, C++ | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8226163) | 2026-10-07 |
+| 31 | Abnormal AI | Email-security AI startup | Software Engineer 1 | Bengaluru, hybrid | 2+ yrs | Likely ≥20 — LeetCode SDE-2 Bangalore offer TC 53 LPA (1 report, Nov 2023); no Levels.fyi India data (tier judgement, no direct data) | SQL, Kubernetes, AWS, Distributed systems, Docker, REST APIs, Python, TypeScript/React | 75 | Go, Kafka, GCP, Azure | [apply](https://jobs.ashbyhq.com/Abnormal.ai/85e6838f-44a9-4cce-b55f-9728eab51469) | 2026-12-09 |
+| 32 | Cisco | Global product MNC | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi Grade 6 median TC 24.7 LPA (total comp, not fixed CTC) | Kubernetes, AWS, Docker, REST APIs, Python | 75 | Go, C++, GCP, Azure, ML/LLM | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032521-1) | 2026-12-07 |
+| 33 | Cisco | Global product MNC | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi Grade 6 median TC 24.7 LPA (total comp, not fixed CTC) | SQL, Kubernetes, Docker, REST APIs, CI/CD, Python, TypeScript/React | 75 | Go | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031354) | 2026-12-02 |
+| 34 | Tower Research Capital | HFT firm | Quantitative Developer | Gurgaon (hybrid) | 2+ yrs | Strong — Levels.fyi India overall median TC 72.7 LPA (all levels) (total comp, not fixed CTC) | Python | 75 | C++, ML/LLM | [apply](https://www.tower-research.com/open-positions/?gh_jid=7102180) | 2025-08-04 |
+| 35 | Cisco | Global product MNC | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi Grade 6 median TC 24.7 LPA (total comp, not fixed CTC) | Java, Kubernetes, Docker, REST APIs, CI/CD, Python, TypeScript/React | 74 | Go, ML/LLM, C#/.NET | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031093-1) | 2026-12-16 |
+| 36 | Postman | Late-stage devtools | Software Engineer | Hyderabad, India (on-site/hybrid (check JD)) | 2+ yrs | Strong — Levels.fyi India IC1 29.1 LPA median TC (total comp, not fixed CTC) | Java, Distributed systems, Microservices, REST APIs, Python | 74 | Go, Node.js | [apply](https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067) | 2026-12-07 |
+| 37 | PhonePe | Late-stage Indian fintech | Software Engineer - iOS | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi India SE1 median TC 28.9 LPA (total comp, not fixed CTC) |  | 74 | none obvious | [apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750-software-engineer-ios-) | 2026-12-03 |
+| 38 | Amazon | Global product MNC (public) | Software Dev Engineer II, Paragon | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | Strong — Levels.fyi L4 median TC 29.7 LPA (total comp, not fixed CTC) | AWS, Distributed systems | 74 | ML/LLM | [apply](https://www.amazon.jobs/en/jobs/10528516/software-dev-engineer-ii-paragon) | 2026-09-03 |
+| 39 | Goldman Sachs | Global bank engineering | The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru (Software Engineering) | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India Analyst median TC 32.9 LPA (total comp, not fixed CTC) | Java, SQL, Kubernetes, REST APIs, TypeScript/React | 74 | Kafka, ML/LLM | [apply](https://higher.gs.com/roles/171543) | unknown |
+| 40 | JPMorgan Chase & Co. | Global bank tech centre | Software Engineer II - Java Automation Engineer (AI/ML) | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — Levels.fyi India 601 median TC 27.5, 602 42.4 LPA (502 is 18.2, below bar) (total comp, not fixed CTC) | Java, PostgreSQL, SQL, Kubernetes, AWS, Microservices, Docker, CI/CD | 73 | Terraform | [apply](https://www.linkedin.com/jobs/view/4504370253/) (via LinkedIn) | 2026-12-19 |
 
 ## Leads: pass every filter except pay evidence
 
@@ -77,16 +77,16 @@
 
 ## Rejected after the title filter, by reason
 
-- title doesn't say software: 1031
-- pay below bar: 302
-- 4+ yrs asked: 269
-- 5+ yrs asked: 264
-- embedded role: 147
-- 6+ yrs asked: 92
-- 8+ yrs asked: 89
-- crm platform role: 84
-- 7+ yrs asked: 74
-- 10+ yrs asked: 25
+- title doesn't say software: 1042
+- pay below bar: 303
+- 4+ yrs asked: 272
+- 5+ yrs asked: 270
+- embedded role: 150
+- 6+ yrs asked: 94
+- 8+ yrs asked: 92
+- crm platform role: 85
+- 7+ yrs asked: 75
+- 10+ yrs asked: 26
 - title level: 24
 - qa role: 12
 
@@ -149,3 +149,4 @@ Examples:
 - GreyOrange: SDE III UI Engineer — Sizer / Flow Designer (Bengaluru) → presales role (outside the profile's development track)
 - Standard Chartered: ML Engineer AI OPS (B6) (Bangalore, India) → read by hand: operations role (monitoring deployed models)
 - Standard Chartered: ML Engineer AI OPS (B5) (Bangalore, India) → read by hand: operations role (monitoring deployed models)
+- Konovo: Survey Programmer (Bengaluru, Karnataka, India) → read by hand: market research survey programming outside the software development track

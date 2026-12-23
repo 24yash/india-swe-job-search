@@ -2,6 +2,13 @@
  "_comment": "Company bank. type/quality(0-15)/pay(likely|unclear|below)/pay_note. pay=likely with a 'Levels.fyi' note is evidence-backed (India total comp, not fixed CTC); without it, it's a tier judgement. Add companies freely.",
  "known": [
   {
+   "name": "Eternal Robotics",
+   "type": "Robotics",
+   "quality": 8,
+   "pay": "unclear",
+   "pay_note": "Separate employer from Eternal (Zomato). Verify India engineering compensation."
+  },
+  {
    "name": "Google",
    "type": "Global product MNC (public)",
    "quality": 15,

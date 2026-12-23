@@ -34,3 +34,4 @@ tests/fixtures/golden_texts.json
 # Local pay research may contain private source URLs
 output/pay-priority-*.csv
 output/pay-reviewed.json
+output/manual-openings.json

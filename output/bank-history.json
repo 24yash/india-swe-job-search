@@ -891,8 +891,8 @@
 1
 ],
 "2026-12-23": [
-1,
-1
+0,
+0
 ]
 }
 },
@@ -42754,7 +42754,7 @@
 0
 ],
 "2026-12-23": [
-3,
+15,
 0
 ]
 }
@@ -45773,7 +45773,7 @@
 0
 ],
 "2026-12-23": [
-0,
+1,
 0
 ]
 }
@@ -94395,7 +94395,7 @@
 0
 ],
 "2026-12-23": [
-0,
+12,
 0
 ]
 }
@@ -102599,7 +102599,7 @@
 0
 ],
 "2026-12-23": [
-1,
+2,
 0
 ]
 }
@@ -103677,6 +103677,492 @@
 "runs": {
 "2026-12-23": [
 1,
+0
+]
+}
+},
+"eternalrobotics": {
+"name": "Eternal Robotics",
+"runs": {
+"2026-12-23": [
+1,
+0
+]
+}
+},
+"arcfront": {
+"name": "Arcfront",
+"runs": {
+"2026-12-23": [
+6,
+0
+]
+}
+},
+"blitzy": {
+"name": "Blitzy",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"collinearai": {
+"name": "Collinear AI",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"dunbradstreet": {
+"name": "Dun & Bradstreet",
+"runs": {
+"2026-12-23": [
+18,
+0
+]
+}
+},
+"entrata": {
+"name": "Entrata",
+"runs": {
+"2026-12-23": [
+15,
+0
+]
+}
+},
+"everbridge": {
+"name": "Everbridge",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"geniosai": {
+"name": "Genios AI",
+"runs": {
+"2026-12-23": [
+3,
+0
+]
+}
+},
+"hackerone": {
+"name": "HackerOne",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"headout": {
+"name": "Headout",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"hingehealth": {
+"name": "Hinge Health",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"klearnowai": {
+"name": "KlearNow.ai",
+"runs": {
+"2026-12-23": [
+3,
+0
+]
+}
+},
+"konovo": {
+"name": "Konovo",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"meraki": {
+"name": "Meraki Labs",
+"runs": {
+"2026-12-23": [
+15,
+0
+]
+}
+},
+"merklescience": {
+"name": "Merkle Science",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"neuralconcept": {
+"name": "Neural Concept",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"ontic": {
+"name": "Ontic",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"oscilar": {
+"name": "Oscilar",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"outmarketai": {
+"name": "Outmarket AI",
+"runs": {
+"2026-12-23": [
+10,
+0
+]
+}
+},
+"pramaana": {
+"name": "Pramaana Labs",
+"runs": {
+"2026-12-23": [
+9,
+0
+]
+}
+},
+"pravh": {
+"name": "Prav\u0101h",
+"runs": {
+"2026-12-23": [
+5,
+1
+]
+}
+},
+"proximityworks": {
+"name": "Proximity Works",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"reactivemarkets": {
+"name": "Reactive Markets",
+"runs": {
+"2026-12-23": [
+1,
+0
+]
+}
+},
+"sanas": {
+"name": "Sanas",
+"runs": {
+"2026-12-23": [
+1,
+0
+]
+}
+},
+"sieve": {
+"name": "Sieve",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"supa": {
+"name": "Supa",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"superapp": {
+"name": "SuperApp",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"triomics": {
+"name": "Triomics",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"vinci": {
+"name": "Vinci",
+"runs": {
+"2026-12-23": [
+1,
+0
+]
+}
+},
+"vultr": {
+"name": "Vultr",
+"runs": {
+"2026-12-23": [
+8,
+0
+]
+}
+},
+"zimperium": {
+"name": "Zimperium",
+"runs": {
+"2026-12-23": [
+9,
+0
+]
+}
+},
+"cerebrassystems": {
+"name": "Cerebras Systems",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"cube": {
+"name": "CUBE",
+"runs": {
+"2026-12-23": [
+3,
+0
+]
+}
+},
+"doxel": {
+"name": "Doxel",
+"runs": {
+"2026-12-23": [
+3,
+0
+]
+}
+},
+"dozee": {
+"name": "Dozee",
+"runs": {
+"2026-12-23": [
+26,
+0
+]
+}
+},
+"firstwork": {
+"name": "Firstwork",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"freehand": {
+"name": "Freehand",
+"runs": {
+"2026-12-23": [
+8,
+0
+]
+}
+},
+"glomopay": {
+"name": "Glomopay",
+"runs": {
+"2026-12-23": [
+12,
+0
+]
+}
+},
+"gradera": {
+"name": "Gradera",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"indegene": {
+"name": "Indegene",
+"runs": {
+"2026-12-23": [
+1,
+0
+]
+}
+},
+"junipersquare": {
+"name": "Juniper Square",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"kantiv": {
+"name": "Kantiv",
+"runs": {
+"2026-12-23": [
+3,
+0
+]
+}
+},
+"kobiemarketing": {
+"name": "Kobie Marketing",
+"runs": {
+"2026-12-23": [
+11,
+0
+]
+}
+},
+"moonpay": {
+"name": "MoonPay",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"netgear": {
+"name": "NETGEAR",
+"runs": {
+"2026-12-23": [
+26,
+0
+]
+}
+},
+"opengov": {
+"name": "OpenGov",
+"runs": {
+"2026-12-23": [
+22,
+0
+]
+}
+},
+"qlub": {
+"name": "qlub",
+"runs": {
+"2026-12-23": [
+5,
+0
+]
+}
+},
+"saturn": {
+"name": "Saturn Labs",
+"runs": {
+"2026-12-23": [
+4,
+0
+]
+}
+},
+"sauce": {
+"name": "Sauce Labs",
+"runs": {
+"2026-12-23": [
+2,
+0
+]
+}
+},
+"soulsideai": {
+"name": "Soulside AI",
+"runs": {
+"2026-12-23": [
+1,
+0
+]
+}
+},
+"span": {
+"name": "SPAN",
+"runs": {
+"2026-12-23": [
+9,
+0
+]
+}
+},
+"agencyfund": {
+"name": "The Agency Fund",
+"runs": {
+"2026-12-23": [
+3,
+0
+]
+}
+},
+"uptimeai": {
+"name": "UptimeAI",
+"runs": {
+"2026-12-23": [
+12,
+0
+]
+}
+},
+"veeam": {
+"name": "Veeam",
+"runs": {
+"2026-12-23": [
+2,
 0
 ]
 }
