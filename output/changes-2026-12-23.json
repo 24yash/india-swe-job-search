@@ -4,21 +4,21 @@
  "source_baseline": "2026-12-22",
  "shortlist": {
   "before": 704,
-  "now": 722
+  "now": 725
  },
  "leads": {
   "before": 562,
-  "now": 566
+  "now": 633
  },
- "added": 92,
- "added_never_seen_before": 85,
+ "added": 166,
+ "added_never_seen_before": 159,
  "added_seen_in_older_runs": 7,
  "moved_lead_to_shortlist": 21,
  "moved_shortlist_to_lead": 0,
  "left": {
   "closed: no longer on the company's board": 43,
   "closed on LinkedIn (checked)": 15,
-  "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 10,
+  "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 14,
   "still listed, now filtered out: 10+ yrs asked": 1
  },
  "sources_failing": [
@@ -112,7 +112,7 @@
   ],
   [
    "Curefit",
-   1
+   2
   ],
   [
    "GoKwik",
@@ -142,12 +142,6 @@
   ]
  ],
  "source_changes": [
-  {
-   "source": "LinkedIn search",
-   "before": 768,
-   "now": 745,
-   "delta": -23
-  },
   {
    "source": "Cisco",
    "before": 149,
@@ -563,6 +557,12 @@
    "delta": 1
   },
   {
+   "source": "Eudia",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
    "source": "F5",
    "before": 8,
    "now": 9,
@@ -572,6 +572,12 @@
    "source": "Ford Motor Company",
    "before": 0,
    "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Giant Eagle GCC",
+   "before": 2,
+   "now": 3,
    "delta": 1
   },
   {
@@ -605,8 +611,20 @@
    "delta": 1
   },
   {
+   "source": "Kodo",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
    "source": "Lowe's",
    "before": 0,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Makerble",
+   "before": null,
    "now": 1,
    "delta": 1
   },
@@ -665,6 +683,12 @@
    "delta": 1
   },
   {
+   "source": "Scopely",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
    "source": "Showpad",
    "before": null,
    "now": 1,
@@ -679,6 +703,18 @@
   {
    "source": "SupplyHouse",
    "before": 0,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Team Pumpkin",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Together AI",
+   "before": null,
    "now": 1,
    "delta": 1
   },
@@ -713,6 +749,24 @@
    "delta": 1
   },
   {
+   "source": "Vectra",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "hoichoi",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
+   "source": "Albert-Learning",
+   "before": null,
+   "now": 2,
+   "delta": 2
+  },
+  {
    "source": "Alpaca",
    "before": null,
    "now": 2,
@@ -725,15 +779,33 @@
    "delta": 2
   },
   {
+   "source": "BigBinary",
+   "before": null,
+   "now": 2,
+   "delta": 2
+  },
+  {
    "source": "BlackRock",
    "before": 1,
    "now": 3,
    "delta": 2
   },
   {
+   "source": "Luceats",
+   "before": null,
+   "now": 2,
+   "delta": 2
+  },
+  {
    "source": "Pearson",
    "before": 5,
    "now": 7,
+   "delta": 2
+  },
+  {
+   "source": "Prodigal",
+   "before": null,
+   "now": 2,
    "delta": 2
   },
   {
@@ -767,6 +839,18 @@
    "delta": 3
   },
   {
+   "source": "DISCO",
+   "before": null,
+   "now": 3,
+   "delta": 3
+  },
+  {
+   "source": "Fictiv",
+   "before": null,
+   "now": 3,
+   "delta": 3
+  },
+  {
    "source": "Snowflake",
    "before": 398,
    "now": 401,
@@ -791,15 +875,15 @@
    "delta": 4
   },
   {
-   "source": "LinkedIn company sweep",
-   "before": 241,
-   "now": 245,
-   "delta": 4
-  },
-  {
    "source": "Citi",
    "before": 44,
    "now": 49,
+   "delta": 5
+  },
+  {
+   "source": "Esyconnect",
+   "before": null,
+   "now": 5,
    "delta": 5
   },
   {
@@ -809,13 +893,31 @@
    "delta": 5
   },
   {
+   "source": "Hyde",
+   "before": null,
+   "now": 6,
+   "delta": 6
+  },
+  {
    "source": "Motive",
    "before": null,
    "now": 6,
    "delta": 6
   },
   {
+   "source": "Newsweek",
+   "before": null,
+   "now": 6,
+   "delta": 6
+  },
+  {
    "source": "Samsara",
+   "before": null,
+   "now": 6,
+   "delta": 6
+  },
+  {
+   "source": "Sutherland",
    "before": null,
    "now": 6,
    "delta": 6
@@ -869,6 +971,12 @@
    "delta": 10
   },
   {
+   "source": "Nebius",
+   "before": null,
+   "now": 10,
+   "delta": 10
+  },
+  {
    "source": "Certa",
    "before": null,
    "now": 12,
@@ -903,6 +1011,12 @@
    "before": null,
    "now": 27,
    "delta": 27
+  },
+  {
+   "source": "Sprinto ",
+   "before": null,
+   "now": 29,
+   "delta": 29
   },
   {
    "source": "JumpCloud",
@@ -959,6 +1073,18 @@
    "delta": 43
   },
   {
+   "source": "LinkedIn search",
+   "before": 768,
+   "now": 813,
+   "delta": 45
+  },
+  {
+   "source": "LinkedIn company sweep",
+   "before": 241,
+   "now": 289,
+   "delta": 48
+  },
+  {
    "source": "Megaport",
    "before": null,
    "now": 62,
@@ -993,6 +1119,12 @@
    "before": null,
    "now": 129,
    "delta": 129
+  },
+  {
+   "source": "Cognition Technologies",
+   "before": null,
+   "now": 185,
+   "delta": 185
   },
   {
    "source": "Harvey",
@@ -1306,9 +1438,27 @@
     "was": "shortlist"
    },
    {
+    "company": "Sprinto",
+    "title": "Full-Stack Engineer - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4503611032/",
+    "was": "lead"
+   },
+   {
+    "company": "Scopely",
+    "title": "Software Engineer (Backend) - WWE Champions",
+    "url": "https://www.linkedin.com/jobs/view/4504836237/",
+    "was": "lead"
+   },
+   {
     "company": "Avoca",
     "title": "Software Engineer (Product)",
     "url": "https://www.linkedin.com/jobs/view/4465916905/",
+    "was": "lead"
+   },
+   {
+    "company": "Cognition",
+    "title": "Partner Deployed Engineer - APAC",
+    "url": "https://www.linkedin.com/jobs/view/4498256575/",
     "was": "lead"
    },
    {
@@ -1333,6 +1483,12 @@
     "company": "PDI Technologies",
     "title": "Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4493793078/",
+    "was": "lead"
+   },
+   {
+    "company": "DISCO",
+    "title": "Software Engineer III - India",
+    "url": "https://www.linkedin.com/jobs/view/4504039437/",
     "was": "lead"
    }
   ],
@@ -1460,6 +1616,13 @@
    "score": 78
   },
   {
+   "company": "Employia",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502167998/",
+   "pay_conf": "Posted",
+   "score": 78
+  },
+  {
    "company": "Goldman Sachs",
    "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
    "url": "https://www.linkedin.com/jobs/view/4489557654/",
@@ -1579,6 +1742,13 @@
    "score": 65
   },
   {
+   "company": "Nxt9.com",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4502045315/",
+   "pay_conf": "Overlap",
+   "score": 64
+  },
+  {
    "company": "JPMorgan Chase & Co.",
    "title": "Software Engineer III - Fullstack, Insurance",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986",
@@ -1656,11 +1826,67 @@
    "score": 53
   },
   {
+   "company": "Curefit",
+   "title": "SDE 2",
+   "url": "https://www.linkedin.com/jobs/view/4492387876/",
+   "pay_conf": "Likely",
+   "score": 49
+  },
+  {
+   "company": "Academik AI",
+   "title": "AI Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504476332/",
+   "pay_conf": "Unverified",
+   "score": 52
+  },
+  {
+   "company": "Sprinto ",
+   "title": "Full-Stack Engineer - Remote",
+   "url": "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63",
+   "pay_conf": "Unverified",
+   "score": 50
+  },
+  {
+   "company": "Plex",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503108692/",
+   "pay_conf": "Unverified",
+   "score": 49
+  },
+  {
+   "company": "Oxydata Software Sdn Bhd",
+   "title": "AI Full Stack Developer – Remote",
+   "url": "https://www.linkedin.com/jobs/view/4501874328/",
+   "pay_conf": "Unverified",
+   "score": 48
+  },
+  {
+   "company": "Recrew AI",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504569504/",
+   "pay_conf": "Unverified",
+   "score": 48
+  },
+  {
    "company": "Amgen",
    "title": "Associate ML Engineer (Commercial)",
    "url": "https://careers.amgen.com/en/job/hyderabad/associate-ml-engineer-commercial/87/104916804032",
    "pay_conf": "Unverified",
    "score": 48
+  },
+  {
+   "company": "Classplus",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498720042/",
+   "pay_conf": "Unverified",
+   "score": 47
+  },
+  {
+   "company": "Recrew AI",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501312704/",
+   "pay_conf": "Unverified",
+   "score": 47
   },
   {
    "company": "Ivanti",
@@ -1684,11 +1910,32 @@
    "score": 46
   },
   {
+   "company": "Recrew AI",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504580002/",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
    "company": "Drivetrain",
    "title": "Frontend Engineer",
    "url": "https://jobs.lever.co/drivetrain/cd39cc4e-056e-444c-8c17-9f97e34ddbce",
    "pay_conf": "Unverified",
    "score": 46
+  },
+  {
+   "company": "Scopely",
+   "title": "Software Engineer (Backend) - WWE Champions",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5501988008?gh_jid=5501988008",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
+   "company": "FiduraAI",
+   "title": "Founding Engineer (SDE1 / SDE2)",
+   "url": "https://www.linkedin.com/jobs/view/4494316568/",
+   "pay_conf": "Unverified",
+   "score": 45
   },
   {
    "company": "Ivanti",
@@ -1712,6 +1959,13 @@
    "score": 45
   },
   {
+   "company": "Expertrons Delhi",
+   "title": "Software Engineer – Full Stack (Python / React)",
+   "url": "https://www.linkedin.com/jobs/view/4502366554/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
    "company": "The Magnum Ice Cream Company",
    "title": "Automation Developer",
    "url": "https://www.linkedin.com/jobs/view/4500728119/",
@@ -1719,11 +1973,67 @@
    "score": 44
   },
   {
+   "company": "JAGGAER",
+   "title": "Software Engineer - Elixir Developer",
+   "url": "https://www.linkedin.com/jobs/view/4502863815/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
+   "company": "High Scale",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4500391849/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
+   "company": "Digbi Health",
+   "title": "Product Engineer (AI-native)",
+   "url": "https://www.linkedin.com/jobs/view/4496664370/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
    "company": "Avoca",
    "title": "Software Engineer (Product)",
    "url": "https://jobs.ashbyhq.com/avoca/ec05c135-ab26-437a-8fe9-f7a5c4da08e5",
    "pay_conf": "Unverified",
    "score": 43
+  },
+  {
+   "company": "JioStar",
+   "title": "Software Development Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4496461171/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "iVoyant",
+   "title": "Software Engineer – Java & Spring Boot",
+   "url": "https://www.linkedin.com/jobs/view/4504421285/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "Arise TechGlobal",
+   "title": "Prompt Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503631934/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "Grapes Worldwide",
+   "title": "Agentic AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4500218926/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "Syneos Health",
+   "title": "Full Stack Engineer- Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4501314612/",
+   "pay_conf": "Unverified",
+   "score": 41
   },
   {
    "company": "Drivetrain",
@@ -1747,9 +2057,37 @@
    "score": 41
   },
   {
+   "company": "BigBinary",
+   "title": "React Native Engineer",
+   "url": "https://jobs.smartrecruiters.com/BigBinary/743999775465854-react-native-engineer",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "Invesco",
+   "title": "Adv. Engineer II, Digital Dist & Ent Eng",
+   "url": "https://www.linkedin.com/jobs/view/4500802682/",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "Sutherland",
+   "title": "Airflow Python Developer",
+   "url": "https://jobs.smartrecruiters.com/Sutherland/744000145952419-airflow-python-developer",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
    "company": "Truveta",
    "title": "Software Engineer II, Data Processing",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6304220004",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
+   "company": "Deep22 AI",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494969038/",
    "pay_conf": "Unverified",
    "score": 39
   },
@@ -1803,6 +2141,27 @@
    "score": 39
   },
   {
+   "company": "Albert-Learning",
+   "title": "Web Developer",
+   "url": "https://jobs.smartrecruiters.com/Albert-Learning/112642870-web-developer",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
+   "company": "Sprinto ",
+   "title": "Forward Deployment Engineer",
+   "url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
+   "company": "Devops Expert India",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503537587/",
+   "pay_conf": "Unverified",
+   "score": 38
+  },
+  {
    "company": "BJAK",
    "title": "Android Developer - AI Finance Agent",
    "url": "https://jobs.ashbyhq.com/bjakcareer/4dce95e8-aceb-4bd8-bf02-1d7f4f212ce6",
@@ -1845,6 +2204,20 @@
    "score": 38
   },
   {
+   "company": "Prodigal",
+   "title": "Applied AI Engineer",
+   "url": "https://job-boards.greenhouse.io/prodigal/jobs/5073194007",
+   "pay_conf": "Unverified",
+   "score": 38
+  },
+  {
+   "company": "Lyzr AI",
+   "title": "Core Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504457197/",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
    "company": "Rockwell Automation",
    "title": "MDM Engineer – Customer",
    "url": "https://www.linkedin.com/jobs/view/4504545385/",
@@ -1869,6 +2242,20 @@
    "company": "Ivanti",
    "title": "iOS Software Engineer",
    "url": "https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8231988003",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
+   "company": "BigBinary",
+   "title": "Ruby on Rails (RoR) Engineer - 100% Remote/Work From Home",
+   "url": "https://jobs.smartrecruiters.com/BigBinary/743999775465792-ruby-on-rails-ror-engineer-100-remote-work-from-home",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
+   "company": "Esyconnect",
+   "title": "Web Developer",
+   "url": "https://jobs.smartrecruiters.com/Esyconnect/744000068341505-web-developer",
    "pay_conf": "Unverified",
    "score": 37
   },
@@ -1901,6 +2288,20 @@
    "score": 36
   },
   {
+   "company": "Tipstat®",
+   "title": "Product Engineer, Agent Infrastructure (Ozyn)",
+   "url": "https://www.linkedin.com/jobs/view/4504870711/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
+   "company": "MyCareernet",
+   "title": "Backend Java_107420",
+   "url": "https://www.linkedin.com/jobs/view/4502510823/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
    "company": "Aria Networks",
    "title": "Software Engineering, Productivity",
    "url": "https://job-boards.greenhouse.io/arianetworksinc/jobs/4526857009",
@@ -1920,6 +2321,13 @@
    "url": "https://jobs.ashbyhq.com/plane/188f905e-3f6f-4569-9a32-d8ec48dfe656",
    "pay_conf": "Unverified",
    "score": 35
+  },
+  {
+   "company": "Tsenta (YC S26)",
+   "title": "Founding Product Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502943175/",
+   "pay_conf": "Unverified",
+   "score": 34
   },
   {
    "company": "JobSPhere",
@@ -1999,6 +2407,34 @@
    "score": 34
   },
   {
+   "company": "Roe & Trulla",
+   "title": "Founding Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503644755/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "Flyde Digital",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497129483/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "KAALO",
+   "title": "Full-stack Developer (Python | FastAPI | AI)",
+   "url": "https://www.linkedin.com/jobs/view/4503650975/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "Convatec",
+   "title": "Talkdesk Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495218137/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
    "company": "SupplyHouse",
    "title": "Frontend Engineer",
    "url": "https://boards.greenhouse.io/supplyhouse/jobs/6300638004?gh_jid=6300638004",
@@ -2020,6 +2456,55 @@
    "score": 33
   },
   {
+   "company": "Eudia",
+   "title": "Software Engineer",
+   "url": "https://job-boards.greenhouse.io/eudia/jobs/4020070009",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "30 Sundays",
+   "title": "Software Engineer- Applied AI",
+   "url": "https://www.linkedin.com/jobs/view/4503976794/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Brainwonders",
+   "title": "AI Application Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503076636/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Airawath",
+   "title": "Full-Stack Product Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498722906/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Coram AI",
+   "title": "Member of Technical Staff, Backend",
+   "url": "https://www.linkedin.com/jobs/view/4455772850/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Recrew AI",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504559867/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Eton Technologies",
+   "title": "Full Stack Platform Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4495026150/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
    "company": "PDI Technologies",
    "title": "Software Engineer II",
    "url": "https://jobs.lever.co/pditechnologies/5dc69df4-e224-4265-8372-5931e7e49de2",
@@ -2034,6 +2519,55 @@
    "score": 32
   },
   {
+   "company": "Newsweek",
+   "title": "AI Engineer",
+   "url": "https://job-boards.greenhouse.io/newsweek/jobs/4731802006",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Albert-Learning",
+   "title": "Full stack web developer",
+   "url": "https://jobs.smartrecruiters.com/Albert-Learning/743999822920145-full-stack-web-developer",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Recrew AI",
+   "title": "Founding Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504574321/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
+   "company": "Southwest Airlines India Global Innovation Center",
+   "title": "Software Engineer - NDC/Travel Track",
+   "url": "https://www.linkedin.com/jobs/view/4503679040/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
+   "company": "RekNomics",
+   "title": "Full-Stack Developer | Product Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4494872751/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
+   "company": "Trilegal",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505400025/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
+   "company": "Sage",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4483440666/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
    "company": "DHL",
    "title": "BI & Data Engineer (Frontend & Backend)",
    "url": "https://careers.dhl.com/africa/ar/job/DPDHGLOBALAV396910ARAFRICAEXTERNAL/BI-Data-Engineer-Frontend-Backend",
@@ -2044,6 +2578,34 @@
    "company": "DHL",
    "title": "Data Engineer & Analyst – Data Pipelines & Analytics (Backend)",
    "url": "https://careers.dhl.com/africa/ar/job/DPDHGLOBALAV398728ARAFRICAEXTERNAL/Data-Engineer-Analyst-Data-Pipelines-Analytics-Backend",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "Ritually",
+   "title": "Founding Applied AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501273574/",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "Nutrabay",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504449729/",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "Styli",
+   "title": "Engineer 2",
+   "url": "https://www.linkedin.com/jobs/view/4489722153/",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "Bottomline",
+   "title": "Forward-Deployed AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4482453929/",
    "pay_conf": "Unverified",
    "score": 30
   },
@@ -2076,11 +2638,123 @@
    "score": 30
   },
   {
+   "company": "Luceats",
+   "title": "Full Stack Developer",
+   "url": "https://jobs.smartrecruiters.com/Luceats/743999830181561-full-stack-developer",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
+   "company": "setlmint.com",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494299811/",
+   "pay_conf": "Unverified",
+   "score": 29
+  },
+  {
+   "company": "Makerble",
+   "title": "Ruby on Rails Developer",
+   "url": "https://jobs.smartrecruiters.com/Makerble/743999923945537-ruby-on-rails-developer",
+   "pay_conf": "Unverified",
+   "score": 29
+  },
+  {
+   "company": "Together AI",
+   "title": "AI Infrastructure System Engineer",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5180155007",
+   "pay_conf": "Unverified",
+   "score": 29
+  },
+  {
+   "company": "Kodo",
+   "title": "web developer",
+   "url": "https://jobs.smartrecruiters.com/KODO/743999677117049-web-developer",
+   "pay_conf": "Unverified",
+   "score": 29
+  },
+  {
+   "company": "Zippee",
+   "title": "Software Engineer- Golang",
+   "url": "https://www.linkedin.com/jobs/view/4486596315/",
+   "pay_conf": "Unverified",
+   "score": 28
+  },
+  {
+   "company": "Esyconnect",
+   "title": "AI/ML ENGINEER",
+   "url": "https://jobs.smartrecruiters.com/Esyconnect/744000068341560-ai-ml-engineer-",
+   "pay_conf": "Unverified",
+   "score": 28
+  },
+  {
+   "company": "Esyconnect",
+   "title": "SOFTWARE ENGINEER",
+   "url": "https://jobs.smartrecruiters.com/Esyconnect/744000068340575-software-engineer",
+   "pay_conf": "Unverified",
+   "score": 28
+  },
+  {
+   "company": "NodeShift",
+   "title": "Middle Frontend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4493795539/",
+   "pay_conf": "Unverified",
+   "score": 25
+  },
+  {
+   "company": "Esyconnect",
+   "title": "React js Developer",
+   "url": "https://jobs.smartrecruiters.com/Esyconnect/744000070195445-react-js-developer",
+   "pay_conf": "Unverified",
+   "score": 25
+  },
+  {
+   "company": "Team Pumpkin",
+   "title": "Full Stack Developer",
+   "url": "https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914-full-stack-developer",
+   "pay_conf": "Unverified",
+   "score": 25
+  },
+  {
+   "company": "Esyconnect",
+   "title": "UX/UI Developer",
+   "url": "https://jobs.smartrecruiters.com/Esyconnect/744000068342809-ux-ui-developer",
+   "pay_conf": "Unverified",
+   "score": 24
+  },
+  {
+   "company": "DISCO",
+   "title": "Software Engineer III - India",
+   "url": "https://www.csdisco.com/careers-listing?gh_jid=8994967002",
+   "pay_conf": "Unverified",
+   "score": 24
+  },
+  {
    "company": "Aria Networks",
    "title": "Software Engineering, Agentic AI",
    "url": "https://job-boards.greenhouse.io/arianetworksinc/jobs/4526810009",
    "pay_conf": "Unverified",
    "score": 19
+  },
+  {
+   "company": "L7 Informatics",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496923555/",
+   "pay_conf": "Unverified",
+   "score": 16
+  },
+  {
+   "company": "Sherweb",
+   "title": "Developer II, C2 Software (AI)",
+   "url": "https://www.linkedin.com/jobs/view/4483754675/",
+   "pay_conf": "Unverified",
+   "score": 15
+  },
+  {
+   "company": "Prodigal",
+   "title": "Forward Deployed Engineer - AI Agents",
+   "url": "https://job-boards.greenhouse.io/prodigal/jobs/5260510007",
+   "pay_conf": "Unverified",
+   "score": 15
   }
  ]
 }
