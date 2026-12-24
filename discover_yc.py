@@ -50,6 +50,11 @@ def startups(fetch, known):
         number += 1
 
 
+def minimum_years(job):
+    match = re.match(r"\d+", (job.get("minExperience") or "").strip())
+    return int(match[0]) if match else None
+
+
 def screen(slug, job):
     if job["type"] != "Full-time" or job["role"] != "eng" or not crawl.title_ok(job["title"]):
         return None
@@ -59,8 +64,8 @@ def screen(slug, job):
     if not crawl.in_india(loc) and not re.search(r"(?:^| / )(?:IN|Remote \(IN\))(?: / |$)", loc):
         return None
     experience = job.get("minExperience") or ""
-    years = re.match(r"\d+", experience)
-    if years and int(years[0]) > crawl.PROFILE["max_min_years"]:
+    years = minimum_years(job)
+    if years is not None and years > crawl.PROFILE["max_min_years"]:
         return None
     salary = job.get("salaryRange") or ""
     pay = "Unverified"

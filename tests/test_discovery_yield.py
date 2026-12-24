@@ -30,7 +30,10 @@ class DiscoveryYield(unittest.TestCase):
         with patch.object(c.SESSION, "get", return_value=Mock(json=lambda: {"jobs": jobs})) as fetch, \
                 patch.object(search, "wait_online"), patch.object(search.time, "sleep"):
             search.remote_openings(self.path, True)
-            self.assertEqual(fetch.call_count, 12)  # each query stops on its first repeated page
+            queries = [call.kwargs["params"]["q"] for call in fetch.call_args_list]
+            self.assertEqual(queries, [q for q in search.REMOTE_NORMAL + search.REMOTE_DEEP for _ in range(2)])
+            self.assertTrue({"junior developer", "associate software engineer"} <= set(search.REMOTE_NORMAL))
+            self.assertIn("Java", search.REMOTE_DEEP)
         return list(c.remote_jobs([], 30))
 
     def test_remote_description_pay_and_duplicates(self):

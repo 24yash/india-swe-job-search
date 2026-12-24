@@ -982,9 +982,18 @@ def on_own_board(board_titles, *names, title):
     return False
 
 
+def pending_yc_detail(job):
+    return job.meta.get("source") == "Y Combinator" and job.meta.get("detail") == "unread"
+
+
+def covers_india(job):
+    """An unchecked YC card cannot replace a verified listing from another feed."""
+    return not pending_yc_detail(job) and india_eligible(job)
+
+
 def board_titles_now(companies):
     """Titles each company currently lists on its own board, from the latest raw files."""
-    return {norm(c["name"]): {title_key(j.title) for j in load_raw(c["name"])[0] if india_eligible(j)}
+    return {norm(c["name"]): {title_key(j.title) for j in load_raw(c["name"])[0] if covers_india(j)}
             for c in companies if c["ats"] != "linkedin"}
 
 
@@ -1149,7 +1158,7 @@ def _raw_figures(text):
     out = []
     for m in list(EXP_RE.finditer(text)) + list(EXP_LABEL_RE.finditer(text)):
         lo = int(m.group(1))
-        if lo <= 15:
+        if lo <= 15 and not re.match(r"\s+vintage\b", text[m.end():], re.I):
             out.append((m.start(), lo, text[max(0, m.start() - 20): m.end() + 40].replace("\n", " ").strip()))
     return sorted(out)
 
@@ -1569,6 +1578,8 @@ def score_parts(stack, level, pay_frac, quality, fresh):
 def evaluate(job, company, max_age):
     if "<" in job.company or len(job.company) > 120:
         return None, "malformed company name (parser)"
+    if pending_yc_detail(job):
+        return None, "YC description and posting date not verified"
     family = title_family(reviewed_title(job.company, job.title, job.location, job.url))
     if family is None:
         return None, "title/level"
@@ -1601,6 +1612,12 @@ def evaluate(job, company, max_age):
     if reviewed.get("years") is not None:
         years = asked = reviewed["years"]
         snippet = reviewed.get("evidence", snippet)
+    minimum = job.meta.get("min_years")
+    if minimum is not None:
+        if years is None or years < minimum:
+            years = minimum
+        if asked is None or asked < minimum:
+            asked, snippet = minimum, f"Minimum experience: {minimum}+ years"
     if years is not None and years > PROFILE["max_min_years"]:
         return None, f"{years}+ yrs asked"
     if stretch_title(job.title) and re.search(PROFILE["title"].get("exclude_level", r"(?!)"), re.sub(r"\s+", " ", job.title.lower())) \
@@ -1728,7 +1745,12 @@ def fill_unread(fresh, old):
                 or (by_id.get(i) if i and ids[i] == 1 else None))
     def restore(j):  # the earlier read may have been carried: drop its stale liveness label, this read listed it
         p = prev(j)
-        return dataclasses.replace(p, meta={k: v for k, v in p.meta.items() if k != "liveness"}) if p else j
+        if not p:
+            return j
+        meta = {k: v for k, v in p.meta.items() if k != "liveness"}
+        if "min_years" in j.meta:
+            meta["min_years"] = max(j.meta["min_years"], meta.get("min_years", 0))
+        return dataclasses.replace(p, meta=meta)
     return [restore(j) if j.meta.get("detail") == "unread" else j for j in fresh]
 
 
@@ -1975,7 +1997,7 @@ def board_returns_postings(name):
     """Only a successful board with India coverage can replace a LinkedIn company search."""
     jobs, meta = load_raw(name)
     note = (meta or {}).get("note", "")
-    return (not note or note.startswith("DetailsUnread")) and any(india_eligible(j) for j in jobs)
+    return (not note or note.startswith("DetailsUnread")) and any(covers_india(j) for j in jobs)
 
 
 def discovery_searches(known, state, max_age, slots):
@@ -2100,7 +2122,7 @@ def reviewed_title(company, title, location, url):
     """Only waive the campus shorthand for an individually checked professional opening."""
     suffix = " (Early Careers)"
     if title.endswith(suffix):
-        review = REVIEW_PAY.get("listings", {}).get(url, {})
+        review = REVIEW_PAY.get("listings", {}).get(url, PUBLIC_PAY.get("listings", {}).get(url, {}))
         if (review.get("professional_entry") and review.get("company") == company
                 and review.get("title") == title and review.get("location") == location
                 and pay_checks.current(review.get("checked"), TODAY, 30)):
@@ -2108,14 +2130,21 @@ def reviewed_title(company, title, location, url):
     return title
 
 
+def manual_records():
+    records = {}
+    for path in (ROOT / "manual-openings.json", OUT / "manual-openings.json"):
+        if path.is_file():
+            for row in json.loads(path.read_text()):
+                if row.get("url"):
+                    records[row["url"]] = row
+    return records.values()
+
+
 def manual_jobs(loaded, max_age):
-    """Private, short-lived Wellfound reviews. Prefer live feeds for the same employer and role."""
-    path = OUT / "manual-openings.json"
-    if not path.is_file():
-        return
+    """Short-lived Wellfound reviews. Prefer live feeds for the same employer and role."""
     existing = {(pay_checks.key(j.company), title_key(j.title)) for _, jobs, _ in loaded
-                for j in jobs if india_eligible(j)}
-    for r in json.loads(path.read_text()):
+                for j in jobs if covers_india(j)}
+    for r in manual_records():
         checked = r.get("checked")
         age = r.get("age_at_check")
         if (not pay_checks.current(checked, TODAY, 13) or type(age) is not int or age < 0
@@ -2151,7 +2180,7 @@ def remote_jobs(loaded, max_age):
     if data["date"] != TODAY:
         return
     existing = {(norm(j.company), title_key(j.title)) for _, jobs, _ in loaded
-                for j in jobs if india_eligible(j)}
+                for j in jobs if covers_india(j)}
     for r in data["jobs"]:
         if (not r.get("text", "").strip() or not days_ago(max_age) <= r["posted"] <= TODAY < r["expires"]
                 or not r["url"].startswith("https://") or not r["source"].startswith("https://himalayas.app/")

@@ -37,6 +37,19 @@
       "source": "https://www.glassdoor.co.in/Salary/JioHotstar-SDE-2-Salaries-E10477725_DAO.htm?filter.jobTitleExact=SDE-2",
       "other": "https://leetcode.com/discuss/post/7529982/jiohotstar-software-development-engineer-6uz4/"
     },
+    "https://himalayas.app/companies/frank-darling/jobs/software-engineer-business-systems-integrations-7088943742?utm_source=api": {
+      "company": "Frank Darling",
+      "title": "Software Engineer, Business Systems & Integrations",
+      "location": "India (Remote)",
+      "checked": "2026-12-23",
+      "kind": "posted",
+      "low": 24000,
+      "high": 24000,
+      "currency": "USD",
+      "note": "India remote compensation of USD 2,000/month × 12",
+      "source": "https://himalayas.app/companies/frank-darling/jobs/software-engineer-business-systems-integrations-7088943742?utm_source=api",
+      "other": "https://in.linkedin.com/jobs/view/software-engineer-business-systems-integrations-remote-at-frank-darling-we-re-hiring%21-4444653160"
+    },
     "https://job-boards.greenhouse.io/deliveroo/jobs/8456045": {
       "company": "Deliveroo",
       "title": "Software Engineer- (Market Accelerator)",
@@ -61,6 +74,18 @@
       "note": "LinkedIn annual base range for this job ID",
       "source": "https://in.linkedin.com/jobs/view/founding-product-engineer-at-tsenta-yc-s26-4502943175"
     },
+    "https://himalayas.app/companies/canonical/jobs/software-engineer-python-container-images?utm_source=api": {
+      "company": "Canonical",
+      "title": "Software Engineer - Python - Container Images",
+      "location": "India (Remote)",
+      "checked": "2026-12-23",
+      "kind": "benchmark",
+      "low": 3307110,
+      "high": 3307110,
+      "currency": "INR",
+      "note": "India Associate average total compensation, lowest reported engineering level. Posting does not state level.",
+      "source": "https://www.levels.fyi/companies/canonical/salaries/software-engineer/locations/india?country=113"
+    },
     "https://boards.greenhouse.io/supplyhouse/jobs/6300638004?gh_jid=6300638004": {
       "company": "SupplyHouse",
       "title": "Frontend Engineer",
@@ -73,6 +98,18 @@
       "note": "India remote starting base of USD 23,313–29,142/year",
       "source": "https://boards.greenhouse.io/supplyhouse/jobs/6300638004?gh_jid=6300638004"
     },
+    "https://himalayas.app/companies/mrsool/jobs/software-development-engineer-ii-react-native?utm_source=api": {
+      "company": "Mrsool",
+      "title": "Software Development Engineer - II (React Native)",
+      "location": "India (Remote)",
+      "checked": "2026-12-23",
+      "kind": "benchmark",
+      "low": 2610000,
+      "high": 2810000,
+      "currency": "INR",
+      "note": "India SDE II estimated total pay, six submissions. Confirm remote package.",
+      "source": "https://www.glassdoor.co.in/Salary/MRSOOL-Software-Development-Engineer-SDE-II-Salaries-E2574567_DAO.htm?filter.jobTitleExact=Software+Development+Engineer+%28SDE%29+II"
+    },
     "https://www.linkedin.com/jobs/view/4503976794/": {
       "company": "30 Sundays",
       "title": "Software Engineer- Applied AI",
@@ -84,6 +121,57 @@
       "currency": "INR",
       "note": "Same Gurugram Applied AI title and team description, different LinkedIn posting ID. Confirm range.",
       "source": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-applied-ai-at-30-sundays-4501707068"
+    },
+    "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api": {
+      "company": "Outsourced Pro Global",
+      "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+      "location": "India (Remote)",
+      "checked": "2026-12-23",
+      "kind": "posted",
+      "low": 1800000,
+      "high": 2400000,
+      "currency": "INR",
+      "note": "Full time. ₹150,000–200,000 monthly service fee × 12. Confirm payroll status and minimum.",
+      "source": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api",
+      "other": "https://in.linkedin.com/jobs/view/full-stack-ai-engineer-react-%2B-nestjs-india-at-outsourced-pro-global-4500944019"
+    },
+    "https://job-boards.greenhouse.io/superapp/jobs/8859685002": {
+      "company": "SuperApp",
+      "title": "Software Engineer, Backend (Early Careers)",
+      "location": "Bengaluru, India",
+      "checked": "2026-12-23",
+      "kind": "benchmark",
+      "low": 2800000,
+      "high": 3080000,
+      "currency": "INR",
+      "note": "Matching Bengaluru title and level on Wellfound. Confirm with SuperApp. ",
+      "source": "https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers",
+      "professional_entry": true
+    },
+    "https://job-boards.greenhouse.io/superapp/jobs/8829724002": {
+      "company": "SuperApp",
+      "title": "Software Engineer, Backend Core Services (Mid Level)",
+      "location": "Bengaluru, India",
+      "checked": "2026-12-23",
+      "kind": "benchmark",
+      "low": 2800000,
+      "high": 3080000,
+      "currency": "INR",
+      "note": "Matching Bengaluru title and level on Wellfound. Confirm with SuperApp. ",
+      "source": "https://wellfound.com/jobs/5376608-software-engineer-backend-core-services-mid-level",
+      "professional_entry": false
+    },
+    "https://jobs.ashbyhq.com/pravah/1e002f56-0b3c-4908-9bee-fb94215bfead": {
+      "company": "Pravāh",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "checked": "2026-12-23",
+      "kind": "posted",
+      "low": 20000,
+      "high": 30000,
+      "currency": "USD",
+      "note": "Ashby estimated annual India base USD 20,000–30,000, excluding equity.",
+      "source": "https://jobs.ashbyhq.com/pravah/1e002f56-0b3c-4908-9bee-fb94215bfead"
     }
   },
   "usd_inr": {
