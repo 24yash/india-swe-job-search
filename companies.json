@@ -3734,13 +3734,13 @@
   },
   {
    "name": "Ocrolus",
-   "ats": "greenhouse",
-   "slug": "ocrolusinc",
+   "ats": "ashby",
+   "slug": "ocrolus",
    "type": "moreThanFAANGM (product companies list)",
    "quality": 10,
    "pay": "unclear",
    "pay_note": "not yet checked",
-   "found_by": "find_careers.py"
+   "found_by": "Ashby India postings (24 Dec 2026)"
   },
   {
    "name": "Blueshift",
@@ -10802,6 +10802,262 @@
    "pay_note": "Verify compensation",
    "quality": 8,
    "type": "Product"
+  },
+  {
+   "name": "Aktoria Robotics",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "aktoria-robotics",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "AnswerThis",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "answerthis",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Brady Corporation",
+   "ats": "smartrecruiters",
+   "slug": "bradycorporation3",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Brainwonders",
+   "ats": "smartrecruiters",
+   "slug": "brainwonders",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Cekura",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "cekura-ai",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Ciroos",
+   "ats": "ashby",
+   "slug": "ciroos",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Demandbase",
+   "ats": "ashby",
+   "slug": "demandbase",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Infer",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "infer",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Lighthouz AI",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "lighthouz-ai",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Litmus",
+   "ats": "ashby",
+   "slug": "litmus",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Lyric",
+   "ats": "ashby",
+   "slug": "lyric",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Netspend",
+   "ats": "ashby",
+   "slug": "Netspend-Careers-Page",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "NICE",
+   "ats": "greenhouse",
+   "slug": "nice",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Openbenchmarks",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "openbenchmarks",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Optifye.ai",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "optifye-ai",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Plotline",
+   "ats": "ashby",
+   "slug": "plotlineso",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Portcast",
+   "ats": "lever",
+   "slug": "portcast",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Poshmark",
+   "ats": "ashby",
+   "slug": "poshmark",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Renesas Electronics",
+   "ats": "smartrecruiters",
+   "slug": "RenesasElectronics",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "RocketSDR",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "rocketsdr",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "ShyftLabs",
+   "ats": "lever",
+   "slug": "shyftlabs",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "Smarsh",
+   "ats": "lever",
+   "slug": "smarsh",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product"
+  },
+  {
+   "name": "SmartStream",
+   "ats": "portal",
+   "slug": "smartstream",
+   "pay": "unclear",
+   "pay_note": "Verify compensation",
+   "quality": 8,
+   "type": "Product",
+   "portal": "workable"
+  },
+  {
+   "name": "Speedy Labs",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "speedy-labs",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Strac",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "strac",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "SuperKalam",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "superkalam",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
+  },
+  {
+   "name": "Synthio Labs",
+   "ats": "portal",
+   "portal": "ycjobs",
+   "slug": "synthio-labs",
+   "pay": "unclear",
+   "type": "YC startup",
+   "quality": 9,
+   "pay_note": "Verify compensation"
   }
  ]
 }

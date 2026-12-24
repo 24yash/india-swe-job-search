@@ -112,6 +112,62 @@
    "checked": "2026-12-23",
    "drop": "market research survey programming outside the software development track",
    "evidence": "Three+ years of experience in Market Research Survey Programming"
+  },
+  {
+   "company": "RocketSDR",
+   "title": "Founding Engineer (Golang/ReactJS)",
+   "url": "https://www.ycombinator.com/companies/rocketsdr/jobs/e06Hr8U-founding-engineer-golang-reactjs",
+   "checked": "2026-12-24",
+   "evidence": "core product team at Snazzy",
+   "drop": "employer named in the description differs from the board, verify before including"
+  },
+  {
+   "company": "SuperKalam",
+   "title": "Mobile Engineer (React Native + Fullstack)",
+   "url": "https://www.ycombinator.com/companies/superkalam/jobs/2gkQmXq-mobile-engineer-react-native-fullstack",
+   "checked": "2026-12-24",
+   "evidence": "Has worked in product based startup for 2+ years (including internship)",
+   "years": 2
+  },
+  {
+   "company": "Ergomed",
+   "title": "Sage X3 developer/Reporting",
+   "url": "https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting?utm_source=api",
+   "checked": "2026-12-24",
+   "evidence": "financial, management and operational reporting within Sage X3",
+   "drop": "finance reporting and ERP configuration"
+  },
+  {
+   "company": "Ergomed",
+   "title": "Pigment Developer",
+   "url": "https://himalayas.app/companies/ergomedplc/jobs/pigment-developer-5264606386?utm_source=api",
+   "checked": "2026-12-24",
+   "evidence": "financial, management and operational reporting within Pigment",
+   "drop": "finance reporting and dashboard configuration"
+  },
+  {
+   "company": "Holistic AI",
+   "title": "Forward Deployed Engineer – Bangalore, India",
+   "url": "https://himalayas.app/companies/holistic-ai/jobs/forward-deployed-engineer-bangalore-india-7884264484?utm_source=api",
+   "checked": "2026-12-24",
+   "evidence": "technical configuration and implementation of Holistic AI for customer pilots",
+   "drop": "customer implementation and configuration, outside product development"
+  },
+  {
+   "company": "Saks OFF 5TH",
+   "title": "Engineer BI",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/engineer-bi-4619996130?utm_source=api",
+   "checked": "2026-12-24",
+   "evidence": "3+ years of experience as a Business Intelligence Engineer",
+   "drop": "business intelligence and data warehousing"
+  },
+  {
+   "company": "SmartStream",
+   "title": "SMSTR40-VulnOps Engineer",
+   "url": "https://apply.workable.com/j/187387A386",
+   "checked": "2026-12-24",
+   "evidence": "4+ years in VulnOps",
+   "drop": "vulnerability operations, outside software development"
   }
  ]
 }

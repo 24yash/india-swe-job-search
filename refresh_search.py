@@ -143,6 +143,10 @@ def portfolio(folder, deep):
     return found
 
 
+REMOTE_NORMAL = ("software engineer", "backend", "junior developer", "associate software engineer")
+REMOTE_DEEP = ("platform", "full stack", "developer", "founding engineer", "SDE", "Java", "product engineer")
+
+
 def remote_openings(folder, deep):
     """Keep the source and original apply link. Descriptions stay in the private scoring cache."""
     output = c.OUT / "remote-india.csv"
@@ -157,7 +161,7 @@ def remote_openings(folder, deep):
         save(candidates, {"date": c.TODAY, "jobs": list(rows.values())})
         c.write_atomic(output, c.csv_text(columns, [{k: r[k] for k in columns} for r in rows.values()]))
 
-    queries = ["software engineer", "backend"] + (["platform", "full stack", "developer", "founding engineer"] if deep else [])
+    queries = REMOTE_NORMAL + (REMOTE_DEEP if deep else ())
     tracked = bank()
     for query in queries:
         previous = None
@@ -314,13 +318,47 @@ def probe(slug, platform, paused):
         return None
 
 
+def register_yc_boards():
+    """Promote screened YC companies only after reading their actual role pages."""
+    from portals import ycjobs
+    registry = c.OUT / "verified-boards.json"
+    verified = read(registry, {})
+    sources = c.company_sources()
+    taken = {c.norm(s["name"]) for s in sources}
+    slugs = {s["slug"] for s in sources if s.get("portal") == "ycjobs"}
+    for slug, entry in read(c.OUT / "yc-discovery.json", {}).items():
+        name = entry["company"]
+        if (entry["checked"] != c.TODAY or slug in slugs or not eligible(name)
+                or c.norm(name) in taken or c.raw_path(name).exists()
+                or not any(ycjobs.eligible(slug, j) for j in entry["jobs"])):
+            continue
+        spec = dict(name=name, ats="portal", portal="ycjobs", slug=slug, type="YC startup",
+                    quality=9, pay="unclear", pay_note="Verify compensation")
+        try:
+            jobs = list(ycjobs.fetch(spec, c))
+        except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+            print(f"YC board incomplete • {name} • {type(exc).__name__}", flush=True)
+            if getattr(getattr(exc, "response", None), "status_code", None) in (403, 429):
+                break
+            continue
+        if any(c.india_eligible(j) and j.text for j in jobs):
+            verified[name] = spec
+            save(registry, verified)
+            c.save_board(name, jobs, None)
+            taken.add(c.norm(name))
+            print(f"Verified YC board • {name} • {len(jobs)} postings", flush=True)
+
+
 def discover(folder, deep):
     yc_scan(folder, deep)
+    register_yc_boards()
     links = portfolio(folder, deep)
     portfolio_names = list(links)
     remote_openings(folder, deep)
     remote_names = [row["company"] for row in csv_rows(c.OUT / "remote-india.csv")]
-    for name in remote_names:
+    reviewed_names = list(dict.fromkeys(row["company"] for row in c.manual_records()
+                                        if eligible(row.get("company"))))
+    for name in remote_names + reviewed_names:
         links.setdefault(name, set())
     sources = [x for x in c.company_sources() if x["ats"] != "linkedin"]
     known = bank()
@@ -340,6 +378,7 @@ def discover(folder, deep):
     save(folder / "extra-searches.json", {
         "portfolio": portfolio_names,
         "remote": remote_names,
+        "reviewed": reviewed_names,
         "startup": startup,
         "fallback": list(read(c.OUT / "board-health.json", {})),
     })

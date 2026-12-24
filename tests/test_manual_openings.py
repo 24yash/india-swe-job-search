@@ -14,7 +14,7 @@ class ManualOpenings(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
-        for key, value in (("OUT", Path(d.name)), ("TODAY", "2026-12-23"), ("PAY_CHECKS", {})):
+        for key, value in (("ROOT", Path(d.name) / "public"), ("OUT", Path(d.name)), ("TODAY", "2026-12-23"), ("PAY_CHECKS", {})):
             setting = patch.object(c, key, value)
             setting.start()
             self.addCleanup(setting.stop)
@@ -27,6 +27,16 @@ class ManualOpenings(unittest.TestCase):
     def read(self, *rows, loaded=()):
         (c.OUT / "manual-openings.json").write_text(json.dumps(rows))
         return list(c.manual_jobs(loaded, 30))
+
+    def test_reviewed_seed_and_local_updates_share_one_listing(self):
+        c.ROOT.mkdir()
+        (c.ROOT / "manual-openings.json").write_text(json.dumps([self.row]))
+        job, = c.manual_jobs([], 30)
+        self.assertIn("22", job.pay_posted)
+        updated, = self.read(dict(self.row, low_lpa=24))
+        self.assertIn("24", updated.pay_posted)
+        with patch.object(c, "TODAY", "2027-01-07"):
+            self.assertFalse(list(c.manual_jobs([], 30)))
 
     def test_manual_pay_and_ordinary_filters(self):
         job, = self.read(self.row)
@@ -56,6 +66,8 @@ class ManualOpenings(unittest.TestCase):
         entry = dict(company="Acme", title=title, location="India", checked=c.TODAY, professional_entry=True)
         job = c.Job("Acme", title, "India", url, None, "1–2 years of professional backend software experience.")
         self.assertFalse(c.title_ok(title))
+        with patch.object(c, "PUBLIC_PAY", {"listings": {url: entry}}):
+            self.assertEqual(c.reviewed_title("Acme", title, "India", url), "Software Engineer")
         with patch.object(c, "REVIEW_PAY", {"listings": {url: entry}}):
             self.assertTrue(c.evaluate(job, self.company, 30)[0])
             self.assertEqual(c.reviewed_title("Other", title, "India", url), title)

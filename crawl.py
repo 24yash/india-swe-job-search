@@ -1149,7 +1149,7 @@ def _raw_figures(text):
     out = []
     for m in list(EXP_RE.finditer(text)) + list(EXP_LABEL_RE.finditer(text)):
         lo = int(m.group(1))
-        if lo <= 15:
+        if lo <= 15 and not re.match(r"\s+vintage\b", text[m.end():], re.I):
             out.append((m.start(), lo, text[max(0, m.start() - 20): m.end() + 40].replace("\n", " ").strip()))
     return sorted(out)
 
@@ -2100,7 +2100,7 @@ def reviewed_title(company, title, location, url):
     """Only waive the campus shorthand for an individually checked professional opening."""
     suffix = " (Early Careers)"
     if title.endswith(suffix):
-        review = REVIEW_PAY.get("listings", {}).get(url, {})
+        review = REVIEW_PAY.get("listings", {}).get(url, PUBLIC_PAY.get("listings", {}).get(url, {}))
         if (review.get("professional_entry") and review.get("company") == company
                 and review.get("title") == title and review.get("location") == location
                 and pay_checks.current(review.get("checked"), TODAY, 30)):
@@ -2108,14 +2108,21 @@ def reviewed_title(company, title, location, url):
     return title
 
 
+def manual_records():
+    records = {}
+    for path in (ROOT / "manual-openings.json", OUT / "manual-openings.json"):
+        if path.is_file():
+            for row in json.loads(path.read_text()):
+                if row.get("url"):
+                    records[row["url"]] = row
+    return records.values()
+
+
 def manual_jobs(loaded, max_age):
-    """Private, short-lived Wellfound reviews. Prefer live feeds for the same employer and role."""
-    path = OUT / "manual-openings.json"
-    if not path.is_file():
-        return
+    """Short-lived Wellfound reviews. Prefer live feeds for the same employer and role."""
     existing = {(pay_checks.key(j.company), title_key(j.title)) for _, jobs, _ in loaded
                 for j in jobs if india_eligible(j)}
-    for r in json.loads(path.read_text()):
+    for r in manual_records():
         checked = r.get("checked")
         age = r.get("age_at_check")
         if (not pay_checks.current(checked, TODAY, 13) or type(age) is not int or age < 0
