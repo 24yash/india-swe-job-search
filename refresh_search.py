@@ -334,8 +334,11 @@ def register_yc_boards():
             continue
         spec = dict(name=name, ats="portal", portal="ycjobs", slug=slug, type="YC startup",
                     quality=9, pay="unclear", pay_note="Verify compensation")
+        jobs, unread = [], ""
         try:
-            jobs = list(ycjobs.fetch(spec, c))
+            jobs.extend(ycjobs.fetch(spec, c))
+        except c.DetailsUnread as exc:
+            unread = f"DetailsUnread: {exc}"
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             print(f"YC board incomplete • {name} • {type(exc).__name__}", flush=True)
             if getattr(getattr(exc, "response", None), "status_code", None) in (403, 429):
@@ -344,7 +347,7 @@ def register_yc_boards():
         if any(c.india_eligible(j) and j.text for j in jobs):
             verified[name] = spec
             save(registry, verified)
-            c.save_board(name, jobs, None)
+            c.save_board(name, jobs, None, unread)
             taken.add(c.norm(name))
             print(f"Verified YC board • {name} • {len(jobs)} postings", flush=True)
 
