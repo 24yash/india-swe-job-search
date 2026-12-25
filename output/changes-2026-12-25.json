@@ -4,19 +4,20 @@
  "source_baseline": "2026-12-24",
  "shortlist": {
   "before": 765,
-  "now": 757
+  "now": 752
  },
  "leads": {
   "before": 799,
-  "now": 676
+  "now": 695
  },
- "added": 44,
- "added_never_seen_before": 27,
- "added_seen_in_older_runs": 17,
+ "added": 75,
+ "added_never_seen_before": 59,
+ "added_seen_in_older_runs": 16,
  "moved_lead_to_shortlist": 1,
  "moved_shortlist_to_lead": 0,
  "left": {
-  "closed: no longer on the company's board": 175
+  "closed: no longer on the company's board": 175,
+  "closed on LinkedIn (checked)": 17
  },
  "sources_failing": [
   "BukuWarung",
@@ -164,7 +165,19 @@
  ],
  "companies_stopped_hiring": [
   [
+   "7-Eleven Global Solution Center – India",
+   2
+  ],
+  [
+   "Parspec",
+   1
+  ],
+  [
    "SupplyHouse",
+   1
+  ],
+  [
+   "Yubi Markets",
    1
   ]
  ],
@@ -198,6 +211,12 @@
    "before": 79,
    "now": 66,
    "delta": -13
+  },
+  {
+   "source": "LinkedIn company sweep",
+   "before": 289,
+   "now": 277,
+   "delta": -12
   },
   {
    "source": "Amazon",
@@ -1182,6 +1201,12 @@
    "before": 317,
    "now": 329,
    "delta": 12
+  },
+  {
+   "source": "LinkedIn search",
+   "before": 813,
+   "now": 826,
+   "delta": 13
   },
   {
    "source": "Cisco",
@@ -2248,6 +2273,110 @@
     "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sap-workflow-developer?utm_source=api",
     "was": "lead"
    }
+  ],
+  "closed on LinkedIn (checked)": [
+   {
+    "company": "Yubi Markets",
+    "title": "Software Engineer (Ai native/ Product based/ Fintech)",
+    "url": "https://www.linkedin.com/jobs/view/4494900295/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Parspec",
+    "title": "Software Engineer - 1 (Backend)",
+    "url": "https://www.linkedin.com/jobs/view/4491702018/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Mastercard",
+    "title": "Software Engineer II - Java Full stack and AI (with Python)",
+    "url": "https://www.linkedin.com/jobs/view/4480686197/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Oracle",
+    "title": "Core Java Developer",
+    "url": "https://www.linkedin.com/jobs/view/4482550057/",
+    "was": "shortlist"
+   },
+   {
+    "company": "super.money",
+    "title": "super.money - React Native Developer - Mobile Development",
+    "url": "https://www.linkedin.com/jobs/view/4499213285/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Curefit",
+    "title": "SDE 2",
+    "url": "https://www.linkedin.com/jobs/view/4492387876/",
+    "was": "shortlist"
+   },
+   {
+    "company": "7-Eleven Global Solution Center – India",
+    "title": "Software Engineer II -Fullstack",
+    "url": "https://www.linkedin.com/jobs/view/4496118360/",
+    "was": "shortlist"
+   },
+   {
+    "company": "7-Eleven Global Solution Center – India",
+    "title": "Software Engineer II - Fullstack",
+    "url": "https://www.linkedin.com/jobs/view/4493481860/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Plex",
+    "title": "AI Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503108692/",
+    "was": "lead"
+   },
+   {
+    "company": "Flexera",
+    "title": "AI-Augmented Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4483881228/",
+    "was": "lead"
+   },
+   {
+    "company": "Arise TechGlobal",
+    "title": "Product Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4500946608/",
+    "was": "lead"
+   },
+   {
+    "company": "Transak C-Corp",
+    "title": "Software Engineer, Backend: Multiple Levels (SDE 1 – EM)",
+    "url": "https://www.linkedin.com/jobs/view/4490667012/",
+    "was": "lead"
+   },
+   {
+    "company": "Recrew AI",
+    "title": "AI Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495290489/",
+    "was": "lead"
+   },
+   {
+    "company": "Foxit",
+    "title": "Software Development Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4471418874/",
+    "was": "lead"
+   },
+   {
+    "company": "KAALO",
+    "title": "Full-stack Developer (Python | FastAPI | AI)",
+    "url": "https://www.linkedin.com/jobs/view/4503650975/",
+    "was": "lead"
+   },
+   {
+    "company": "Light & Wonder",
+    "title": "Back-End Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4480993617/",
+    "was": "lead"
+   },
+   {
+    "company": "Bellatrix Aerospace",
+    "title": "GNC Engineer – Control and Estimation",
+    "url": "https://www.linkedin.com/jobs/view/4494145528/",
+    "was": "lead"
+   }
   ]
  },
  "added_roles": [
@@ -2271,6 +2400,13 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654",
    "pay_conf": "Strong evidence",
    "score": 77
+  },
+  {
+   "company": "JPMorgan Chase & Co.",
+   "title": "Software Engineer II - Java Spring Boot + React + AWS",
+   "url": "https://www.linkedin.com/jobs/view/4506173019/",
+   "pay_conf": "Strong evidence",
+   "score": 75
   },
   {
    "company": "Citi",
@@ -2357,6 +2493,13 @@
    "score": 61
   },
   {
+   "company": "JPMorgan Chase & Co.",
+   "title": "Software Engineer III - Java Fullstack with Cloud, Insurance",
+   "url": "https://www.linkedin.com/jobs/view/4505929425/",
+   "pay_conf": "Strong evidence",
+   "score": 60
+  },
+  {
    "company": "Tesco",
    "title": "Software development Engineer II",
    "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Software-development-Engineer-II/205276",
@@ -2427,11 +2570,67 @@
    "score": 37
   },
   {
+   "company": "UBS",
+   "title": "Software Engineer – API Design & Governance Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4504673589/",
+   "pay_conf": "Strong evidence",
+   "score": 36
+  },
+  {
+   "company": "Ebitaus",
+   "title": "Software Engineer (Java Developer)",
+   "url": "https://www.linkedin.com/jobs/view/4504685413/",
+   "pay_conf": "Unverified",
+   "score": 50
+  },
+  {
+   "company": "Whipl",
+   "title": "Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505209982/",
+   "pay_conf": "Unverified",
+   "score": 50
+  },
+  {
    "company": "Ixigo",
    "title": "Growth Engineer (Full stack)",
    "url": "https://jobs.smartrecruiters.com/ixigo/744000168853789-growth-engineer-full-stack-",
    "pay_conf": "Unverified",
    "score": 49
+  },
+  {
+   "company": "Whipl",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503671629/",
+   "pay_conf": "Unverified",
+   "score": 49
+  },
+  {
+   "company": "Recrew AI",
+   "title": "Frontend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506166620/",
+   "pay_conf": "Unverified",
+   "score": 48
+  },
+  {
+   "company": "21K School",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504995371/",
+   "pay_conf": "Unverified",
+   "score": 48
+  },
+  {
+   "company": "Mindset Consulting, LLC",
+   "title": "Junior SAP BTP Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4494398672/",
+   "pay_conf": "Unverified",
+   "score": 48
+  },
+  {
+   "company": "Bohronix Technologies Private Limited",
+   "title": "Java Developer (Remote) 0 to 3 Years Experience",
+   "url": "https://www.linkedin.com/jobs/view/4504230832/",
+   "pay_conf": "Unverified",
+   "score": 47
   },
   {
    "company": "DHL",
@@ -2441,11 +2640,74 @@
    "score": 46
   },
   {
+   "company": "Enterprise Bot",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499918813/",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
+   "company": "Bizinso",
+   "title": "Python Developer Jobs Mumbai | 2–4 Years Exp | Bizinso Careers",
+   "url": "https://www.linkedin.com/jobs/view/4506186253/",
+   "pay_conf": "Unverified",
+   "score": 45
+  },
+  {
+   "company": "Tarento Group",
+   "title": "Associate Innovation Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504208545/",
+   "pay_conf": "Unverified",
+   "score": 45
+  },
+  {
+   "company": "Homeyhuts",
+   "title": "React Native/React Developer - AI SDLC (Mobile App, Web - OTAs, Channel manager, PMS)",
+   "url": "https://www.linkedin.com/jobs/view/4496186698/",
+   "pay_conf": "Unverified",
+   "score": 45
+  },
+  {
    "company": "CleanStart",
    "title": "Full Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4484463364/",
    "pay_conf": "Unverified",
    "score": 45
+  },
+  {
+   "company": "Digit Insurance",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503898948/",
+   "pay_conf": "Unverified",
+   "score": 45
+  },
+  {
+   "company": "Jefferies",
+   "title": "Associate - Credit Risk Engineer - Risk Tech",
+   "url": "https://www.linkedin.com/jobs/view/4504154047/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
+   "company": "IntouchCX",
+   "title": "Junior Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504978877/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
+   "company": "QAD",
+   "title": "Software Engineer, Full Stack (Python & Golang backend + Frontend) - PUNE",
+   "url": "https://www.linkedin.com/jobs/view/4465309211/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
+   "company": "Schrödinger",
+   "title": "Software Developer - Python, Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4448747440/",
+   "pay_conf": "Unverified",
+   "score": 43
   },
   {
    "company": "Astreya",
@@ -2455,11 +2717,46 @@
    "score": 43
   },
   {
+   "company": "Data Eminence",
+   "title": "PHP Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504694169/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "Wavelyt",
+   "title": "Junior Python Developer",
+   "url": "https://www.linkedin.com/jobs/view/4498315400/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "India's Future Investors - Money Entertainment Reality Show",
+   "title": "Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504630887/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
    "company": "PUMA Group",
    "title": "Software Engineer II (Quality) - Consumer Intelligence & Engagement",
    "url": "https://about.puma.com/en/jobs/software-engineer-ii-quality-consumer-intelligence-engagement-r45028",
    "pay_conf": "Unverified",
    "score": 41
+  },
+  {
+   "company": "Actlogica Solutions Private Limited",
+   "title": "Software Developer (C# /  .NET & SQL Server)",
+   "url": "https://www.linkedin.com/jobs/view/4501817813/",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "SE Mentor Solutions",
+   "title": ".Net Developer (SJ-IQVIA)",
+   "url": "https://www.linkedin.com/jobs/view/4506309651/",
+   "pay_conf": "Unverified",
+   "score": 40
   },
   {
    "company": "PAR Technology",
@@ -2504,6 +2801,13 @@
    "score": 38
   },
   {
+   "company": "Sage",
+   "title": "Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505937329/",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
    "company": "DHL",
    "title": "Software Engineer ( AI)",
    "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV395733ENAPACEXTERNAL/Software-Engineer-AI",
@@ -2516,6 +2820,34 @@
    "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV395732ENAPACEXTERNAL/AI-Engineer",
    "pay_conf": "Unverified",
    "score": 36
+  },
+  {
+   "company": "JobSPhere",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505241449/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
+   "company": "Cyvica Foundation",
+   "title": "Software Engineer - Web & Application Development",
+   "url": "https://www.linkedin.com/jobs/view/4504249674/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "Career Update",
+   "title": "Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503350733/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "PHP Experts India",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504619421/",
+   "pay_conf": "Unverified",
+   "score": 35
   },
   {
    "company": "DHL",
@@ -2532,11 +2864,11 @@
    "score": 34
   },
   {
-   "company": "QuinStreet",
-   "title": "Backend Engineer– Java",
-   "url": "https://www.linkedin.com/jobs/view/4446993670/",
+   "company": "JobSPhere",
+   "title": "MERN Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505242465/",
    "pay_conf": "Unverified",
-   "score": 33
+   "score": 34
   },
   {
    "company": "PAR Technology",
@@ -2558,6 +2890,20 @@
    "url": "https://jobs.smartrecruiters.com/Sutherland/744000168890109-forward-deployed-engineer-fde-l3",
    "pay_conf": "Unverified",
    "score": 32
+  },
+  {
+   "company": "Archer",
+   "title": "Software Engineer III - Fullstack (Consumer and Consumer Banking)",
+   "url": "https://www.linkedin.com/jobs/view/4504657349/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
+   "company": "emagine",
+   "title": "Full Stack Developer with Python and Alteryx",
+   "url": "https://www.linkedin.com/jobs/view/4504987387/",
+   "pay_conf": "Unverified",
+   "score": 30
   }
  ]
 }
