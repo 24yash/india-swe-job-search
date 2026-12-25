@@ -2,11 +2,10 @@ company,status,detail,source
 100ms,A1,1 shortlisted,lever:100ms
 Abnormal AI,A1,1 shortlisted,ashby:Abnormal.ai
 Acceldata,A1,1 shortlisted,lever:acceldata
-Adobe,A1,1 shortlisted,workday:adobe
 AiPrise,A1,4 shortlisted,ashby:aiprise
 ALLEN Digital,A1,5 shortlisted,portal:recruiterbox
 Amagi,A1,4 shortlisted,portal:mynexthire
-Amazon,A1,152 shortlisted,amazon:
+Amazon,A1,151 shortlisted,amazon:
 Angel One,A1,1 shortlisted,portal:mynexthire
 AnswerThis,A1,1 shortlisted,portal:ycjobs
 Apna,A1,4 shortlisted,portal:workable
@@ -18,7 +17,7 @@ Arista Networks,A1,3 shortlisted,smartrecruiters:aristanetworks
 Arm,A1,3 shortlisted,portal:sitemap
 Aryaka,A1,1 shortlisted,portal:jobvite
 Atlan,A1,1 shortlisted,ashby:atlan
-Autodesk,A1,3 shortlisted,eightfold:autodesk.eightfold.ai
+Autodesk,A1,1 shortlisted,eightfold:autodesk.eightfold.ai
 BCG,A1,1 shortlisted,portal:sitemap
 BlackRock,A1,1 shortlisted,portal:sitemap
 BNY,A1,1 shortlisted,oracle:eofe.fa.us2.oraclecloud.com
@@ -39,13 +38,14 @@ Deliveroo,A1,1 shortlisted,greenhouse:deliveroo
 Disney,A1,2 shortlisted,portal:sitemap
 DoorDash,A1,2 shortlisted,greenhouse:doordashindia
 Ericsson,A1,2 shortlisted,eightfold:jobs.ericsson.com
+F5,A1,1 shortlisted,workday:ffive
 Fivetran,A1,1 shortlisted,greenhouse:fivetran
 Fujitsu,A1,3 shortlisted,portal:successfactors
 Fynd,A1,5 shortlisted,portal:keka
 GitLab,A1,4 shortlisted,greenhouse:gitlab
 Glean,A1,1 shortlisted,greenhouse:gleanwork
 GoKwik,A1,1 shortlisted,portal:keka
-Goldman Sachs,A1,13 shortlisted,portal:goldman
+Goldman Sachs,A1,12 shortlisted,portal:goldman
 Google,A1,7 shortlisted,google:
 Graviton Research Capital,A1,3 shortlisted,greenhouse:gravitonresearchcapital
 GreyOrange,A1,3 shortlisted,portal:zwayam
@@ -53,7 +53,7 @@ Guidewire Software,A1,3 shortlisted,workday:guidewire
 HackerRank,A1,1 shortlisted,greenhouse:hackerrank
 Hevo Data,A1,3 shortlisted,lever:hevodata
 Hewlett Packard Enterprise,A1,3 shortlisted,portal:sitemap
-HighLevel,A1,5 shortlisted,lever:gohighlevel
+HighLevel,A1,4 shortlisted,lever:gohighlevel
 Honeywell,A1,13 shortlisted,oracle:ibqbjb.fa.ocs.oraclecloud.com
 IMC Trading,A1,4 shortlisted,greenhouse:imc
 Infer,A1,1 shortlisted,portal:ycjobs
@@ -61,8 +61,10 @@ JioHotstar,A1,14 shortlisted,workday:jiostar
 Joveo,A1,2 shortlisted,portal:sitemap
 Juspay,A1,5 shortlisted,portal:juspay
 Khatabook,A1,2 shortlisted,portal:turbohire_feed
+KLA,A1,7 shortlisted,workday:kla
 Kotak Mahindra Bank,A1,11 shortlisted,oracle:hcbt.fa.em2.oraclecloud.com
 Lendingkart,A1,1 shortlisted,smartrecruiters:lendingkart
+Mastercard,A1,4 shortlisted,workday:mastercard
 MathWorks,A1,1 shortlisted,portal:sitemap
 Maxim AI,A1,1 shortlisted,portal:jsonlist
 Meesho,A1,1 shortlisted,lever:meesho
@@ -84,6 +86,7 @@ Omnidian,A1,1 shortlisted,lever:omnidian
 Onehouse,A1,2 shortlisted,lever:Onehouse
 Openbenchmarks,A1,1 shortlisted,portal:ycjobs
 Oracle,A1,13 shortlisted,oracle:eeho.fa.us2.oraclecloud.com
+PayPal,A1,10 shortlisted,workday:paypal
 PayU,A1,4 shortlisted,portal:successfactors
 PhonePe,A1,7 shortlisted,smartrecruiters:phonepelimited
 Postman,A1,1 shortlisted,workday:postman
@@ -97,8 +100,9 @@ ReliaQuest,A1,1 shortlisted,workday:reliaquest
 Rippling,A1,2 shortlisted,rippling:rippling
 Rubrik,A1,3 shortlisted,greenhouse:rubrik
 Safe Security,A1,4 shortlisted,lever:safe
-Sarvam AI,A1,9 shortlisted,ashby:sarvam
+Sarvam AI,A1,8 shortlisted,ashby:sarvam
 ServiceNow,A1,1 shortlisted,smartrecruiters:servicenow
+Siemens,A1,7 shortlisted,workday:onehealthineers
 Sigmoid,A1,1 shortlisted,greenhouse:sigmoid
 SigNoz,A1,1 shortlisted,ashby:signoz
 Snapmint,A1,8 shortlisted,portal:zwayam
@@ -112,7 +116,6 @@ Teladoc Health,A1,1 shortlisted,workday:teladoc
 Teradata,A1,1 shortlisted,portal:sitemap
 Tesco,A1,5 shortlisted,portal:links
 Texas Instruments,A1,1 shortlisted,oracle:edbz.fa.us2.oraclecloud.com
-Thales,A1,3 shortlisted,workday:thales
 The D. E. Shaw Group,A1,2 shortlisted,portal:links
 Tower Research Capital,A1,5 shortlisted,greenhouse:towerresearchcapital
 Trexquant,A1,1 shortlisted,portal:workable
@@ -128,6 +131,7 @@ Yubi,A1,5 shortlisted,portal:zohorecruit
 Aerospike,A2,1 leads (pay not yet evidenced),rippling:aerospike-inc
 Aftershoot,A2,1 leads (pay not yet evidenced),recruitee:aftershoot
 Air Arabia,A2,2 leads (pay not yet evidenced),portal:sitemap
+Airbus,A2,7 leads (pay not yet evidenced),workday:ag
 Akku,A2,1 leads (pay not yet evidenced),portal:zohorecruit
 Albert-Learning,A2,2 leads (pay not yet evidenced),smartrecruiters:albert-learning
 Alphonso,A2,1 leads (pay not yet evidenced),ashby:lgads
@@ -135,7 +139,9 @@ American Airlines,A2,3 leads (pay not yet evidenced),portal:jsonlist
 Amgen,A2,6 leads (pay not yet evidenced),portal:sitemap
 Anaplan,A2,1 leads (pay not yet evidenced),greenhouse:anaplan
 Anyscale,A2,2 leads (pay not yet evidenced),ashby:anyscale
+Appen Butler Hill Inc,A2,1 leads (pay not yet evidenced),lever:appen-2
 AppZen,A2,1 leads (pay not yet evidenced),lever:appzen
+Aptiv,A2,1 leads (pay not yet evidenced),workday:aptiv
 Arcfront,A2,1 leads (pay not yet evidenced),ashby:Arcfront
 Ares Management,A2,2 leads (pay not yet evidenced),workday:aresmgmt
 Aria Networks,A2,1 leads (pay not yet evidenced),greenhouse:arianetworksinc
@@ -179,14 +185,15 @@ Drip Capital,A2,2 leads (pay not yet evidenced),portal:recruiterbox
 Drivetrain,A2,3 leads (pay not yet evidenced),lever:drivetrain
 Enterpret,A2,1 leads (pay not yet evidenced),greenhouse:enterpret
 Entrata,A2,2 leads (pay not yet evidenced),lever:entrata
+Ergomed,A2,2 leads (pay not yet evidenced),smartrecruiters:ergomed
 Esyconnect,A2,5 leads (pay not yet evidenced),smartrecruiters:esyconnect
 Eudia,A2,1 leads (pay not yet evidenced),greenhouse:eudia
 Experity,A2,3 leads (pay not yet evidenced),workday:experity
+Facilio,A2,1 leads (pay not yet evidenced),portal:links
 Fampay,A2,1 leads (pay not yet evidenced),lever:fampay
 FM,A2,2 leads (pay not yet evidenced),portal:jsonlist
 Fox Corporation,A2,1 leads (pay not yet evidenced),portal:links
 Franklin Templeton,A2,1 leads (pay not yet evidenced),portal:sitemap
-GE Vernova,A2,8 leads (pay not yet evidenced),workday:gevernova
 GeeksForGeeks,A2,2 leads (pay not yet evidenced),portal:zohorecruit
 Genios AI,A2,3 leads (pay not yet evidenced),rippling:genios-ai
 Glomopay,A2,2 leads (pay not yet evidenced),ashby:glomo
@@ -242,6 +249,7 @@ Platform Science,A2,1 leads (pay not yet evidenced),greenhouse:platformscience
 Plum HQ,A2,1 leads (pay not yet evidenced),portal:kula
 Pramaana Labs,A2,3 leads (pay not yet evidenced),ashby:pramaana-labs
 Prodigal,A2,2 leads (pay not yet evidenced),greenhouse:prodigal
+Proofpoint,A2,2 leads (pay not yet evidenced),workday:proofpoint
 PTC,A2,1 leads (pay not yet evidenced),workday:ptc
 PUMA Group,A2,14 leads (pay not yet evidenced),portal:sitemap
 Qualys,A2,8 leads (pay not yet evidenced),workday:qualys
@@ -249,10 +257,12 @@ Reactive Markets,A2,1 leads (pay not yet evidenced),ashby:reactivemarkets
 Reelo,A2,2 leads (pay not yet evidenced),portal:keka
 Refold AI,A2,1 leads (pay not yet evidenced),ashby:refoldai
 Rocketlane,A2,1 leads (pay not yet evidenced),portal:kula
+Rockwell Automation,A2,3 leads (pay not yet evidenced),workday:rockwellautomation
 Rohde & Schwarz,A2,9 leads (pay not yet evidenced),portal:sitemap
 Rox,A2,1 leads (pay not yet evidenced),ashby:rox-data-corp
 SanDisk,A2,2 leads (pay not yet evidenced),portal:sitemap
 Sauce Labs,A2,1 leads (pay not yet evidenced),greenhouse:saucelabs
+Schrödinger,A2,1 leads (pay not yet evidenced),greenhouse:schrdinger
 Scopely,A2,1 leads (pay not yet evidenced),greenhouse:scopely
 Secfix,A2,1 leads (pay not yet evidenced),ashby:secfix
 Shipsy,A2,1 leads (pay not yet evidenced),smartrecruiters:shipsy
@@ -268,7 +278,7 @@ Speedy Labs,A2,1 leads (pay not yet evidenced),portal:ycjobs
 Sprinto ,A2,2 leads (pay not yet evidenced),lever:Sprinto
 Stable Money,A2,1 leads (pay not yet evidenced),lever:stable-money1
 SupplyHouse,A2,1 leads (pay not yet evidenced),greenhouse:supplyhouse
-Sutherland,A2,2 leads (pay not yet evidenced),smartrecruiters:sutherland
+Sutherland,A2,3 leads (pay not yet evidenced),smartrecruiters:sutherland
 Synthio Labs,A2,1 leads (pay not yet evidenced),portal:ycjobs
 Take-Two Interactive,A2,1 leads (pay not yet evidenced),greenhouse:taketwo
 Team Pumpkin,A2,1 leads (pay not yet evidenced),smartrecruiters:teampumpkin
@@ -276,6 +286,7 @@ TeamViewer,A2,1 leads (pay not yet evidenced),portal:links
 The Citco Group Limited,A2,3 leads (pay not yet evidenced),oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com
 The Depository Trust & Clearing Corporation (DTCC),A2,1 leads (pay not yet evidenced),oracle:ebxr.fa.us2.oraclecloud.com
 The ePlane Company,A2,3 leads (pay not yet evidenced),portal:zohorecruit
+Thomson Reuters,A2,2 leads (pay not yet evidenced),workday:thomsonreuters
 Together AI,A2,1 leads (pay not yet evidenced),greenhouse:togetherai
 Trail,A2,1 leads (pay not yet evidenced),ashby:trailhq
 Transaction Network Services (TNS),A2,2 leads (pay not yet evidenced),workday:tnsi
@@ -286,7 +297,9 @@ Turvo,A2,1 leads (pay not yet evidenced),lever:turvo
 Unisys,A2,2 leads (pay not yet evidenced),workday:unisys
 UptimeAI,A2,1 leads (pay not yet evidenced),ashby:uptimeai
 Vanguard,A2,11 leads (pay not yet evidenced),portal:sitemap
+Veeva Systems,A2,1 leads (pay not yet evidenced),lever:veeva
 Wadhwani AI Global,A2,1 leads (pay not yet evidenced),portal:zohorecruit
+WebEngage,A2,1 leads (pay not yet evidenced),portal:keka
 "Wifi Dabba, Inc.",A2,1 leads (pay not yet evidenced),portal:ycjobs
 WisdomAI,A2,1 leads (pay not yet evidenced),ashby:wisdom-ai
 Xometry,A2,1 leads (pay not yet evidenced),greenhouse:xometry
@@ -306,6 +319,7 @@ Amadeus,A3,"1 India software openings at your level by title, none fit (years / 
 Analog Devices,A3,"3 India software openings at your level by title, none fit (years / pay)",workday:analogdevices
 Ansys,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Arcesium,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:arcesiumllc
+Aspen Technology,A3,"5 India software openings at your level by title, none fit (years / pay)",workday:aspentech
 AssetPlus,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 Asteria Aerospace Ltd,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:keka
 athenahealth,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -322,10 +336,10 @@ BMC software,A3,"5 India software openings at your level by title, none fit (yea
 Botsync,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:workable
 bp,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:bpinternational
 Brevan Howard,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Broadcom/VMware,A3,"11 India software openings at your level by title, none fit (years / pay)",workday:broadcom
 Broadridge,A3,"4 India software openings at your level by title, none fit (years / pay)",workday:broadridge
 Candescent,A3,"3 India software openings at your level by title, none fit (years / pay)",workday:candescent
 Captain Fresh,A3,"2 India software openings at your level by title, none fit (years / pay)",smartrecruiters:captainfresh
-Caterpillar,A3,"6 India software openings at your level by title, none fit (years / pay)",workday:cat
 Celonis,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:celonis
 CertifyOS,A3,"2 India software openings at your level by title, none fit (years / pay)",ashby:certifyos
 Ciena,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:ciena
@@ -336,6 +350,7 @@ CME Group,A3,"3 India software openings at your level by title, none fit (years 
 Cognition Technologies,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:cognition
 Comcast,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 CommBank,A3,"2 India software openings at your level by title, none fit (years / pay)",workday:cba
+Commonwealth Bank of Australia,A3,"2 India software openings at your level by title, none fit (years / pay)",workday:cba
 CommScope,A3,"6 India software openings at your level by title, none fit (years / pay)",portal:successfactors
 Confluent,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:ibm
 Contentstack,A3,"2 India software openings at your level by title, none fit (years / pay)",greenhouse:contentstack
@@ -373,7 +388,7 @@ Gartner,A3,"1 India software openings at your level by title, none fit (years / 
 Garuda Aerospace private Ltd,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 GE HealthCare,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Gen Digital,A3,"2 India software openings at your level by title, none fit (years / pay)",ashby:gen-digital
-Giant Eagle GCC,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Giant Eagle GCC,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Global Payments Inc.,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:tsys
 GoGuardian,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:goguardian
 Harmonic,A3,"3 India software openings at your level by title, none fit (years / pay)",oracle:egmn.fa.us2.oraclecloud.com
@@ -412,7 +427,9 @@ Motive,A3,"5 India software openings at your level by title, none fit (years / p
 Motorola Solutions,A3,"9 India software openings at your level by title, none fit (years / pay)",workday:motorolasolutions
 MOZN,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:workable
 MUFG Pension & Market Services,A3,"6 India software openings at your level by title, none fit (years / pay)",oracle:hcmn.fa.ap1.oraclecloud.com
+Nasdaq,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:nasdaq
 Nationwide,A3,"4 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+NCR Corporation,A3,"14 India software openings at your level by title, none fit (years / pay)",workday:ncr
 Nebius,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:nebius
 Neural Concept,A3,"2 India software openings at your level by title, none fit (years / pay)",ashby:neuralconcept
 Neysa,A3,"7 India software openings at your level by title, none fit (years / pay)",portal:kula
@@ -426,6 +443,7 @@ OpenAI,A3,"1 India software openings at your level by title, none fit (years / p
 OpenGov,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:opengov
 Optifye.ai,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:ycjobs
 Optiver,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Palo Alto Networks,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:paloaltonetworks
 PayPay,A3,"3 India software openings at your level by title, none fit (years / pay)",greenhouse:pay2dc
 PeopleStrong,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:peoplestrong
 Phenom,A3,"10 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -443,6 +461,7 @@ Rentomojo,A3,"2 India software openings at your level by title, none fit (years 
 RocketSDR,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:ycjobs
 Route Mobile Limited,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Rupeek,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
+S&P Global,A3,"7 India software openings at your level by title, none fit (years / pay)",workday:spgi
 Sabre,A3,"2 India software openings at your level by title, none fit (years / pay)",workday:sabre
 Sahi,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 Samsara,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:samsara
@@ -467,16 +486,18 @@ Supa,A3,"1 India software openings at your level by title, none fit (years / pay
 Sureify,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:sureify
 SurveyMonkey,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:surveymonkey
 Syfe,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:links
+Target,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:target
 TE Connectivity,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Teachmint,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 Teleradiology Solutions,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Testsigma,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 The Agency Fund,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:The Agency Fund
-Thermo Fisher Scientific,A3,"12 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Thermo Fisher Scientific,A3,"16 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Tracxn,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Tradl AI,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Trane Technologies,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 TransBnk,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:cards
+Trellix,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:trellix
 TripJack,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 Twilio,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:twilio
 U.S. Bank,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -485,7 +506,6 @@ United Airlines,A3,"1 India software openings at your level by title, none fit (
 ValGenesis,A3,"2 India software openings at your level by title, none fit (years / pay)",lever:valgenesis
 Vecmocon Technologies,A3,"7 India software openings at your level by title, none fit (years / pay)",portal:keka
 Veeam,A3,"2 India software openings at your level by title, none fit (years / pay)",greenhouse:veeamsoftware
-Veeva Systems,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:veeva
 Venwiz,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 Vinci,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:vinci
 VMware,A3,"11 India software openings at your level by title, none fit (years / pay)",workday:broadcom
@@ -495,11 +515,13 @@ Vultr,A3,"1 India software openings at your level by title, none fit (years / pa
 Workday,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:workday
 X-Rite,A3,"6 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 YouTrip,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:workable
+Zendesk,A3,"1 India software openings at your level by title, none fit (years / pay)",workday:zendesk
 Zenoti,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:zenoti
 Zinier,A3,"3 India software openings at your level by title, none fit (years / pay)",greenhouse:zinier
 314e Corporation,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 4i Apps,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Abacus Insights,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:abacusinsights
+ABC Fitness,A4,source works; no India software openings at your level today (0 other roles read),workday:abcfinancial
 Able,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:able
 Abstract,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:arcboatcompany
 Accredible,A4,source works; no India software openings at your level today (0 other roles read),portal:pinpoint
@@ -525,7 +547,6 @@ Amway,A4,source works; no India software openings at your level today (0 other r
 Anthropic,A4,source works; no India software openings at your level today (5 other roles read),greenhouse:anthropic
 Anunta Tech,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Apollo.io,A4,source works; no India software openings at your level today (28 other roles read),ashby:apollo
-Appen,A4,source works; no India software openings at your level today (0 other roles read),lever:appen-2
 Appfolio,A4,source works; no India software openings at your level today (37 other roles read),ashby:appfolio
 Appian,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:appian
 APT Portfolio,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:aptportfolio
@@ -550,12 +571,15 @@ Bloomberg,A4,source works; no India software openings at your level today (0 oth
 Bloomreach,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:bloomreach
 Box,A4,source works; no India software openings at your level today (0 other roles read),portal:xmlfeed
 Brex,A4,source works; no India software openings at your level today (0 other roles read),portal:links
+BrowserStack,A4,source works; no India software openings at your level today (0 other roles read),workday:browserstack
 Bureau,A4,source works; no India software openings at your level today (18 other roles read),ashby:bureau
 Cambly,A4,source works; no India software openings at your level today (8 other roles read),ashby:cambly
 Cambridge Mobile Telematics,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:cambridgemobiletelematics
+Campaign Monitor,A4,source works; no India software openings at your level today (0 other roles read),workday:campaignmonitor
 Capital One,A4,source works; no India software openings at your level today (0 other roles read),workday:capitalone
 Careem,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:careem
 Cars24,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:cars24
+CDK Global,A4,source works; no India software openings at your level today (0 other roles read),workday:cdk
 Celigo,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:celigo
 Chainguard,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:chainguard
 Charles River Laboratories,A4,source works; no India software openings at your level today (0 other roles read),portal:links
@@ -572,6 +596,7 @@ CloudBees,A4,source works; no India software openings at your level today (0 oth
 Cockroach Labs,A4,source works; no India software openings at your level today (1 other roles read),greenhouse:cockroachlabs
 CodingNinjas,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Cognida.ai,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
+Cohesity,A4,source works; no India software openings at your level today (0 other roles read),workday:cohesity
 CoinSwitch,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Composio,A4,source works; no India software openings at your level today (19 other roles read),ashby:composio
 Constelli,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
@@ -625,10 +650,10 @@ Ethos,A4,source works; no India software openings at your level today (1 other r
 Everbridge,A4,source works; no India software openings at your level today (26 other roles read),lever:everbridge
 Experian,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:experian
 Exponent Energy,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
-Facilio,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Fi,A4,source works; no India software openings at your level today (0 other roles read),lever:epifi
 Figma,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:figma
 Firstwork,A4,source works; no India software openings at your level today (12 other roles read),ashby:firstwork
+Flexera,A4,source works; no India software openings at your level today (0 other roles read),workday:flexerasoftware
 Flexport,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:flexport
 Flight Centre Travel Group,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 FloQast,A4,source works; no India software openings at your level today (44 other roles read),lever:floqast
@@ -796,6 +821,7 @@ Seismic,A4,source works; no India software openings at your level today (0 other
 SentinelOne,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Setu,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Shaadi.com,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+Shell,A4,source works; no India software openings at your level today (0 other roles read),workday:shell
 Shiprocket,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
 Sieve,A4,source works; no India software openings at your level today (37 other roles read),ashby:sieve
 SiftHub,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
@@ -817,6 +843,7 @@ Sukino Continuum Care,A4,source works; no India software openings at your level 
 Sumo Logic,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:sumologic
 Swiggy,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:swiggy
 Synchrony,A4,source works; no India software openings at your level today (0 other roles read),portal:sitemap
+T. Rowe Price,A4,source works; no India software openings at your level today (0 other roles read),workday:troweprice
 Tekion,A4,source works; no India software openings at your level today (45 other roles read),ashby:tekion
 Temporal,A4,source works; no India software openings at your level today (98 other roles read),ashby:temporal
 Tenable,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:tenableinc
@@ -853,7 +880,6 @@ Vegrow,A4,source works; no India software openings at your level today (0 other 
 Vena Solutions,A4,source works; no India software openings at your level today (0 other roles read),portal:pinpoint
 VWO,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Wayground,A4,source works; no India software openings at your level today (9 other roles read),lever:Wayground
-WebEngage,A4,source works; no India software openings at your level today (0 other roles read),portal:keka
 Western Digital,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:westerndigital
 Western Union,A4,source works; no India software openings at your level today (0 other roles read),workday:westernunion
 Whatfix,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:whatfix
@@ -875,51 +901,42 @@ Zolve,A4,source works; no India software openings at your level today (0 other r
 ZoomInfo,A4,source works; no India software openings at your level today (2 other roles read),greenhouse:zoominfo
 Zscaler,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:zscaler
 1 mg,A5,HTTPError: 403 Client Error: Forbidden for url: https://1mg.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-ABC Fitness,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://abcfinancial.wd5.myworkdayjobs.com/wday/cxs/abcfinancial,workday:abcfinancial
+Adobe,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:adobe
 Agrostar,A5,HTTPError: 403 Client Error: Forbidden for url: https://agrostar.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-Airbus,A5,RuntimeError: Workday page at offset 200 failed (HTTPError); kept the postings read before it,workday:ag
 AMD,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords",portal:jibe
 American Express,A5,"suspect read: 0 postings vs 3 on 2026-12-23; kept the previous postings (accepted as real if it lasts 7 days, since 2026",oracle:egug.fa.us2.oraclecloud.com
-Aptiv,A5,RuntimeError: Workday page at offset 80 failed (HTTPError); kept the postings read before it,workday:aptiv
-Aspen Technology,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://aspentech.wd5.myworkdayjobs.com/wday/cxs/aspentech/aspen,workday:aspentech
 AssetMark Global Wealth,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://assetmark.wd5.myworkdayjobs.com/wday/cxs/assetmark/Asset,workday:assetmark
 BigBasket,A5,HTTPError: 403 Client Error: Forbidden for url: https://bigbasket.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
-blueorigin,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/Blu,workday:blueorigin
+blueorigin,A5,RuntimeError: Workday page at offset 180 failed (HTTPError); kept the postings read before it,workday:blueorigin
 Blueshift,A5,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/blueshift/jobs,greenhouse:blueshift
 Booking Holdings,A5,"ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: /api/jobs?keywor",portal:jibe
 Broadcom,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:broadcom
-Broadcom/VMware,A5,RuntimeError: Workday page at offset 20 failed (HTTPError); kept the postings read before it,workday:broadcom
-BrowserStack,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:browserstack
 BukuWarung,A5,HTTPError: 403 Client Error: Forbidden for url: https://bukuwarung.darwinbox.com/ms/candidateapi/job/alljobs?companyId=m,portal:darwinbox
-Cadence Design Systems,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_,workday:cadence
-Campaign Monitor,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:campaignmonitor
+Cadence Design Systems,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:cadence
 Capillary Technologies,A5,HTTPError: 403 Client Error: Forbidden for url: https://capillarytech.darwinbox.in/ms/candidateapi/job/alljobs?companyId,portal:darwinbox
 CarDekho,A5,HTTPError: 403 Client Error: Forbidden for url: https://cardekho.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-Carelon,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:elevancehealth
-CDK Global,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://cdk.wd1.myworkdayjobs.com/wday/cxs/cdk/CDK/jobs,workday:cdk
-Cisco,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:cisco
+Carelon,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehe,workday:elevancehealth
+Caterpillar,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareer,workday:cat
+Cisco,A5,RuntimeError: Workday detail call failed (429) for a multi-location posting; kept the postings read before it,workday:cisco
 Citrix,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:tibco
 Cloudera,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:cloudera
 Clueso,A5,"suspect read: 0 postings vs 3 on 2026-12-23; kept the previous postings (accepted as real if it lasts 7 days, since 2026",ashby:clueso
-Cohesity,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:cohesity
-Commonwealth Bank of Australia,A5,RuntimeError: Workday page at offset 40 failed (HTTPError); kept the postings read before it,workday:cba
-CrowdStrike,A5,RuntimeError: Workday page at offset 20 failed (HTTPError); kept the postings read before it,workday:crowdstrike
+CrowdStrike,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/c,workday:crowdstrike
 Curefit,A5,HTTPError: 403 Client Error: Forbidden for url: https://curefit.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Cursor,A5,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation,ashby:cursor
 Cvent,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),portal:jibe
 Darwinbox,A5,HTTPError: 403 Client Error: Forbidden for url: https://academy.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 DBS,A5,RuntimeError: Workday page at offset 180 failed (HTTPError); kept the postings read before it,workday:dbs
 Delhivery,A5,HTTPError: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
-Deutsche Bank,A5,RuntimeError: Workday page at offset 220 failed (HTTPError); kept the postings read before it,workday:db
+Deutsche Bank,A5,RuntimeError: Workday page at offset 180 failed (HTTPError); kept the postings read before it,workday:db
 Digit Insurance,A5,HTTPError: 403 Client Error: Forbidden for url: https://godigit.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 DocuSign,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),portal:jibe
-Duck Creek Technologies,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://duckcreek.wd1.myworkdayjobs.com/wday/cxs/duckcreek/duckc,workday:duckcreek
-eBay,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs,workday:ebay
+Duck Creek Technologies,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:duckcreek
+eBay,A5,RuntimeError: Workday page at offset 60 failed (HTTPError); kept the postings read before it,workday:ebay
 Edelweiss,A5,HTTPError: 403 Client Error: Forbidden for url: https://edelweissfin.darwinbox.in/ms/candidateapi/job/alljobs?companyId=,portal:darwinbox
 Eruditus Executive Education,A5,HTTPError: 403 Client Error: Forbidden for url: https://emeritus.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-F5,A5,RuntimeError: Workday page at offset 20 failed (HTTPError); kept the postings read before it,workday:ffive
 First Citizens India,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),portal:jibe
-Flexera,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:flexerasoftware
+GE Vernova,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:gevernova
 Github,A5,JSONDecodeError: Expecting value: line 9 column 1 (char 8),portal:jibe
 Go Digit,A5,HTTPError: 403 Client Error: Forbidden for url: https://godigit.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Groq,A5,HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/groq/job_posts/,portal:gem
@@ -936,18 +953,16 @@ Invesco,A5,HTTPError: 403 Client Error: Forbidden for url: https://iiamihrms.dar
 iQuanti,A5,HTTPError: 403 Client Error: Forbidden for url: https://iquanti.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 JAGGAER,A5,"RuntimeError: no sitemap could not be read for incareers-jaggaer.icims.com (network, HTTP error or robots.txt)",portal:sitemap
 JPMorgan Chase & Co.,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),oracle:jpmc.fa.oraclecloud.com
-Juniper Networks,A5,RuntimeError: Workday page at offset 140 failed (HTTPError); kept the postings read before it,workday:hpe
+Juniper Networks,A5,RuntimeError: Workday detail call failed (429) for a multi-location posting; kept the postings read before it,workday:hpe
 Keysight Technologies,A5,HTTPError: 403 Client Error: Forbidden for url: https://www.keysight.com/us/en/other/err/careers-downtime.html,portal:jibe
 Kinaxis,A5,"RuntimeError: no sitemap could not be read for careers-kinaxis.icims.com (network, HTTP error or robots.txt)",portal:sitemap
-KLA,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs,workday:kla
 KLA Tencor,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs,workday:kla
 Kotak Securities,A5,HTTPError: 403 Client Error: Forbidden for url: https://kotaksecurities.darwinbox.in/ms/candidateapi/job/alljobs?company,portal:darwinbox
 KreditBee,A5,HTTPError: 403 Client Error: Forbidden for url: https://kreditbee.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 LeadSquared,A5,HTTPError: 403 Client Error: Forbidden for url: https://leadsquaredhrms.darwinbox.in/ms/candidateapi/job/alljobs?company,portal:darwinbox
 LetsVenture,A5,ValueError: no jobs field on https://letsventure.zohorecruit.com/careers,portal:zohorecruit
-LSEG,A5,RuntimeError: Workday detail call failed (429) for a multi-location posting; kept the postings read before it,workday:lseg
+LSEG,A5,RuntimeError: Workday page at offset 60 failed (HTTPError); kept the postings read before it,workday:lseg
 Mad Street Den,A5,HTTPError: 403 Client Error: Forbidden for url: https://msd.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-Mastercard,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:mastercard
 McAfee,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.mcafee.com', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
 Medpace,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.medpace.com', port=443): Max retries exceeded with url: /api/jobs?keyw",portal:jibe
 Meolaa,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),portal:keka
@@ -955,13 +970,9 @@ MobiKwik,A5,HTTPError: 403 Client Error: Forbidden for url: https://mobikwik.dar
 Mobile Premier League,A5,HTTPError: 403 Client Error: Forbidden for url: https://mpl.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Moneyview,A5,HTTPError: 403 Client Error: Forbidden for url: https://moneyview.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 N-able,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.n-able.com', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
-Nasdaq,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_Exte,workday:nasdaq
-NCR Corporation,A5,RuntimeError: Workday page at offset 40 failed (HTTPError); kept the postings read before it,workday:ncr
-NVIDIA,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:nvidia
+NVIDIA,A5,RuntimeError: Workday page at offset 160 failed (HTTPError); kept the postings read before it,workday:nvidia
 OneAssist,A5,HTTPError: 403 Client Error: Forbidden for url: https://oneassist.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
-Palo Alto Networks,A5,RuntimeError: Workday page at offset 100 failed (HTTPError); kept the postings read before it,workday:paloaltonetworks
 Paper Boat Drinks,A5,HTTPError: 403 Client Error: Forbidden for url: https://hector.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-PayPal,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs,workday:paypal
 Perfios,A5,HTTPError: 403 Client Error: Forbidden for url: https://perfios.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 PharmEasy,A5,HTTPError: 403 Client Error: Forbidden for url: https://myhr.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 PhysicsWallah,A5,HTTPError: 403 Client Error: Forbidden for url: https://pwhr.darwinbox.in/ms/candidateapi/job/alljobs?companyId=a62d7a6e,portal:darwinbox
@@ -969,37 +980,49 @@ Pixxel,A5,HTTPError: 403 Client Error: Forbidden for url: https://pixxel.darwinb
 Planview,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.planview.com', port=443): Max retries exceeded with url: /api/jobs?key",portal:jibe
 Porter,A5,HTTPError: 403 Client Error: Forbidden for url: https://porter.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Principal,A5,"SSLError: HTTPSConnectionPool(host='careers.principal.com', port=443): Max retries exceeded with url: /api/jobs?keywords",portal:jibe
-Proofpoint,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://proofpoint.wd5.myworkdayjobs.com/wday/cxs/proofpoint/Pro,workday:proofpoint
 Qubrid AI,A5,JSONDecodeError: Expecting value: line 1 column 1 (char 0),portal:qubrid
 Rapido,A5,HTTPError: 403 Client Error: Forbidden for url: https://rapido.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Red Hat,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs,workday:redhat
 Reprise,A5,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/reprise?includeCompensatio,ashby:reprise
-Rockwell Automation,A5,RuntimeError: Workday detail call failed (429) for a multi-location posting; kept the postings read before it,workday:rockwellautomation
-S&P Global,A5,RuntimeError: Workday page at offset 20 failed (HTTPError); kept the postings read before it,workday:spgi
 Samunnati,A5,HTTPError: 403 Client Error: Forbidden for url: https://samunnati.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 Scripbox,A5,HTTPError: 403 Client Error: Forbidden for url: https://scripbox.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-Shell,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/,workday:shell
 Shivalik Bank,A5,HTTPError: 403 Client Error: Forbidden for url: https://shivalik.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-Siemens,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealth,workday:onehealthineers
 Sling Media,A5,JSONDecodeError: Expecting value: line 3 column 1 (char 2),portal:jibe
 Spinny,A5,HTTPError: 403 Client Error: Forbidden for url: https://spinzone.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Stanza Living,A5,HTTPError: 403 Client Error: Forbidden for url: https://stanzaliving.darwinbox.in/ms/candidateapi/job/alljobs?companyId=,portal:darwinbox
-T. Rowe Price,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/tro,workday:troweprice
-Target,A5,RuntimeError: Workday page at offset 20 failed (HTTPError); kept the postings read before it,workday:target
-Thomson Reuters,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:thomsonreuters
-TMUS Global Solutions,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/,workday:tmobile
+Thales,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/job,workday:thales
+TMUS Global Solutions,A5,RuntimeError: Workday detail call failed (429) for a multi-location posting; kept the postings read before it,workday:tmobile
 Treebo Hotels,A5,HTTPError: 403 Client Error: Forbidden for url: https://treebo.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-Trellix,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/Enterpris,workday:trellix
 Twitter,A5,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs,greenhouse:xai
 upGrad,A5,HTTPError: 403 Client Error: Forbidden for url: https://upgrad.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 Viasat,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.viasat.com', port=443): Max retries exceeded with url: /api/jobs?keywo",portal:jibe
 Visdum,A5,HTTPError: 404 Client Error: Not Found for url: https://www.visdum.com/careers,portal:links
 Vymo,A5,HTTPError: 403 Client Error: Forbidden for url: https://vymopeopleconnect.darwinbox.in/ms/candidateapi/job/alljobs?compa,portal:darwinbox
 Wells Fargo,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs,workday:wf
-Xylem,A5,RuntimeError: Workday India facet list failed (HTTPError); read by keyword search; kept the postings read before it,workday:xylem
-Zendesk,A5,HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/j,workday:zendesk
+Xylem,A5,RuntimeError: Workday page at offset 20 failed (HTTPError); kept the postings read before it,workday:xylem
 Zepto,A5,HTTPError: 403 Client Error: Forbidden for url: https://zepto.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
 ZS,A5,JSONDecodeError: Expecting value: line 3 column 1 (char 2),portal:jibe
+AidenAI,A6,not crawled yet,portal:keka
+Cardboard,A6,not crawled yet,ashby:cardboard
+Cartesia,A6,not crawled yet,ashby:cartesia
+CommerceIQ,A6,not crawled yet,greenhouse:commerceiq
+Coulomb AI,A6,not crawled yet,portal:ycjobs
+Cybrilla,A6,not crawled yet,portal:recruiterbox
+Dreamteam,A6,not crawled yet,portal:kula
+Forward Networks,A6,not crawled yet,greenhouse:forwardnetworks
+GreyLabs AI,A6,not crawled yet,portal:kula
+Humyn Labs,A6,not crawled yet,portal:humynlabs
+LightMetrics,A6,not crawled yet,portal:cards
+Loop AI,A6,not crawled yet,lever:Loop%20AI
+Manufex,A6,not crawled yet,portal:cards
+Matters.AI,A6,not crawled yet,portal:keka
+Oolka,A6,not crawled yet,portal:binary
+OrbitShift,A6,not crawled yet,portal:zohorecruit
+Reacher,A6,not crawled yet,ashby:reacher
+Sarvagram,A6,not crawled yet,portal:zohorecruit
+Simplismart,A6,not crawled yet,portal:keka
+Skydo,A6,not crawled yet,portal:keka
+Turgon,A6,not crawled yet,portal:cards
 1% Club,B,pay below the bar,
 Accolite software,B,Accolite is an IT services / digital-engineering consultancy (merged into Bounteous x Accolite in 2023); accolite.com TLS cert expired Jul 2025. IT services = excluded.,
 Accrete,B,pay below the bar,
@@ -1312,7 +1335,6 @@ OneCard,C,no job list; applications by email (email careers@getonecard.app) — 
 Oneplus,C,"oneplus.in/careers embeds a Zoho Recruit portal (recruit.zohopublic.in Portal.na?digest=...) that says 'no job openings available at this time'; oneplus.zohorecruit.in/jobs/Careers says 'does not exist'. The site footer's Careers link is oneplus.kekahire.com, whose TLS certificate has expired (not r",
 OneScore,C,apply by email only,
 Onsurity,C,other job platform: forms.gle,
-Oolka,C,Google search: no careers page or job listing anywhere,
 Oslash,C,Google search: no careers page or job listing anywhere,
 OYO,C,no careers page on its own site (/careers redirects to the homepage); LinkedIn only,
 OZi,C,Google search: no careers page or job listing anywhere,
@@ -1362,7 +1384,6 @@ Shopee,C,no India roles: careers.shopee.sg is a Vue SPA whose job API base I cou
 Shopify,C,"shopify.com/careers server-renders ~120 jobs with no ATS; 1 India posting (Remote - India, partner success, not dev) on 21 Nov 2026; revisit if India dev roles appear",
 Shyft,C,no job list; applications by email (email careers@betheshyft.com) — https://www.betheshyft.com/careers/,
 SigTuple,C,Google search: no careers page or job listing anywhere (only the homepage / VC page / aggregators),
-Simplismart,C,no careers page on its own site (/careers redirects to the homepage); LinkedIn only,
 Singulr AI,C,singulr.ai has no careers link (singulr.ai/careers is 404; sitemap of 187 URLs has no careers/jobs page); no Lever/Greenhouse/Ashby/Workable board under singulr/singulrai/singulr-ai; web search finds no postings.,
 Skeps,C,says no openings now,
 Skillmatics,C,no job list; applications by email (email careers@skillmaticsworld.com) — https://skillmaticsworld.com/pages/careers,
@@ -1498,14 +1519,18 @@ HapiVet,E1,careers page https://hapivet.com/careers,
 HashiCorp,E2,"now IBM: IBM's careers search for 'hashicorp' (portals/ibm.py) returns mostly IBM roles that merely mention Terraform/Vault, so a source would mislabel them; not added",
 MediBuddy,E2,"Trakstar Hire feed (jsapi.recruiterbox.com, client medibuddy) lists 50 India openings incl. SDE roles, but every job page on medibuddy.hire.trakstar.com returns 404, so they can't be confirmed open; not added (21 Nov 2026)",
 Intellika,E3,"site https://inb.link/intellika.in, no careers page found",
+1% better,E4,never studied by discovery,
 21K School,E4,never studied by discovery,
+24 Hours Group,E4,never studied by discovery,
 30 Sundays,E4,never studied by discovery,
 7-Eleven Global Solution Center – India,E4,never studied by discovery,
+AAA Global,E4,never studied by discovery,
 Aarushi Infotech,E4,never studied by discovery,
 Aarvexa,E4,never studied by discovery,
 Abbott,E4,never studied by discovery,
 AblyPro,E4,never studied by discovery,
 Academik AI,E4,never studied by discovery,
+Accelon Consulting,E4,never studied by discovery,
 Actlogica Solutions Private Limited,E4,never studied by discovery,
 ACV Auctions,E4,never studied by discovery,
 Adept Global,E4,never studied by discovery,
@@ -1513,28 +1538,36 @@ Adrta Technologies Private Limited,E4,never studied by discovery,
 AeroAegis,E4,never studied by discovery,
 agilon health,E4,never studied by discovery,
 AI Accountant,E4,never studied by discovery,
+Aidaptive,E4,never studied by discovery,
+Air Distribution Technologies,E4,never studied by discovery,
 Airawath,E4,never studied by discovery,
 Aistra,E4,never studied by discovery,
 AiStrike,E4,never studied by discovery,
+Aivox,E4,never studied by discovery,
 Alaan,E4,never studied by discovery,
 Aliens Tattoo,E4,never studied by discovery,
 Allerin,E4,never studied by discovery,
 Alphafoundry LLP,E4,never studied by discovery,
 Altrus AI,E4,never studied by discovery,
+Anaxee Digital Runners Private Limited,E4,never studied by discovery,
 Aon,E4,never studied by discovery,
 apna Advantage,E4,never studied by discovery,
 AppsForBharat,E4,never studied by discovery,
 Aquis Search,E4,never studied by discovery,
 Araizona Simplesphere Global Pvt Ltd,E4,never studied by discovery,
+ArangoDB,E4,never studied by discovery,
 Archways,E4,never studied by discovery,
 Arting Digital,E4,never studied by discovery,
 Asper.ai,E4,never studied by discovery,
 Astreya,E4,never studied by discovery,
 AstroKarma,E4,never studied by discovery,
+Asurion India GCC,E4,never studied by discovery,
 Baazi Games,E4,never studied by discovery,
 Bain & Company,E4,never studied by discovery,
 Bellurbis,E4,never studied by discovery,
+Berry Virtual | MedVirtual | AI Virtual,E4,never studied by discovery,
 Best Of Breed Software Solutions India Pvt Ltd,E4,never studied by discovery,
+BetaCraft,E4,never studied by discovery,
 Bhawani Estates,E4,never studied by discovery,
 BigCity Promotions,E4,never studied by discovery,
 BillCut,E4,never studied by discovery,
@@ -1544,24 +1577,32 @@ Blue Yonder,E4,never studied by discovery,
 Bohronix Technologies Private Limited,E4,never studied by discovery,
 Bonterra,E4,never studied by discovery,
 Bottomline,E4,never studied by discovery,
+BPM LLP,E4,never studied by discovery,
 Brevo,E4,never studied by discovery,
 Bright Money,E4,never studied by discovery,
 Bristol Myers Squibb,E4,never studied by discovery,
 Broadway,E4,never studied by discovery,
 BuildBear Labs,E4,never studied by discovery,
+Canonical,E4,never studied by discovery,
 Career Update,E4,never studied by discovery,
 Cascovia,E4,never studied by discovery,
 CATTS,E4,never studied by discovery,
 Cellexia Ltd,E4,never studied by discovery,
+Cencora,E4,never studied by discovery,
+Cerebel Robotics,E4,never studied by discovery,
+Clixxo Broadband Private Limited,E4,never studied by discovery,
 Closeloop Technologies,E4,never studied by discovery,
 Cloud Counselage Pvt Ltd,E4,never studied by discovery,
 CloudLIMS,E4,never studied by discovery,
+Coditas,E4,never studied by discovery,
 CogniTensor,E4,never studied by discovery,
 Commotion,E4,never studied by discovery,
 Convatec,E4,never studied by discovery,
 Coram AI,E4,never studied by discovery,
+Criclive.in,E4,never studied by discovery,
 CRUX,E4,never studied by discovery,
 CSG,E4,never studied by discovery,
+Cummins India,E4,never studied by discovery,
 Cyncly,E4,never studied by discovery,
 Cyvica Foundation,E4,never studied by discovery,
 Data Eminence,E4,never studied by discovery,
@@ -1573,22 +1614,32 @@ Deutsche Telekom Digital Labs,E4,never studied by discovery,
 Devops Expert India,E4,never studied by discovery,
 Digbi Health,E4,never studied by discovery,
 Digital Worker Services,E4,never studied by discovery,
+Disha: AI Health Coach,E4,never studied by discovery,
 DKS Sports – ACC,E4,never studied by discovery,
+"DripWorks, Inc",E4,never studied by discovery,
 DroomMedia,E4,never studied by discovery,
 Dumroo AI,E4,never studied by discovery,
+E Edge Technology Pvt Ltd,E4,never studied by discovery,
 Ebitaus,E4,never studied by discovery,
+EbizON,E4,never studied by discovery,
 Ecolab,E4,never studied by discovery,
 Elsevier,E4,never studied by discovery,
 emagine,E4,never studied by discovery,
 Emkay Global Financial Services Ltd,E4,never studied by discovery,
+EMotorad,E4,never studied by discovery,
 Employia,E4,never studied by discovery,
 Empower India,E4,never studied by discovery,
+EMR India,E4,never studied by discovery,
+Energi,E4,never studied by discovery,
+Enhance Digi Solutions,E4,never studied by discovery,
 Enterprise Bot,E4,never studied by discovery,
+EnthuZiastic,E4,never studied by discovery,
 "Eqtechnologic India Private Limited,Pune",E4,never studied by discovery,
 Equisoft,E4,never studied by discovery,
 Eternal Robotics,E4,never studied by discovery,
 Eton Technologies,E4,never studied by discovery,
 Evolute Group,E4,never studied by discovery,
+Evoluz Global Solutions,E4,never studied by discovery,
 Execo,E4,never studied by discovery,
 EYEGLOBAL SOLUTIONS PVT. LTD.,E4,never studied by discovery,
 FDE Times,E4,never studied by discovery,
@@ -1596,27 +1647,42 @@ Fidelity International,E4,never studied by discovery,
 FiduraAI,E4,never studied by discovery,
 FlexTrade,E4,never studied by discovery,
 Flyde Digital,E4,never studied by discovery,
+Fortive,E4,never studied by discovery,
 Foundrings LLP,E4,never studied by discovery,
+Frank Darling,E4,never studied by discovery,
 Fydelup,E4,never studied by discovery,
 GalaxEye,E4,never studied by discovery,
+GLA University,E4,never studied by discovery,
 GoGHL.ai,E4,never studied by discovery,
+Gramik®,E4,never studied by discovery,
 Grapes Worldwide,E4,never studied by discovery,
+GreatWorks Technologies,E4,never studied by discovery,
 Greenlantern,E4,never studied by discovery,
 Groxifi,E4,never studied by discovery,
+h2o.ai,E4,never studied by discovery,
+Hemitz Media Pvt Ltd,E4,never studied by discovery,
 High Scale,E4,never studied by discovery,
 Hire Wings,E4,never studied by discovery,
 HireFlexperts,E4,never studied by discovery,
+Hive Pro,E4,never studied by discovery,
 Home Credit India,E4,never studied by discovery,
 Homeyhuts,E4,never studied by discovery,
 HPE Aruba Networking,E4,never studied by discovery,
+Human Capitalists,E4,never studied by discovery,
+Hyre,E4,never studied by discovery,
 IDFC FIRST Bank,E4,never studied by discovery,
 IDX™,E4,never studied by discovery,
 India's Future Investors - Money Entertainment Reality Show,E4,never studied by discovery,
 Info Origin Inc.,E4,never studied by discovery,
+Infohedron Consulting,E4,never studied by discovery,
+Infotechtion,E4,never studied by discovery,
 Ingram Micro,E4,never studied by discovery,
+Innovapptive Inc,E4,never studied by discovery,
 Intelex Technologies ULC,E4,never studied by discovery,
+IntelliSoft,E4,never studied by discovery,
 IntouchCX,E4,never studied by discovery,
 Ionixx Technologies,E4,never studied by discovery,
+Ipsator,E4,never studied by discovery,
 IQWorks,E4,never studied by discovery,
 Iron Mountain,E4,never studied by discovery,
 Isomorph AI,E4,never studied by discovery,
@@ -1627,25 +1693,40 @@ Jefferies,E4,never studied by discovery,
 Jeppesen ForeFlight,E4,never studied by discovery,
 JobSPhere,E4,never studied by discovery,
 KAALO,E4,never studied by discovery,
+King Deux Search & Consulting,E4,never studied by discovery,
 Kipplo,E4,never studied by discovery,
+KLDiscovery,E4,never studied by discovery,
 KLIP,E4,never studied by discovery,
+Kubegrade,E4,never studied by discovery,
 L7 Informatics,E4,never studied by discovery,
 L7Commerce,E4,never studied by discovery,
+Lamipak,E4,never studied by discovery,
 "Learning in Geography, Humanities, Technology and Science (LIGHTS)",E4,never studied by discovery,
 Learning Routes,E4,never studied by discovery,
 LearnTube.ai,E4,never studied by discovery,
+Lexiphoria Talent Solutions,E4,never studied by discovery,
+Lifelancer,E4,never studied by discovery,
 LiveRamp,E4,never studied by discovery,
 Locus,E4,never studied by discovery,
 LuLu Group India,E4,never studied by discovery,
 LuminAI Health,E4,never studied by discovery,
+Lumiq,E4,never studied by discovery,
 Lyzr AI,E4,never studied by discovery,
-Manufex,E4,never studied by discovery,
+Marktine Technology Solutions Pvt Ltd,E4,never studied by discovery,
 Marrina Decisions,E4,never studied by discovery,
+Meazure Learning,E4,never studied by discovery,
 Medline,E4,never studied by discovery,
+Medtronic,E4,never studied by discovery,
 Mellow Vault,E4,never studied by discovery,
+MetaMatrix Solutions Private Limited,E4,never studied by discovery,
+Microcom,E4,never studied by discovery,
+Milliman India,E4,never studied by discovery,
 "Mindset Consulting, LLC",E4,never studied by discovery,
+Minfy Technologies,E4,never studied by discovery,
 Moolya,E4,never studied by discovery,
+Moviemart Movie,E4,never studied by discovery,
 Mrsool,E4,never studied by discovery,
+MSD,E4,never studied by discovery,
 MyCareernet,E4,never studied by discovery,
 Mydbops,E4,never studied by discovery,
 myKaarma,E4,never studied by discovery,
@@ -1653,32 +1734,50 @@ Neolytix,E4,never studied by discovery,
 Netomi,E4,never studied by discovery,
 NetSfere,E4,never studied by discovery,
 New Media Holding,E4,never studied by discovery,
+NextWave Consulting,E4,never studied by discovery,
+Nirvana Insurance,E4,never studied by discovery,
 NodeShift,E4,never studied by discovery,
 NOV,E4,never studied by discovery,
+NOVEXIS Inc,E4,never studied by discovery,
 Nutrabay,E4,never studied by discovery,
 Nxt9.com,E4,never studied by discovery,
+Omnistrate,E4,never studied by discovery,
+One MG,E4,never studied by discovery,
 OneForma,E4,never studied by discovery,
 Onehook,E4,never studied by discovery,
 Outcomes®,E4,never studied by discovery,
 Outsourced Pro Global,E4,never studied by discovery,
+Overture Rede,E4,never studied by discovery,
 OwnThriveProner,E4,never studied by discovery,
 Oxydata Software Sdn Bhd,E4,never studied by discovery,
 PaisaSmart,E4,never studied by discovery,
+Parexel,E4,never studied by discovery,
+Particle41,E4,never studied by discovery,
 Partner One Capital,E4,never studied by discovery,
 Patch Line Technologies,E4,never studied by discovery,
 peopleHum,E4,never studied by discovery,
 PFI Innovation Centre India,E4,never studied by discovery,
 PHP Experts India,E4,never studied by discovery,
+Playo,E4,never studied by discovery,
+Pontoonglobal,E4,never studied by discovery,
 PradeepIT Consulting Services Pvt Ltd,E4,never studied by discovery,
+PrettyWP,E4,never studied by discovery,
+Prilix Labs,E4,never studied by discovery,
 Primetrace,E4,never studied by discovery,
 Prosperity Wealth Management Pvt. Ltd. (India),E4,never studied by discovery,
 QAD,E4,never studied by discovery,
+Qrusible Talent Network,E4,never studied by discovery,
+Quantum Strides LLC,E4,never studied by discovery,
 Quorum Software,E4,never studied by discovery,
+Raks IT Solutions Pvt Ltd,E4,never studied by discovery,
 Rapid7,E4,never studied by discovery,
+Recrosoft Technologies,E4,never studied by discovery,
 Recruiterflow,E4,never studied by discovery,
+Red Falcon,E4,never studied by discovery,
 REDANGLO®,E4,never studied by discovery,
 RekNomics,E4,never studied by discovery,
 ReLearn Labs,E4,never studied by discovery,
+RemotePeople,E4,never studied by discovery,
 Rezifi,E4,never studied by discovery,
 Rightsline,E4,never studied by discovery,
 Ritually,E4,never studied by discovery,
@@ -1687,36 +1786,49 @@ Roe & Trulla,E4,never studied by discovery,
 Runmap Infotech Private Ltd.,E4,never studied by discovery,
 RX Global,E4,never studied by discovery,
 RYNO MOBILITY TECH PVT LTD,E4,never studied by discovery,
+Sanelo,E4,never studied by discovery,
 Sanofi,E4,never studied by discovery,
+Santa Browser,E4,never studied by discovery,
 Save8,E4,never studied by discovery,
-Schrödinger,E4,never studied by discovery,
 SE Mentor Solutions,E4,never studied by discovery,
 Seceon Inc.,E4,never studied by discovery,
 Seclore,E4,never studied by discovery,
+ServCrust,E4,never studied by discovery,
 setlmint.com,E4,never studied by discovery,
 Sherweb,E4,never studied by discovery,
 SHIELD,E4,never studied by discovery,
 SHRIRAM GENERAL INSURANCE CO. LTD.,E4,never studied by discovery,
+Shuru,E4,never studied by discovery,
+Shyphan AI Solutions,E4,never studied by discovery,
 Sirion,E4,never studied by discovery,
+SLB,E4,never studied by discovery,
 Snapscale,E4,never studied by discovery,
+Softkode Technologies,E4,never studied by discovery,
 SOTI,E4,never studied by discovery,
 Southwest Airlines India Global Innovation Center,E4,never studied by discovery,
-SRS Consulting Inc,E4,never studied by discovery,
+Spektra Systems,E4,never studied by discovery,
 StackBOX,E4,never studied by discovery,
 Stealth Indian Startup,E4,never studied by discovery,
 Storm Finance,E4,never studied by discovery,
 Styli,E4,never studied by discovery,
 super.money,E4,never studied by discovery,
+Supersourcing,E4,never studied by discovery,
 Syneos Health,E4,never studied by discovery,
 Sysfort Inc.,E4,never studied by discovery,
 Taazaa Inc,E4,never studied by discovery,
+Tandems,E4,never studied by discovery,
 Tarento Group,E4,never studied by discovery,
 Tata Technologies,E4,never studied by discovery,
+TD SYNNEX,E4,never studied by discovery,
 Techdome,E4,never studied by discovery,
+TexAu,E4,never studied by discovery,
+Thakral One,E4,never studied by discovery,
 The Magnum Ice Cream Company,E4,never studied by discovery,
 THG Ingenuity,E4,never studied by discovery,
 Tilicho Labs,E4,never studied by discovery,
+TinyPal,E4,never studied by discovery,
 Tipstat®,E4,never studied by discovery,
+TP,E4,never studied by discovery,
 Tracqd,E4,never studied by discovery,
 Trafigura,E4,never studied by discovery,
 Trigent Software - Professional Services,E4,never studied by discovery,
@@ -1724,14 +1836,22 @@ Trilegal,E4,never studied by discovery,
 troveo,E4,never studied by discovery,
 True Balance,E4,never studied by discovery,
 Tsenta (YC S26),E4,never studied by discovery,
+TÜV SÜD,E4,never studied by discovery,
 UBQ Group,E4,never studied by discovery,
 Upcar.ai,E4,never studied by discovery,
+Vaero,E4,never studied by discovery,
 Value Creed,E4,never studied by discovery,
 Vashishtha Research Private Limited,E4,never studied by discovery,
+Victoria Metrics Inc,E4,never studied by discovery,
+Vispero,E4,never studied by discovery,
+vVents,E4,never studied by discovery,
 Wavelyt,E4,never studied by discovery,
 Whipl,E4,never studied by discovery,
+Wing Assistant,E4,never studied by discovery,
+WiselyWise,E4,never studied by discovery,
 WorkinVirtual,E4,never studied by discovery,
 Xfactor Talent,E4,never studied by discovery,
+xhawk,E4,never studied by discovery,
 Yotuh Energy,E4,never studied by discovery,
 Yubi Markets,E4,never studied by discovery,
 Zelis,E4,never studied by discovery,
@@ -1740,6 +1860,7 @@ Zeno HR,E4,never studied by discovery,
 Zimmer Biomet,E4,never studied by discovery,
 Zippee,E4,never studied by discovery,
 Zoca,E4,never studied by discovery,
+Zycus,E4,never studied by discovery,
 Zyte,E4,never studied by discovery,
 5ire,F-dead,"5ire.org and www.5ire.org return Cloudflare 530 / error 1016 (origin DNS gone) on 2 tries; Sifted reported the crypto startup's collapse, aggregators report the site offline since 2026 and no network commits for a year.",
 Absolute Foods,F-dead,dead: HTTP 404,
