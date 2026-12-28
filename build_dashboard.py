@@ -50,6 +50,11 @@ def job(r, kind):
             "family": r.get("role_family") or "core", "listed": r.get("listed_open", "")}
 
 
+def live_postings(jobs):
+    return [[j["company"], j["title"], j["location"], j["url"], *j["otherLinks"]]
+            for j in jobs if j["inLatest"]]
+
+
 def render_page(template, title, data):
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return template.replace("__PAGE_TITLE__", title).replace("/*__DATA__*/null", payload)
@@ -86,11 +91,11 @@ def main(*, postings=None, exclude=None):
     template = (ROOT / "dashboard_template.html").read_text()
     data = {"generated": date, "counts": counts}
     write_atomic(ROOT / "rejected.html", render_page(template, "Excluded jobs", data | {
-        "page": "excluded", "jobs": excluded, "companies": [],
+        "page": "excluded", "jobs": excluded, "companies": [], "peerLiveJobs": live_postings(current),
         "fitMax": sum(weight for key, weight in crawl.WEIGHTS.items() if key != "pay"),
     }))
     write_atomic(ROOT / "dashboard.html", render_page(template, "Job Search Tracker", data | {
-        "jobs": list(archive.values()), "companies": bank,
+        "jobs": list(archive.values()), "companies": bank, "peerLiveJobs": live_postings(excluded),
     }))
     print(f"dashboard.html: {len(jobs)} shortlist, {len(leads)} leads, {len(archive) - len(current)} archived, "
           f"{len(bank)} companies (crawl {date})")

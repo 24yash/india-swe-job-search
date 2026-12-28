@@ -203,8 +203,16 @@ const placeOf = j => j.city === "Other India" ? j.location.split(/[,(]/)[0].trim
 const keyOf = j => [j.company, j.title, j.location].join("|").toLowerCase().replace(/\s+/g, " ").trim();
 const byUrl = Object.fromEntries(DATA.jobs.map(j => [j.url, j]));
 const liveJobs = DATA.jobs.filter(j => j.inLatest);
-const liveUrls = new Set(liveJobs.flatMap(j => [j.url, ...(j.otherLinks || [])]));
-const keyCount = {}; liveJobs.forEach(j => { const k = keyOf(j); keyCount[k] = (keyCount[k] || 0) + 1; });
+const liveUrls = new Set();
+const keyCount = {};
+for (const [company, title, location, ...urls] of [
+  ...liveJobs.map(j => [j.company, j.title, j.location, j.url, ...(j.otherLinks || [])]),
+  ...(DATA.peerLiveJobs || []),
+]) {
+  urls.forEach(url => liveUrls.add(url));
+  const k = keyOf({ company, title, location });
+  keyCount[k] = (keyCount[k] || 0) + 1;
+}
 const NONE = { status: "Not applied", comment: "" };
 let byKey = {};
 const reindex = () => { byKey = {}; Object.entries(marks).forEach(([u, m]) => { if (m.key && !liveUrls.has(u)) byKey[m.key] = m; }); };
