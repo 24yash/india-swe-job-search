@@ -4,19 +4,20 @@
  "source_baseline": "2026-12-25",
  "shortlist": {
   "before": 756,
-  "now": 717
+  "now": 714
  },
  "leads": {
   "before": 866,
   "now": 794
  },
- "added": 58,
- "added_never_seen_before": 50,
+ "added": 85,
+ "added_never_seen_before": 77,
  "added_seen_in_older_runs": 8,
  "moved_lead_to_shortlist": 0,
  "moved_shortlist_to_lead": 2,
  "left": {
   "closed: no longer on the company's board": 157,
+  "closed on LinkedIn (checked)": 30,
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 10,
   "still listed, now filtered out: pay below bar at this level": 1,
   "source failed, last good read too old to carry": 1
@@ -121,6 +122,10 @@
   ],
   [
    "Bright Money",
+   1
+  ],
+  [
+   "Curefit",
    1
   ],
   [
@@ -273,6 +278,18 @@
    "source": "ION",
    "before": 109,
    "now": 107,
+   "delta": -2
+  },
+  {
+   "source": "LinkedIn company sweep",
+   "before": 295,
+   "now": 293,
+   "delta": -2
+  },
+  {
+   "source": "LinkedIn search",
+   "before": 884,
+   "now": 882,
    "delta": -2
   },
   {
@@ -1923,6 +1940,188 @@
     "was": "lead"
    }
   ],
+  "closed on LinkedIn (checked)": [
+   {
+    "company": "JPMorgan Chase & Co.",
+    "title": "Software Engineer II - Java Spring Boot + React + AWS",
+    "url": "https://www.linkedin.com/jobs/view/4506173019/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Curefit",
+    "title": "SDE 2",
+    "url": "https://www.linkedin.com/jobs/view/4492602288/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Wayfair",
+    "title": "Software Engineer II, Platforms",
+    "url": "https://www.linkedin.com/jobs/view/4495592142/",
+    "was": "shortlist"
+   },
+   {
+    "company": "Loylogic",
+    "title": "Java Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495458640/",
+    "was": "lead"
+   },
+   {
+    "company": "Ebitaus",
+    "title": "Software Engineer (Java Developer)",
+    "url": "https://www.linkedin.com/jobs/view/4504685413/",
+    "was": "lead"
+   },
+   {
+    "company": "Whipl",
+    "title": "Java Developer",
+    "url": "https://www.linkedin.com/jobs/view/4505209982/",
+    "was": "lead"
+   },
+   {
+    "company": "Whipl",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503671629/",
+    "was": "lead"
+   },
+   {
+    "company": "AiStrike",
+    "title": "Backend Developer",
+    "url": "https://www.linkedin.com/jobs/view/4495093745/",
+    "was": "lead"
+   },
+   {
+    "company": "Bohronix Technologies Private Limited",
+    "title": "Java Developer (Remote) 0 to 3 Years Experience",
+    "url": "https://www.linkedin.com/jobs/view/4504230832/",
+    "was": "lead"
+   },
+   {
+    "company": "CredHive",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496322217/",
+    "was": "lead"
+   },
+   {
+    "company": "CloudLIMS",
+    "title": "React.js Developer",
+    "url": "https://www.linkedin.com/jobs/view/4495015580/",
+    "was": "lead"
+   },
+   {
+    "company": "Recrew AI",
+    "title": "Forward Deployed Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4499392418/",
+    "was": "lead"
+   },
+   {
+    "company": "Star Software",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4491697786/",
+    "was": "lead"
+   },
+   {
+    "company": "Groxifi",
+    "title": "Junior nodejs developer",
+    "url": "https://www.linkedin.com/jobs/view/4503635991/",
+    "was": "lead"
+   },
+   {
+    "company": "Vanguard",
+    "title": "Application Engineer - I",
+    "url": "https://www.linkedin.com/jobs/view/4492046958/",
+    "was": "lead"
+   },
+   {
+    "company": "Criclive.in",
+    "title": "Junior AI Web Developer",
+    "url": "https://www.linkedin.com/jobs/view/4504268462/",
+    "was": "lead"
+   },
+   {
+    "company": "Stealth Indian Startup",
+    "title": "Forward Deployed Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493714955/",
+    "was": "lead"
+   },
+   {
+    "company": "Rocket India",
+    "title": "Software Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4492968763/",
+    "was": "lead"
+   },
+   {
+    "company": "Lamipak",
+    "title": "Artificial Intelligence Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4489556214/",
+    "was": "lead"
+   },
+   {
+    "company": "JobSPhere",
+    "title": "Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4505244534/",
+    "was": "lead"
+   },
+   {
+    "company": "Cyvica Foundation",
+    "title": "Software Engineer - Web & Application Development",
+    "url": "https://www.linkedin.com/jobs/view/4504249674/",
+    "was": "lead"
+   },
+   {
+    "company": "Career Update",
+    "title": "Java Developer",
+    "url": "https://www.linkedin.com/jobs/view/4503350733/",
+    "was": "lead"
+   },
+   {
+    "company": "Simplismart",
+    "title": "Full Stack Engineer – Data Platform",
+    "url": "https://www.linkedin.com/jobs/view/4502310550/",
+    "was": "lead"
+   },
+   {
+    "company": "One MG",
+    "title": "WordPress Developer",
+    "url": "https://www.linkedin.com/jobs/view/4495095892/",
+    "was": "lead"
+   },
+   {
+    "company": "TinyPal",
+    "title": "Applied AI Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503596595/",
+    "was": "lead"
+   },
+   {
+    "company": "Cerebel Robotics",
+    "title": "Founding Engineer - Robot Perception and Data",
+    "url": "https://www.linkedin.com/jobs/view/4505209020/",
+    "was": "lead"
+   },
+   {
+    "company": "Collegedunia",
+    "title": "Python Developer (Tier1 B.Tech College) - Walkin",
+    "url": "https://www.linkedin.com/jobs/view/4494503425/",
+    "was": "lead"
+   },
+   {
+    "company": "Onehook",
+    "title": "Back End Developer",
+    "url": "https://www.linkedin.com/jobs/view/4491931525/",
+    "was": "lead"
+   },
+   {
+    "company": "Recrew AI",
+    "title": "Founding Engineer ( Backend)",
+    "url": "https://www.linkedin.com/jobs/view/4500664706/",
+    "was": "lead"
+   },
+   {
+    "company": "Recrew AI",
+    "title": "Artificial Intelligence Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497299456/",
+    "was": "lead"
+   }
+  ],
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": [
    {
     "company": "Blue Yonder",
@@ -2109,6 +2308,13 @@
    "score": 55
   },
   {
+   "company": "PUMA Group",
+   "title": "Software Engineer I (Backend)",
+   "url": "https://www.linkedin.com/jobs/view/4490364317/",
+   "pay_conf": "Unverified",
+   "score": 52
+  },
+  {
    "company": "myKaarma",
    "title": "Software Developer I",
    "url": "https://ats.rippling.com/mykaarma/jobs/854ee9f5-885b-4c76-8e6f-0330a11cdc54",
@@ -2130,18 +2336,18 @@
    "score": 51
   },
   {
-   "company": "PUMA Group",
-   "title": "Software Engineer I (Backend)",
-   "url": "https://www.linkedin.com/jobs/view/4490364317/",
-   "pay_conf": "Unverified",
-   "score": 48
-  },
-  {
    "company": "myKaarma",
    "title": "Software Developer II",
    "url": "https://ats.rippling.com/mykaarma/jobs/0e1a516c-a374-43c6-9aa5-ea92faf1f15b",
    "pay_conf": "Unverified",
    "score": 48
+  },
+  {
+   "company": "PUMA Group",
+   "title": "Software Engineer I (Backend) - Consumer Intelligence & Engagement",
+   "url": "https://www.linkedin.com/jobs/view/4487299117/",
+   "pay_conf": "Unverified",
+   "score": 47
   },
   {
    "company": "DHL",
@@ -2151,11 +2357,25 @@
    "score": 46
   },
   {
+   "company": "BEMI PRIME",
+   "title": "Junior Backend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505570059/",
+   "pay_conf": "Unverified",
+   "score": 46
+  },
+  {
    "company": "AidenAI",
    "title": "Java Developer",
    "url": "https://aidenai.keka.com/careers/jobdetails/170314",
    "pay_conf": "Unverified",
    "score": 46
+  },
+  {
+   "company": "JioStar",
+   "title": "Software Development Engineer II, Fullstack - GenAI",
+   "url": "https://www.linkedin.com/jobs/view/4499857154/",
+   "pay_conf": "Unverified",
+   "score": 45
   },
   {
    "company": "GreyLabs AI",
@@ -2172,9 +2392,23 @@
    "score": 44
   },
   {
-   "company": "PUMA Group",
-   "title": "Software Engineer I (Backend) - Consumer Intelligence & Engagement",
-   "url": "https://www.linkedin.com/jobs/view/4487299117/",
+   "company": "Miamin Systems",
+   "title": "Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504778362/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
+   "company": "WorkGraph",
+   "title": "Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505291349/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
+   "company": "Miamin Systems",
+   "title": "Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504768851/",
    "pay_conf": "Unverified",
    "score": 43
   },
@@ -2186,6 +2420,20 @@
    "score": 43
   },
   {
+   "company": "MSD",
+   "title": "Associate Specialist, AI Engineer Agentic Products-FDE",
+   "url": "https://www.linkedin.com/jobs/view/4503973673/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "MSD",
+   "title": "Associate Specialist - AI Engineer, Agentic Products-FDE",
+   "url": "https://www.linkedin.com/jobs/view/4503724782/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
    "company": "AidenAI",
    "title": "Junior AIML Engineer",
    "url": "https://aidenai.keka.com/careers/jobdetails/113970",
@@ -2193,11 +2441,32 @@
    "score": 42
   },
   {
+   "company": "Nest Builders Inc",
+   "title": "Laravel Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506616101/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
    "company": "PUMA Group",
    "title": "Software Engineer II (Backend) - Consumer Intelligence & Engagement",
    "url": "https://about.puma.com/en/jobs/software-engineer-ii-backend-consumer-intelligence-engagement-r44976",
    "pay_conf": "Unverified",
    "score": 41
+  },
+  {
+   "company": "India's Future Investors - Money Entertainment Reality Show",
+   "title": "Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505511303/",
+   "pay_conf": "Unverified",
+   "score": 40
+  },
+  {
+   "company": "CXO Inc",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504758199/",
+   "pay_conf": "Unverified",
+   "score": 40
   },
   {
    "company": "Turgon",
@@ -2214,6 +2483,20 @@
    "score": 39
   },
   {
+   "company": "Peacock Wholesale io",
+   "title": "Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504769947/",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
+   "company": "Duruper",
+   "title": "Back End Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504784330/",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
    "company": "Global Payments Inc.",
    "title": "Software Engineer (3-6 Years, Java Backend Developer)",
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer--3-6-Years--Java-Backend-Developer-_R0079296",
@@ -2221,11 +2504,74 @@
    "score": 39
   },
   {
+   "company": "Recrui8",
+   "title": "Backend Developer - Java & Spring Boot Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4506679380/",
+   "pay_conf": "Unverified",
+   "score": 38
+  },
+  {
+   "company": "RiVirtual UAE",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504741961/",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
+   "company": "JobSPhere",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505554714/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
+   "company": "Talentmatics",
+   "title": "Backend Developer (Python & Microservices)",
+   "url": "https://www.linkedin.com/jobs/view/4505549933/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
+   "company": "AI Vidya",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504763076/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
+   "company": "CargoClave",
+   "title": "Software Development Engineer (SDE)",
+   "url": "https://www.linkedin.com/jobs/view/4504418336/",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
    "company": "Quikchex",
    "title": "Ruby on Rails Engineer",
    "url": "https://himalayas.app/companies/quikchex/jobs/ruby-on-rails-engineer?utm_source=api",
    "pay_conf": "Unverified",
    "score": 36
+  },
+  {
+   "company": "Talent to Opportunity",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506682581/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "Vanguard",
+   "title": "Application Engineer - II",
+   "url": "https://www.linkedin.com/jobs/view/4500495008/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "RiVirtual India",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504761159/",
+   "pay_conf": "Unverified",
+   "score": 35
   },
   {
    "company": "DHL",
@@ -2238,6 +2584,27 @@
    "company": "DHL",
    "title": "Data Engineer & Analyst – Data Pipelines & Analytics (Backend)",
    "url": "https://careers.dhl.com/eu/tr/job/DPDHGLOBALAV398728TREUEXTERNAL/Data-Engineer-Analyst-Data-Pipelines-Analytics-Backend",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "Outcomes®",
+   "title": "Software Engineer- II",
+   "url": "https://www.linkedin.com/jobs/view/4502912970/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "India's Future Investors - Money Entertainment Reality Show",
+   "title": "Python Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505541515/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "JobSPhere",
+   "title": "MERN Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505568067/",
    "pay_conf": "Unverified",
    "score": 34
   },
@@ -2284,11 +2651,25 @@
    "score": 33
   },
   {
+   "company": "Abacus.AI",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503846292/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
    "company": "Cardboard",
    "title": "Backend Engineer",
    "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
    "pay_conf": "Unverified",
    "score": 33
+  },
+  {
+   "company": "MyCareernet",
+   "title": "Backend Golang_107418",
+   "url": "https://www.linkedin.com/jobs/view/4502524297/",
+   "pay_conf": "Unverified",
+   "score": 32
   },
   {
    "company": "Cardboard",
@@ -2380,6 +2761,13 @@
    "url": "https://binary.so/BOpc6aL",
    "pay_conf": "Unverified",
    "score": 29
+  },
+  {
+   "company": "TP",
+   "title": "Customer Support Executive (Backend Process)",
+   "url": "https://www.linkedin.com/jobs/view/4496342762/",
+   "pay_conf": "Unverified",
+   "score": 28
   },
   {
    "company": "GreyLabs AI",
