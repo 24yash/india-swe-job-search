@@ -11112,17 +11112,6 @@
   "found_by": "Public startup watchlist board (25 Dec 2026)"
  },
  {
-  "name": "Cybrilla",
-  "ats": "portal",
-  "slug": "cybrilla",
-  "type": "Product startup",
-  "quality": 8,
-  "pay": "unclear",
-  "pay_note": "Verify compensation",
-  "portal": "recruiterbox",
-  "found_by": "Public startup watchlist board (25 Dec 2026)"
- },
- {
   "name": "Dreamteam",
   "ats": "portal",
   "slug": "dreamteam",
@@ -11344,8 +11333,8 @@
   "ats": "workday",
   "type": "Supply-chain software MNC (Panasonic)",
   "quality": 10,
-  "pay": "likely",
-  "pay_note": "Levels.fyi India SE1 15.4, SE2 20.9 LPA median TC (checked 4 Dec 2026)",
+  "pay": "unclear",
+  "pay_note": "Levels.fyi India average total pay: Associate SE 12.9 LPA, SE I 15.3 LPA, SE II 21.1 LPA. Verify pay for unlevelled and SE II postings (checked 28 Dec 2026).",
   "tenant": "jda",
   "wd": "wd5",
   "site": "JDA_Careers",
@@ -11357,8 +11346,8 @@
   "slug": "brightmoney",
   "type": "Consumer fintech startup (Bengaluru)",
   "quality": 9,
-  "pay": "likely",
-  "pay_note": "Levels.fyi India SE median TC 22.9 LPA, no level split (checked 13 Dec 2026)",
+  "pay": "unclear",
+  "pay_note": "Levels.fyi India SWE median 23.0 LPA total across levels. Verify the individual role (checked 28 Dec 2026).",
   "portal": "kula",
   "found_by": "Verified employer or accelerator board (28 Dec 2026)"
  },
