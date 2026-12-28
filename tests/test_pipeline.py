@@ -193,7 +193,7 @@ crawl.save_raw("LinkedIn search", [
     mk("Amazon Web Services (AWS)", "Software Development Engineer II", "li-alias"),  # alias dup -> drop
     mk("Staffing Co", "Software Engineer II", "li-staff"),                          # excluded firm -> drop
 ])
-build_dashboard.main = lambda: None  # page building is covered in the end-to-end test
+build_dashboard.main = lambda **kwargs: None  # page building is covered in the end-to-end test
 crawl.evaluate_all(ctx, quiet=True)
 rows = list(csv.DictReader(open(tmp / "output" / f"jobs-{crawl.TODAY}.csv"))) + \
        list(csv.DictReader(open(tmp / "output" / f"leads-unverified-pay-{crawl.TODAY}.csv")))

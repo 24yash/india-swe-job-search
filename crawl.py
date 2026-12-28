@@ -1575,6 +1575,26 @@ def score_parts(stack, level, pay_frac, quality, fresh):
     return {k: WEIGHTS[k] * raw[k] for k in ("pay", "level", "company", "stack", "fresh")}
 
 
+def experience_requirements(job):
+    reviewed = REVIEWED.get(job.url, {})
+    years, _ = min_experience(job.text)
+    asked, snippet = typical_experience(job.text)  # for ranking and display; `years` alone decides keep/drop
+    m = re.search(r"(\d{1,2})\s*(?:\+|-|–|to)\s*(?:\d{1,2}\s*)?(?:years?|yrs?)|(\d{1,2})\s*(?:-|–|to)\s*\d{1,2}\s*y\b", job.title, re.I)
+    if m:  # "4 to 8 years" (or the range "3-6 Y") in the title beats boilerplate in the body
+        years = asked = int(m.group(1) or m.group(2))
+        snippet = job.title
+    if reviewed.get("years") is not None:
+        years = asked = reviewed["years"]
+        snippet = reviewed.get("evidence", snippet)
+    minimum = job.meta.get("min_years")
+    if minimum is not None:
+        if years is None or years < minimum:
+            years = minimum
+        if asked is None or asked < minimum:
+            asked, snippet = minimum, f"Minimum experience: {minimum}+ years"
+    return years, asked, snippet
+
+
 def evaluate(job, company, max_age):
     if "<" in job.company or len(job.company) > 120:
         return None, "malformed company name (parser)"
@@ -1603,21 +1623,7 @@ def evaluate(job, company, max_age):
         return None, mode
     if re.search(PROFILE["exclude_text"], job.text, re.I) or re.search(r"intern|contract|temporary", (job.meta.get("commitment") or "") + (job.meta.get("employmentType") or ""), re.I):
         return None, "contract/intern/temporary"
-    years, snippet = min_experience(job.text)
-    asked, snippet = typical_experience(job.text)  # for ranking and display; `years` alone decides keep/drop
-    m = re.search(r"(\d{1,2})\s*(?:\+|-|–|to)\s*(?:\d{1,2}\s*)?(?:years?|yrs?)|(\d{1,2})\s*(?:-|–|to)\s*\d{1,2}\s*y\b", job.title, re.I)
-    if m:  # "4 to 8 years" (or the range "3-6 Y") in the title beats boilerplate in the body
-        years = asked = int(m.group(1) or m.group(2))
-        snippet = job.title
-    if reviewed.get("years") is not None:
-        years = asked = reviewed["years"]
-        snippet = reviewed.get("evidence", snippet)
-    minimum = job.meta.get("min_years")
-    if minimum is not None:
-        if years is None or years < minimum:
-            years = minimum
-        if asked is None or asked < minimum:
-            asked, snippet = minimum, f"Minimum experience: {minimum}+ years"
+    years, asked, snippet = experience_requirements(job)
     if years is not None and years > PROFILE["max_min_years"]:
         return None, f"{years}+ yrs asked"
     if stretch_title(job.title) and re.search(PROFILE["title"].get("exclude_level", r"(?!)"), re.sub(r"\s+", " ", job.title.lower())) \
@@ -2311,7 +2317,7 @@ def _evaluate_all(ctx, quiet=False):
     except Exception as e:  # noqa: BLE001
         print(f"changes report skipped: {type(e).__name__}: {e}", file=sys.stderr, flush=True)
     report.main([])
-    build_dashboard.main()
+    build_dashboard.main(postings=best)
     if not quiet:
         print(f"\n{len(keep)} roles, {len(leads)} leads, {len(rejected)} rejected, {len(errors)} sources with problems "
               f"-> dashboard.html rebuilt", file=sys.stderr, flush=True)
