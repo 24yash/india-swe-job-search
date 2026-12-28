@@ -27,8 +27,9 @@ Keys:
         no key depends on card order; a unique title keeps its plain "#<slug>" key; an exact repeat (same title, same
         place) is the same role, shown once.
   fetch_detail: a selector for the description on the linked job page (Atomicwork: "div.jd_wrapper"), read only
-        for fitting India roles that have their own link; true reads the page's <main> (else the whole page). A failed
-        detail read keeps the card's own text.
+        for fitting India roles that have their own link; true reads the page's <main> (else the whole page).
+  detail_date: optional selector for a required posting date on that detail page. Read its datetime attribute or
+        text. If the date or page is unreadable, keep the posting as an unread stub until the next successful read.
 
 Selectors are a small CSS subset: tag, .class, #id, [attr], [attr=v], [attr*=v], [attr^=v], combined with
 descendant (space) and child (>) steps; "a, b" tries a then b. HTML comments, <script>, <style>, <svg> and
@@ -243,6 +244,8 @@ def fetch(c, h):
             if not href:
                 places.setdefault(slug(title), set()).add(slug(loc))
         seen = set()
+        failed = []
+        detail_date = c.get("detail_date")
         for title, loc, body, href in rows:
             key = slug(title)
             if not href and len(places[key]) > 1:
@@ -250,6 +253,7 @@ def fetch(c, h):
             if (href or key) in seen:
                 continue  # the same role shown twice (desktop and mobile copies)
             seen.add(href or key)
+            posted, meta = None, {}
             if href and c.get("fetch_detail"):
                 try:
                     time.sleep(c.get("delay", 1))
@@ -257,7 +261,18 @@ def fetch(c, h):
                     sel = c["fetch_detail"] if isinstance(c["fetch_detail"], str) else "main"
                     main = next(iter(select(detail, sel)), detail)
                     body = clean(h, text(main)) or body
-                except Exception:
-                    pass  # the card's own text stands in
-            yield h.Job(c["name"], title, loc, href or f"{url.split('#')[0]}#{key}", None, body,
-                        remote=bool(re.search(r"\bremote\b", loc, re.I)))
+                    if detail_date:
+                        stamp = next(iter(select(detail, detail_date)), None)
+                        posted = h.parse_ts(stamp.attrs.get("datetime") or text(stamp)) if stamp else None
+                        if not posted:
+                            raise ValueError("Missing posting date on careers detail page")
+                except Exception as exc:
+                    if detail_date:
+                        if h.posting_gone(exc):
+                            continue
+                        h.detail_failed(failed, "Career cards", exc)
+                        meta["detail"] = "unread"
+            yield h.Job(c["name"], title, loc, href or f"{url.split('#')[0]}#{key}", posted, body,
+                        remote=bool(re.search(r"\bremote\b", loc, re.I)), meta=meta)
+        if failed:
+            h.raise_if_failed(failed)
