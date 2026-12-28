@@ -1,5 +1,29 @@
 {
   "listings": {
+    "https://wellfound.com/jobs/5199965-ai-engineer-agents": {
+      "company": "Manufex",
+      "title": "AI Engineer, Agents",
+      "location": "Bengaluru",
+      "checked": "2026-12-28",
+      "kind": "posted",
+      "low": 2500000,
+      "high": 5000000,
+      "currency": "INR",
+      "note": "Employer listing estimates annual fixed pay by experience. Equity is additional.",
+      "source": "https://wellfound.com/jobs/5199965-ai-engineer-agents"
+    },
+    "https://wellfound.com/jobs/5199979-software-engineer-manufexos": {
+      "company": "Manufex",
+      "title": "Software Engineer, ManufexOS",
+      "location": "Bengaluru",
+      "checked": "2026-12-28",
+      "kind": "posted",
+      "low": 2000000,
+      "high": 4000000,
+      "currency": "INR",
+      "note": "Employer listing estimates annual fixed pay by experience. Equity is additional.",
+      "source": "https://wellfound.com/jobs/5199979-software-engineer-manufexos"
+    },
     "https://jobs.lever.co/omnidian/e4bd2d30-9fb0-443f-a7c6-628851828074": {
       "company": "Omnidian",
       "title": "Software Engineer I/II",

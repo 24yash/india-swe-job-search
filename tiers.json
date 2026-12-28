@@ -1691,7 +1691,17 @@
    "type": "Fintech infra (API banking)",
    "quality": 10,
    "pay": "unclear",
-   "pay_note": "Bands vary"
+   "pay_note": "Glassdoor SDE I India submissions at 1–3 years: about 7–15 LPA total. Verify other levels independently (checked 28 Dec 2026).",
+   "below_title": "\\b(?:sde|software\\s+(?:development\\s+)?engineer(?:\\s*\\(sde\\))?|software\\s+developer)\\s*[-–]?\\s*(?:1|i)\\b(?!\\s*(?:/|[-–])\\s*(?:2|ii)\\b)",
+   "pay_source": "https://www.glassdoor.co.in/Salary/M2P-Fintech-SDE-1-Chennai-Salaries-EJI_IE2511799.0%2C11_KO12%2C17_IL.18%2C25_IC2833209.htm"
+  },
+  {
+   "name": "Cybrilla",
+   "type": "Product startup",
+   "quality": 8,
+   "pay": "below",
+   "pay_note": "Levels.fyi India SWE reported total pay: 10.9 LPA median, 15.5 LPA highest submission (checked 28 Dec 2026).",
+   "pay_source": "https://www.levels.fyi/companies/cybrilla/salaries/software-engineer"
   },
   {
    "name": "Setu",
@@ -11607,8 +11617,10 @@
    "name": "Blue Yonder",
    "type": "Supply-chain software MNC (Panasonic)",
    "quality": 10,
-   "pay": "likely",
-   "pay_note": "Levels.fyi India SE1 15.4, SE2 20.9 LPA median TC (checked 4 Dec 2026)"
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India average total pay: Associate SE 12.9 LPA, SE I 15.3 LPA, SE II 21.1 LPA. Verify pay for unlevelled and SE II postings (checked 28 Dec 2026).",
+   "below_title": "\\b(?:associate\\s+software\\s+engineer|(?:software\\s+engineer|sde)\\s*[-–]?\\s*(?:1|i)\\b(?!\\s*(?:/|[-–])\\s*(?:2|ii)\\b))\\b",
+   "pay_source": "https://www.levels.fyi/companies/blue-yonder/salaries/software-engineer/locations/india"
   },
   {
    "name": "Altrus AI",
@@ -12132,8 +12144,9 @@
    "name": "Bright Money",
    "type": "Consumer fintech startup (Bengaluru)",
    "quality": 9,
-   "pay": "likely",
-   "pay_note": "Levels.fyi India SE median TC 22.9 LPA, no level split (checked 13 Dec 2026)"
+   "pay": "unclear",
+   "pay_note": "Levels.fyi India SWE median 23.0 LPA total across levels. Verify the individual role (checked 28 Dec 2026).",
+   "pay_source": "https://www.levels.fyi/companies/bright-money/salaries/software-engineer"
   },
   {
    "name": "Zappyhire",

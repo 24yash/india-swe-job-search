@@ -62,6 +62,9 @@ for t in ("Senior Software Engineer", "Staff/Senior Software Engineer", "Senior/
 for t in ("Forward Deployed Strategist", "Software Development Manager", "Business Development Executive", "Tableau Developer", "Java L1 Support", "SDET", "QA Engineer", "Data Scientist"):
     check(f"excluded: {t}", fam(t) is None, fam(t))
 
+for title in ("APM/PM Backend", "APM / PM Frontend"):
+    check(f"product-management opening excluded: {title}", fam(title) is None)
+
 # The JD check: titles that don't say software need a software JD.
 check("generic title needs the JD check", crawl.needs_software_jd("Engineer - Target India", "generic"))
 check("MTS needs the JD check (hardware firms use it too)", crawl.needs_software_jd("Member of Technical Staff", "core"))
