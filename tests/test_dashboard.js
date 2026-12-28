@@ -10,9 +10,18 @@ const data = { generated: "2026-11-29", companies: [], jobs: [
   J("head", { title: "SDE", otherLinks: ["folded"] }),         // a group whose earlier head ("folded") was marked
   J("gone", { title: "Backend Engineer", inLatest: false }),   // closed posting that was marked …
   J("repost", { title: "Backend Engineer" }),                  // … and its single repost
+  J("lookalike", { title: "Platform Engineer" }),
+  J("split-repost", { title: "Data Engineer" }),
+], peerLiveJobs: [
+  ["Cisco", "Platform Engineer", "Bengaluru", "peer"],
+  ["Cisco", "Data Engineer", "Bengaluru", "peer-data"],
 ] };
 script = script.replace("/*__DATA__*/null", JSON.stringify(data));
 const store = { "jobsearch.marks.v1": JSON.stringify({ folded: { status: "Applied", comment: "", updated: "2026-11-20" }, gone: { status: "Interviewing", comment: "", key: "cisco|backend engineer|bengaluru", updated: "2026-11-21" } }) };
+const savedMarks = JSON.parse(store["jobsearch.marks.v1"]);
+savedMarks.peer = { status: "Applied", key: "cisco|platform engineer|bengaluru" };
+savedMarks["data-gone"] = { status: "Interviewing", key: "cisco|data engineer|bengaluru" };
+store["jobsearch.marks.v1"] = JSON.stringify(savedMarks);
 const el = () => new Proxy({ style: {}, dataset: {}, options: [], value: "", checked: false, hidden: false, classList: { add() {}, remove() {} }, addEventListener() {}, add() {}, querySelectorAll: () => [], querySelector: () => null, closest: () => null }, { get: (t, k) => k in t ? t[k] : (typeof k === "string" && k.startsWith("inner") ? "" : undefined), set: (t, k, v) => (t[k] = v, true) });
 const els = {};
 global.document = { getElementById: id => els[id] || (els[id] = el()), querySelectorAll: () => [], createElement: () => el() };
@@ -21,6 +30,8 @@ global.Option = function (t, v) { this.text = t; this.value = v; }; global.locat
 const overlap = new Function(script + `; $("pay").value = "Overlap"; return [jobRows().rows.map(j => j.url), renderJobs()];`)();
 require("node:assert/strict").deepEqual(overlap[0], ["range"]);
 require("node:assert/strict").match(overlap[1], /15–30 LPA/);
+const split = new Function(script + "; return [mark('lookalike').status, mark('split-repost').status];")();
+require("node:assert/strict").deepEqual(split, ["Not applied", "Not applied"]);
 const out = new Function(script + "; setMark('a', { status: 'Applied' }); return { a: mark('a').status, b: mark('b').status, head: mark('head').status, repost: mark('repost').status, rows: jobRows().rows.map(j => j.url) };")();
 const ok = out.a === "Applied" && out.b === "Not applied" && out.head === "Applied" && out.repost === "Interviewing" && !out.rows.includes("gone");
 console.log(ok ? "PASS" : "FAIL", JSON.stringify(out));
