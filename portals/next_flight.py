@@ -3,7 +3,7 @@ import json
 import re
 
 
-CHUNK = re.compile(r'<script>self\.__next_f\.push\((\[1,.*?\])\)</script>', re.S)
+CHUNK = re.compile(r'<script\b[^>]*>\s*self\.__next_f\.push\((\[1,.*?\])\)</script>', re.S)
 
 
 def payload(page):
@@ -20,16 +20,32 @@ def objects(stream, key):
     return rows
 
 
+
+TEXT_ROW = re.compile(rb"([0-9a-f]+):T([0-9a-f]+),")
+
+
 def text_value(value, stream):
     """Resolve a string or a byte-counted text record from the public payload."""
+    if value == "$undefined":
+        return ""
     ref = re.fullmatch(r"\$([0-9a-f]+)", value)
     if not ref:
         return value
     data = stream.encode()
-    marker = re.search(re.escape(ref[1].encode()) + rb":T([0-9a-f]+),", data)
-    if not marker:
-        raise ValueError("Posting description is missing from the public page")
-    end = marker.end() + int(marker[1], 16)
-    if end > len(data):
-        raise ValueError("Posting description is truncated")
-    return data[marker.end():end].decode()
+    wanted = ref[1].encode()
+    pos = 0
+    while pos < len(data):
+        row = TEXT_ROW.match(data, pos)
+        if row:
+            end = row.end() + int(row[2], 16)
+            if end > len(data):
+                raise ValueError("Posting description is truncated")
+            if row[1] == wanted:
+                return data[row.end():end].decode()
+            pos = end
+        else:
+            newline = data.find(b"\n", pos)
+            if newline < 0:
+                break
+            pos = newline + 1
+    raise ValueError("Posting description is missing from the public page")

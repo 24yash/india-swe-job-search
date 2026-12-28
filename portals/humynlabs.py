@@ -1,6 +1,6 @@
 """Read the public openings and descriptions embedded in Humyn Labs' careers page."""
 import re
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 
 from portals import cards, next_flight
 from portals.sitemap import Robots
@@ -14,16 +14,17 @@ def openings(body):
     return next_flight.objects(stream, "initialJobs"), stream
 
 
-
 def fetch(c, h):
     url = c["url"]
-    if not Robots.load(h.SESSION.get, url.split("/careers", 1)[0], h.UA["User-Agent"]).can_fetch(url):
+    parts = urlsplit(url)
+    host = f"{parts.scheme}://{parts.netloc}"
+    if not Robots.load(h.SESSION.get, host, h.UA["User-Agent"]).can_fetch(url):
         raise ValueError("Humyn Labs robots policy")
     page = cards.page_text(h, url)
     jobs, flight = openings(page)
     visible = {n.attrs["data-job-id"] for n in cards.select(cards.parse(page), "li[data-job-id]")}
     public = [job for job in jobs if job.get("status") == "open" and job.get("listing") == "public"]
-    if {job.get("id") for job in public} != visible:
+    if len(public) != len(visible) or {job.get("id") for job in public} != visible:
         raise ValueError("Humyn Labs rendered job list did not match the embedded openings")
     failed = []
     for job in public:

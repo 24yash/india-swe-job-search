@@ -11306,6 +11306,139 @@
   "link": "a[href^=/job-openings/]",
   "fetch_detail": ".job-description_rich-text",
   "found_by": "Public startup watchlist board (25 Dec 2026)"
+ },
+ {
+  "name": "21K School",
+  "ats": "portal",
+  "slug": "21kschool",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "keka",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "30 Sundays",
+  "ats": "portal",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "sundays",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Arintra",
+  "ats": "portal",
+  "slug": "arintra",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "ycjobs",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Blue Yonder",
+  "ats": "workday",
+  "type": "Supply-chain software MNC (Panasonic)",
+  "quality": 10,
+  "pay": "likely",
+  "pay_note": "Levels.fyi India SE1 15.4, SE2 20.9 LPA median TC (checked 4 Dec 2026)",
+  "tenant": "jda",
+  "wd": "wd5",
+  "site": "JDA_Careers",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Bright Money",
+  "ats": "portal",
+  "slug": "brightmoney",
+  "type": "Consumer fintech startup (Bengaluru)",
+  "quality": 9,
+  "pay": "likely",
+  "pay_note": "Levels.fyi India SE median TC 22.9 LPA, no level split (checked 13 Dec 2026)",
+  "portal": "kula",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Instead",
+  "ats": "greenhouse",
+  "slug": "instead",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "myKaarma",
+  "ats": "rippling",
+  "slug": "mykaarma",
+  "type": "Indian product engineering",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Levels.fyi India overall SE median TC 36.1 LPA, representative report shows 2–4 years, no Software Developer I breakdown (checked 17 Dec 2026)",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Nava",
+  "ats": "portal",
+  "slug": "nava",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "pyjamahr",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Runable",
+  "ats": "portal",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "links",
+  "list_urls": [
+   "https://runable.com/careers"
+  ],
+  "job_link": "/careers/[a-z0-9-]+",
+  "title_split": "\\s+(?:Bangalore|Bengaluru|Read more)\\b",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Troveo AI",
+  "ats": "ashby",
+  "slug": "troveo",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Tsenta",
+  "ats": "portal",
+  "slug": "tsenta",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "ycjobs",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
+ },
+ {
+  "name": "Zamp",
+  "ats": "portal",
+  "slug": "zamp-ai",
+  "type": "Product company",
+  "quality": 8,
+  "pay": "unclear",
+  "pay_note": "Verify compensation",
+  "portal": "kula",
+  "found_by": "Verified employer or accelerator board (28 Dec 2026)"
  }
  ]
 }

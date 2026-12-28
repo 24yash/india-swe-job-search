@@ -244,7 +244,7 @@ def title_family(title):
     → include (core) → exclude_unless_core → families (a disabled family keeps its titles out)."""
     T = PROFILE["title"]
     t = re.sub(r"\s+", " ", title.lower()).strip()  # "Software  Engineer" (double space) is still a software engineer
-    if re.search(T["exclude"], t):  # seniority, eligibility, non-developer role types
+    if re.search(T["exclude"], t) or re.match(r"apm\s*/\s*pm\b", t):  # seniority, eligibility, non-developer role types
         return None
     # words that also name teams or products ('Ads Manager', 'Security Engineering', 'Test Infrastructure'): when the
     # title's head (before ' - ', ',', '(' …) is a core development title, only the head can disqualify it

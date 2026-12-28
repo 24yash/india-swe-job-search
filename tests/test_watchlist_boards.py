@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(sys.argv[1]).resolve()))
 import crawl as h
-from portals import binary, cards, humynlabs, next_flight
+from portals import binary, cards, humynlabs, next_flight, sundays
 
 
 def flight(data):
@@ -81,6 +81,30 @@ class WatchlistBoards(unittest.TestCase):
             with self.assertRaises(h.DetailsUnread):
                 jobs.extend(cards.fetch(cfg, h))
         self.assertEqual(jobs[0].meta["detail"], "unread")
+
+    def test_sundays_reads_active_public_detail_with_get(self):
+        index = """<div class="card"><h2>Software Engineer</h2>
+        <div class="flex-wrap">Engineering · Gurugram · Full-time</div>
+        <a href="/apply/software-engineer-a1">Apply now</a></div>"""
+        role = dict(slug="software-engineer-a1", title="Software Engineer", status="ACTIVE",
+                    location="Gurugram", description="<p>Build Java APIs. 1+ years of backend experience.</p>",
+                    requirements="Score applicants for current CTC above ₹20 LPA.", employmentType="FULL_TIME")
+        with patch.object(sundays.Robots, "load"), patch.object(sundays.cards, "page_text", return_value=index), \
+             patch.object(h, "get", return_value=role) as get:
+            result, = sundays.fetch({"name": "30 Sundays"}, h)
+            get.assert_called_once_with(sundays.HOST + "/api/apply/software-engineer-a1", allow_redirects=False)
+            self.assertIn("1+ years", result.text)
+            self.assertNotIn("₹20 LPA", result.text)
+            self.assertIsNone(result.posted)
+            role["status"] = "CLOSED"
+            self.assertEqual(list(sundays.fetch({"name": "30 Sundays"}, h)), [])
+
+    def test_next_flight_reference_ignores_similar_ids_and_embedded_markers(self):
+        unrelated = "Mentions a:T5,nope here."
+        wanted = "Java · Kotlin"
+        stream = f"1a:T{len(unrelated.encode()):x},{unrelated}a:T{len(wanted.encode()):x},{wanted}"
+        self.assertEqual(next_flight.text_value("$a", stream), wanted)
+        self.assertEqual(next_flight.text_value("$undefined", stream), "")
 
     def test_changed_or_truncated_payload_does_not_read_as_empty(self):
         with self.assertRaisesRegex(ValueError, "Missing forms"):

@@ -1,4 +1,4 @@
-"""Binary public company boards and their public JobPosting detail pages."""
+"""Binary public company boards and their public job detail pages."""
 import json
 import re
 import time
@@ -25,7 +25,7 @@ def page(h, robots, url):
 
 def detail(body, job_id):
     stream = next_flight.payload(body)
-    marker = re.search(r'\{"id":' + json.dumps(job_id) + r',"name":', stream)
+    marker = re.search(r'\{\s*"id"\s*:\s*' + re.escape(json.dumps(job_id)) + r'\s*,\s*"name"\s*:', stream)
     if not marker:
         raise ValueError("Binary posting details are missing")
     job, _ = json.JSONDecoder().raw_decode(stream, marker.start())
@@ -47,7 +47,7 @@ def fetch(c, h):
             continue
         seen.add(job_id)
         url = f"{HOST}/{job_id}"
-        posted = h.parse_ts(card.get("createdTime"))
+        posted = None
         description, meta = "", {}
         try:
             time.sleep(1)
@@ -63,7 +63,7 @@ def fetch(c, h):
             expires = h.parse_ts(job.get("closingDate"))
             if expires and expires <= h.NOW:
                 continue
-            posted = h.parse_ts(job.get("publishedTimestamp")) or posted
+            posted = h.parse_ts(job.get("publishedTimestamp"))
             description = h.strip_html(next_flight.text_value(job.get("description") or "", stream))
             if not description:
                 raise ValueError("Binary posting has no description")
