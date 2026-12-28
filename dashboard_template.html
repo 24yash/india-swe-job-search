@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Job Search Tracker</title>
+<title>__PAGE_TITLE__</title>
 <style>
   :root {
     --bg: #f7f7f5; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e4e3de;
@@ -28,6 +28,30 @@
   .bar { padding: 8px 24px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .tabs { display: flex; gap: 4px; padding: 0 24px; border-bottom: 1px solid var(--line); }
   .tab { border: 0; background: none; color: var(--muted); padding: 10px 12px; font: inherit; cursor: pointer; border-bottom: 2px solid transparent; }
+  .tabs { flex-wrap: wrap; }
+  a.tab { text-decoration: none; }
+  a.tab:hover { color: var(--accent); }
+  .excluded-nav { margin-left: auto; color: var(--accent); }
+  .excluded-intro { margin: 14px 24px 6px; padding: 12px 15px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--muted); }
+  .excluded-intro strong { color: var(--text); }
+  .reason-tag { margin: 4px 0 0; background: var(--warn-soft); color: var(--warn); }
+  .pagination { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin: 0 0 8px; }
+  table.excluded { table-layout: fixed; }
+  table.excluded th:first-child { width: 34px; }
+  table.excluded th[data-sort="score"], table.excluded th[data-sort="posted"] { width: 78px; }
+  table.excluded th[data-sort="city"], table.excluded th[data-sort="exp"], table.excluded th[data-sort="payConf"] { width: 104px; }
+  table.excluded th[data-sort="status"], table.excluded th:last-child { width: 136px; }
+  table.excluded th.c-stack { width: 150px; }
+  table.excluded td { overflow-wrap: anywhere; }
+  table.excluded td.c-notes textarea { width: 100%; }
+  @media (min-width: 761px) { table.excluded { min-width: 1080px; } }
+  .pagination[hidden] { display: none; }
+  .pagination button:disabled { opacity: .5; cursor: default; }
+  @media (max-width: 760px) {
+    .excluded-intro { margin-inline: 12px; }
+    .excluded-nav { margin-left: 0; }
+    table.jobs .detail-grid { grid-template-columns: 1fr; }
+  }
   .tab.on { color: var(--text); border-color: var(--accent); font-weight: 600; }
   input, select, textarea, button { font: inherit; color: var(--text); }
   input[type=search], select, input[type=number] { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; }
@@ -54,7 +78,7 @@
   .b-family { background: var(--warn-soft, #fff4e0); color: var(--warn, #8a5a00); }
   .b-sweet { background: var(--good-soft); color: var(--good); font-weight: 600; }
   .b-Posted, .b-Strong { background: var(--good-soft); color: var(--good); }
-  .b-Likely, .b-Overlap { background: var(--warn-soft); color: var(--warn); }
+  .b-Likely, .b-Overlap, .b-Benchmark { background: var(--warn-soft); color: var(--warn); }
   .b-Unverified { background: var(--bad-soft); color: var(--bad); }
   .chips span { display: inline-block; background: var(--chip); border-radius: 4px; padding: 0 5px; margin: 0 3px 3px 0; font-size: 12px; }
   .gap span { background: var(--bad-soft); color: var(--bad); }
@@ -95,14 +119,20 @@
 <body>
 <header>
   <div>
-    <h1>Job Search Tracker</h1>
+    <h1>__PAGE_TITLE__</h1>
     <div class="sub" id="sub"></div>
   </div>
   <div class="stats" id="stats"></div>
 </header>
-<div class="tabs" id="tabs"></div>
+<nav class="tabs" id="tabs" aria-label="Dashboard sections"></nav>
+<div class="excluded-intro" id="excludedIntro" hidden><strong>Browse beyond the shortlist.</strong> Start with roles excluded on pay, or select another reason. Fit scores here omit pay. Pay evidence and other details appear when available.</div>
 <div class="bar" id="filters">
   <input type="search" id="q" placeholder="Search company, role, stack, comment…">
+  <select id="reason" aria-label="Exclusion reason" hidden>
+    <option value="">All exclusion reasons</option><option value="pay" selected>Pay below floor</option>
+    <option value="experience">Experience or seniority</option><option value="title">Title or role fit</option>
+    <option value="other">Other exclusions</option>
+  </select>
   <select id="city"><option value="">All cities</option></select>
   <select id="pay"><option value="">Any pay confidence</option><option>Posted</option><option>Strong evidence</option><option>Likely</option><option value="Overlap">Overlaps pay floor</option><option>Unverified</option></select>
   <select id="st"><option value="">Any status</option></select>
@@ -115,7 +145,7 @@
   <label class="chk" title="Asks 0–1 years as its minimum, e.g. 1+, 1–2 or 1–3 years (no campus hiring, no level-3 titles) and pay is backed by salary data"><input type="checkbox" id="sweet"> Sweet spot only</label>
   <label class="chk"><input type="checkbox" id="onlyNew"> New only</label>
   <label class="chk"><input type="checkbox" id="showOld"> Show no-longer-listed</label>
-  <label class="chk" title="Roles whose description is pitched at 4 or more years. They pass the filter on a smaller side figure, so they are kept, but hidden unless you tick this"><input type="checkbox" id="far"> Show 4+ yr asks</label>
+  <label class="chk" title="Include roles asking for 4 or more years. Other filters, including the experience maximum and exclusion reason, still apply."><input type="checkbox" id="far"> Show 4+ yr asks</label>
   <select id="perCo" title="Keep only each company's best rows, in the current sort order">
     <option value="">All roles per company</option><option value="1">Top 1 per company</option><option value="3">Top 3 per company</option><option value="5">Top 5 per company</option>
   </select>
@@ -124,15 +154,25 @@
   </select>
   <button class="btn" id="reset" hidden>Reset filters</button>
   <span class="count" id="count"></span>
+  <button class="btn" id="allReasons" type="button" hidden>Search all exclusion reasons</button>
   <span style="flex:1"></span>
   <button class="btn" id="export">Export marks</button>
   <button class="btn" id="importBtn">Import marks</button>
   <input type="file" id="importFile" accept="application/json" hidden>
 </div>
-<div class="wrap"><div id="table"></div></div>
+<div class="wrap">
+  <nav class="pagination" id="pagination" aria-label="Result pages" hidden>
+    <button class="btn" id="previous" type="button">Previous</button>
+    <span class="count" id="pageLabel" aria-live="polite"></span>
+    <button class="btn" id="next" type="button">Next</button>
+  </nav>
+  <div id="table"></div>
+</div>
 
 <script>
 const DATA = /*__DATA__*/null;
+const excludedPage = DATA.page === "excluded";
+const pageSize = 75;
 const STATUSES = ["Not applied", "Applied", "Interviewing", "Offer", "Rejected", "Skipped"];
 const KEY = "jobsearch.marks.v1", CKEY = "jobsearch.companyNotes.v1";
 
@@ -178,7 +218,7 @@ function mark(url) {
   return (j.inLatest && keyCount[k] === 1 && byKey[k]) || NONE;
 }
 
-let tab = "shortlist", sortKey = "score", sortAsc = false, open = new Set();
+let tab = excludedPage ? "excluded" : "shortlist", sortKey = "score", sortAsc = false, open = new Set(), page = 0;
 
 function setMark(url, patch) {
   const m = { ...mark(url), ...patch, updated: new Date().toISOString().slice(0, 10) };
@@ -190,10 +230,15 @@ function setMark(url, patch) {
 }
 
 function renderTabs() {
-  const n = k => k === "companies" ? DATA.companies.length : DATA.jobs.filter(j => j.kind === k && j.inLatest).length;
+  const count = k => DATA.counts?.[k] ?? (k === "companies" ? DATA.companies.length : liveJobs.filter(j => j.kind === k).length);
   const names = { shortlist: "Shortlist", lead: "Leads (pay unverified)", companies: "Company bank" };
-  document.getElementById("tabs").innerHTML = Object.keys(names).map(k =>
-    `<button class="tab ${k === tab ? "on" : ""}" data-tab="${k}">${names[k]} (${n(k)})</button>`).join("");
+  $("tabs").innerHTML = Object.keys(names).map(k => excludedPage
+    ? `<a class="tab" href="dashboard.html#${k}">${names[k]} (${count(k)})</a>`
+    : `<button class="tab ${k === tab ? "on" : ""}" data-tab="${k}">${names[k]} (${count(k)})</button>`).join("") +
+    (DATA.counts ? `<a class="tab excluded-nav${excludedPage ? " on" : ""}" href="rejected.html"${excludedPage ? ' aria-current="page"' : ""}>Excluded jobs (${count("excluded")})</a>` : "");
+  $("reason").hidden = !excludedPage;
+  $("excludedIntro").hidden = !excludedPage;
+  $("allReasons").hidden = !(excludedPage && $("reason").value && $("q").value.trim());
   document.getElementById("filters").querySelectorAll("#city,#pay,#st,#exp,#min,#hide,#sweet,#onlyNew,#showOld,#far,#perCo,#sortSel").forEach(el =>
     (el.closest("label") || el).style.display = tab === "companies" ? "none" : "");
 }
@@ -203,30 +248,32 @@ function renderStats() {
   const c = {}; STATUSES.forEach(s => c[s] = 0);
   const marked = Object.values(marks).filter(m => m.status !== "Not applied");
   marked.forEach(m => c[m.status]++);
-  c["Not applied"] = DATA.jobs.filter(j => j.inLatest && j.kind === "shortlist" && mark(j.url).status === "Not applied").length;
-  document.getElementById("stats").innerHTML = STATUSES.map(s => `<div class="stat"><b>${c[s]}</b>${s === "Not applied" ? "Shortlist to review" : s}</div>`).join("");
+  c["Not applied"] = liveJobs.filter(j => j.kind === (excludedPage ? "excluded" : "shortlist") && mark(j.url).status === "Not applied").length;
+  document.getElementById("stats").innerHTML = STATUSES.map(s => `<div class="stat"><b>${c[s]}</b>${s === "Not applied" ? (excludedPage ? "Excluded to review" : "Shortlist to review") : s}</div>`).join("");
 }
 
 function jobRows() {
   const q = $("q").value.toLowerCase().trim(), cityF = $("city").value, payF = $("pay").value, stF = $("st").value,
         min = +$("min").value || 0, expF = $("exp").value, hide = $("hide").checked, onlyNew = $("onlyNew").checked,
         sweetOnly = $("sweet").checked, showOld = $("showOld").checked, far = $("far").checked, perCo = +$("perCo").value || 0;
+  const reason = excludedPage ? $("reason").value : "";
   const inTab = DATA.jobs.filter(j => j.kind === tab);
   let rows = inTab.filter(j => {
     const m = mark(j.url), yrs = years(j), marked = m.status !== "Not applied";
     if (!j.inLatest && liveUrls.has(j.url)) return false;  // still open: now listed under another row of the same requisition
     if (!j.inLatest && !showOld && (!marked || keyCount[keyOf(j)] === 1)) return false;  // marked roles stay visible unless a repost took the mark over
+    if (reason && j.reasonGroup !== reason) return false;
     if (cityF && j.city !== cityF) return false;
     if (payF && j.payConf !== payF) return false;
     if (stF && m.status !== stF) return false;
     if (hide && marked) return false;
     if (onlyNew && !(j.isNew && j.inLatest)) return false;
     if (sweetOnly && !j.sweet) return false;
-    if (j.score < min) return false;
+    if (min && (j.score == null || j.score < min)) return false;
     if (!far && !marked && yrs != null && yrs >= FAR_YEARS && !(expF && expF !== "none")) return false;  // a role you marked always shows
     if (expF === "none" && yrs != null) return false;
     if (expF && expF !== "none" && (yrs == null || yrs > +expF)) return false;
-    return !q || [j.company, j.title, j.stack, j.location, j.type, m.comment].join(" ").toLowerCase().includes(q);
+    return !q || [j.company, j.title, j.stack, j.location, j.type, j.reason, j.url, m.comment].join(" ").toLowerCase().includes(q);
   });
   const payRank = { "Posted": 3, "Strong evidence": 2, "Likely": 1, "Overlap": 0.5, "Unverified": 0 };
   const date = j => j.posted === "unknown" ? "" : j.posted;  // unknown dates sort as oldest
@@ -234,6 +281,7 @@ function jobRows() {
                  : sortKey === "exp" ? (years(j) ?? 99)
                  : sortKey === "payConf" ? (j.payLpa ?? 0) * 100 + (payRank[j.payConf] ?? -1)  // by amount where one is known, then by confidence
                  : sortKey === "posted" ? date(j)
+                 : sortKey === "score" ? (j.score ?? -1)
                  : typeof j[sortKey] === "string" ? j[sortKey].toLowerCase() : j[sortKey];
   const cmp = (x, y) => x > y ? 1 : x < y ? -1 : 0;
   // Ties: higher score, then newer posting, then title, so the order never depends on when a role was first archived.
@@ -247,22 +295,29 @@ function jobRows() {
 function th(key, label) { return `<th data-sort="${key}" class="${sortKey === key ? "sorted" + (sortAsc ? " asc" : "") : ""}">${label}</th>`; }
 
 function renderJobs() {
-  const { rows, matched, total, hiddenFar } = jobRows();
-  $("count").textContent = `Showing ${rows.length}${rows.length < matched ? ` (best per company, of ${matched} matching)` : ""} of ${total}` + (hiddenFar ? ` · ${hiddenFar} asking 4+ yrs hidden` : "");
+  const { rows: allRows, matched, total, hiddenFar } = jobRows();
+  const pages = excludedPage ? Math.max(1, Math.ceil(allRows.length / pageSize)) : 1;
+  page = Math.min(page, pages - 1);
+  const rows = excludedPage ? allRows.slice(page * pageSize, (page + 1) * pageSize) : allRows;
+  $("pagination").hidden = pages === 1;
+  $("previous").disabled = page === 0;
+  $("next").disabled = page === pages - 1;
+  $("pageLabel").textContent = `Page ${page + 1} of ${pages}`;
+  $("count").textContent = `Showing ${allRows.length}${allRows.length < matched ? ` (best per company, of ${matched} matching)` : ""} of ${total}` + (hiddenFar ? ` · ${hiddenFar} asking 4+ yrs hidden` : "");
   if (!rows.length) return `<div class="empty">No roles match these filters.</div>`;
-  return `<table class="jobs"><thead><tr><th></th>${th("score","Score")}${th("company","Company")}${th("title","Role")}${th("city","Location")}${th("exp","Exp asked")}${th("payConf","Pay")}<th class="c-stack">Stack</th>${th("posted","Posted")}${th("status","Status")}<th>Notes</th></tr></thead><tbody>` +
+  return `<table class="jobs${excludedPage ? " excluded" : ""}"><thead><tr><th></th>${th("score", excludedPage ? "Fit / " + DATA.fitMax : "Score")}${th("company","Company")}${th("title","Role")}${th("city","Location")}${th("exp","Exp asked")}${th("payConf","Pay")}<th class="c-stack">Stack</th>${th("posted","Posted")}${th("status","Status")}<th>Notes</th></tr></thead><tbody>` +
     rows.map(j => {
       const m = mark(j.url), id = encodeURIComponent(j.url), isOpen = open.has(j.url);
       const cls = m.status === "Skipped" || m.status === "Rejected" ? "skipped" : m.status === "Not applied" ? "" : "applied";
       const conf = esc(j.payConf.split(" ")[0]), age = ageDays(j.posted), mode = modeOf(j.location), yrs = years(j);
       const range = j.pay.match(/^\d+(?:\.\d+)?–\d+(?:\.\d+)?/);
-      const amount = range ? range[0] : (j.payConf === "Posted" ? "≥" : "~") + j.payLpa;
+      const amount = j.payDisplay || (range ? range[0] : (j.payConf === "Posted" ? "≥" : "~") + j.payLpa);
       const payNote = j.pay.replace(/^(Strong|Likely ≥20|Unverified) — /, "");
       return `<tr class="${cls}">
         <td class="c-tog"><button class="toggle" data-open="${id}" title="Details: pay evidence, experience text, score breakdown">${isOpen ? "▾" : "▸"}</button></td>
-        <td class="score c-score" title="${esc(j.breakdown)}">${j.score}</td>
+        <td class="score c-score" title="${esc(j.breakdown)}">${j.score ?? "—"}</td>
         <td class="c-co"><div class="co">${esc(j.company)}</div><div class="muted clip" title="${esc(j.type)}">${esc(j.type)}</div></td>
-        <td class="c-role"><a class="role" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Open the posting">${esc(j.title)}</a>${j.sweet ? '<span class="badge b-sweet" title="Asks 0–1 years as its minimum (1+, 1–2, 1–3) and pay is backed by salary data">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">no longer listed · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}${j.source === "Himalayas" ? '<a class="muted" href="https://himalayas.app/" target="_blank" rel="noopener"> · via Himalayas</a>' : ""}${j.source.startsWith("LinkedIn") ? '<span class="muted"> · via LinkedIn</span>' : ""}</td>
+        <td class="c-role"><a class="role" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Open the posting">${esc(j.title)}</a>${j.reason ? `<div><span class="badge reason-tag" title="${esc(j.reason)}">${esc(j.reasonLabel)}</span></div>` : ""}${j.sweet ? '<span class="badge b-sweet" title="Asks 0–1 years as its minimum">sweet spot</span>' : ""}${j.isNew && j.inLatest ? '<span class="badge b-new">NEW</span>' : ""}${j.family && j.family !== "core" ? `<span class="badge b-family" title="${j.family === "ai" ? "AI / LLM application engineer: kept because the job description shows software development" : "Title doesn't name the role; kept because the job description shows software work"}">${j.family === "ai" ? "AI engineer" : j.family === "infra" ? "infra / SRE" : j.family === "data" ? "data engineering" : "generic title"}</span>` : ""}${j.inLatest ? "" : `<span class="badge b-Unverified">${excludedPage ? "past exclusion" : "no longer listed"} · last seen ${esc(j.lastSeen)}</span>`}${j.reqs > 1 ? `<span class="muted"> · ${j.reqs} reqs</span>` : ""}${j.source === "Himalayas" ? '<a class="muted" href="https://himalayas.app/" target="_blank" rel="noopener"> · via Himalayas</a>' : ""}${j.source.startsWith("LinkedIn") ? '<span class="muted"> · via LinkedIn</span>' : ""}</td>
         <td class="c-loc" title="${esc(j.location)}">${esc(placeOf(j))}${mode ? `<span class="muted"> · ${mode}</span>` : ""}</td>
         <td class="c-exp nowrap${yrs != null && yrs >= FAR_YEARS ? " old" : ""}" title="${esc(j.expSnippet)}">${esc(j.exp)}</td>
         <td class="c-pay nowrap" title="${esc(payNote)}"><span class="badge b-${conf}" style="margin-left:0">${conf}</span>${j.payLpa ? ` ${esc(amount)} LPA` : ""}</td>
@@ -273,13 +328,14 @@ function renderJobs() {
             ${!marks[j.url] && m.status !== "Not applied" ? '<div class="muted" title="Same company, title and city as a role you marked earlier">carried over from earlier listing</div>' : ""}</td>
         <td class="c-notes"><textarea data-url="${id}" placeholder="Referral, recruiter, notes…">${esc(m.comment)}</textarea><div class="saved" data-saved="${id}"></div></td>
       </tr>` + (isOpen ? `<tr class="detail"><td></td><td colspan="10"><div class="detail-grid">
-        <div>Company</div><div>${esc(j.type)}</div>
+        ${j.reason ? `<div>Excluded because</div><div>${esc(j.reason)}</div>` : ""}
+        <div>Company</div><div>${esc(j.type) || "—"}</div>
         <div>Location</div><div>${esc(j.location)}</div>
         <div>Pay evidence</div><div>${esc(j.pay)}</div>
         <div>Stack</div><div>${chips(j.stack) || "none matched"}</div>
         <div>Gaps vs profile</div><div>${chips(j.gaps, "gap") || "none obvious"}</div>
         <div>Experience text</div><div>${esc(j.expSnippet) || "not stated"}</div>
-        <div>Score breakdown</div><div>${esc(j.breakdown)}</div>
+        <div>Score breakdown</div><div>${esc(j.breakdown) || "—"}</div>
         <div>Posted</div><div>${esc(j.posted)}${j.listed ? " · still open: " + esc(j.listed) : ""}</div>
         <div>Source</div><div>${esc(j.source)} · <a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">open posting ↗</a></div>
         ${j.otherLinks.length ? `<div>Other reqs</div><div>${j.otherLinks.map((u, i) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">req ${i + 2}</a>`).join(" · ")}</div>` : ""}
@@ -309,6 +365,7 @@ function renderCompanies() {
 
 function render() {
   renderTabs(); renderStats();
+  if (tab === "companies") $("pagination").hidden = true;
   if ([...$("sortSel").options].some(o => o.value === sortKey)) $("sortSel").value = sortKey;
   document.getElementById("table").innerHTML = tab === "companies" ? renderCompanies() : renderJobs();
 }
@@ -320,7 +377,7 @@ document.getElementById("tabs").addEventListener("click", e => {
   history.replaceState(null, "", "#" + tab); saveView(); render();
 });
 // The view (filters, sort, tab) is remembered in this browser; the search text is not, so a stale search can't hide roles later.
-const VKEY = "jobsearch.view.v1", FIELDS = ["city", "pay", "st", "exp", "min", "hide", "sweet", "onlyNew", "showOld", "far", "perCo"];
+const VKEY = excludedPage ? "jobsearch.excludedView.v1" : "jobsearch.view.v1", FIELDS = ["reason", "city", "pay", "st", "exp", "min", "hide", "sweet", "onlyNew", "showOld", "far", "perCo"];
 const ASC_FIRST = ["company", "title", "city", "status", "covered_by", "exp"];
 const fieldVal = el => el.type === "checkbox" ? el.checked : el.value;
 const DEFAULTS = Object.fromEntries(FIELDS.map(id => [id, fieldVal($(id))]));
@@ -334,17 +391,24 @@ let searchTimer;
 document.getElementById("filters").addEventListener("input", e => {
   const id = e.target.id; if (id === "importFile") return;
   if (id === "sortSel") { sortKey = e.target.value; sortAsc = ASC_FIRST.includes(sortKey); }
+  page = 0;
   saveView();
   clearTimeout(searchTimer);
   if (id === "q") searchTimer = setTimeout(render, 150); else render();  // typing: don't rebuild the table on every key
 });
+$("allReasons").addEventListener("click", () => {
+  $("reason").value = "";
+  page = 0;
+  saveView();
+  render();
+});
 $("reset").addEventListener("click", () => {
   FIELDS.forEach(id => { const el = $(id); el.type === "checkbox" ? el.checked = DEFAULTS[id] : el.value = DEFAULTS[id]; });
-  $("q").value = ""; saveView(); render();
+  $("q").value = ""; page = 0; saveView(); render();
 });
 document.getElementById("table").addEventListener("click", e => {
   const h = e.target.closest("th[data-sort]");
-  if (h) { const k = h.dataset.sort; sortAsc = sortKey === k ? !sortAsc : ASC_FIRST.includes(k); sortKey = k; saveView(); render(); return; }
+  if (h) { const k = h.dataset.sort; sortAsc = sortKey === k ? !sortAsc : ASC_FIRST.includes(k); sortKey = k; page = 0; saveView(); render(); return; }
   const o = e.target.closest("[data-open]");
   if (o) { const u = decodeURIComponent(o.dataset.open); open.has(u) ? open.delete(u) : open.add(u); render(); }
 });
@@ -381,6 +445,20 @@ document.getElementById("importFile").addEventListener("change", async e => {
   e.target.value = "";
 });
 
+$("previous").addEventListener("click", () => { page--; render(); $("pagination").scrollIntoView({ block: "nearest" }); });
+$("next").addEventListener("click", () => { page++; render(); $("pagination").scrollIntoView({ block: "nearest" }); });
+
+if (typeof window !== "undefined") {
+  const reloadMarks = () => {
+    marks = load(KEY);
+    notes = load(CKEY);
+    reindex();
+    render();
+  };
+  window.addEventListener("storage", event => { if (event.key === KEY || event.key === CKEY) reloadMarks(); });
+  window.addEventListener("pageshow", event => { if (event.persisted) reloadMarks(); });
+}
+
 // init
 const storageOk = (() => { try { localStorage.setItem("jobsearch.test", "1"); localStorage.removeItem("jobsearch.test"); return true; } catch { return false; } })();
 document.getElementById("sub").innerHTML = storageOk
@@ -389,7 +467,15 @@ document.getElementById("sub").innerHTML = storageOk
 [...new Set(DATA.jobs.map(j => j.city))].sort().forEach(c => document.getElementById("city").add(new Option(c, c)));
 STATUSES.forEach(s => document.getElementById("st").add(new Option(s, s)));
 {
-  const v = load(VKEY), tabs = ["shortlist", "lead", "companies"];
+  const v = load(VKEY), tabs = excludedPage ? ["excluded"] : ["shortlist", "lead", "companies"];
+  if (excludedPage) {
+    $("showOld").parentElement.lastChild.textContent = " Show past exclusions";
+    $("far").checked = true;
+    DEFAULTS.far = true;
+    $("sortSel").options[0].textContent = "Sort: fit";
+    $("pay").add(new Option("Benchmark / estimate", "Benchmark"));
+    $("sweet").parentElement.title = "Roles asking for up to one year of experience, regardless of pay evidence";
+  }
   FIELDS.forEach(id => { const el = $(id); if (typeof v[id] !== typeof DEFAULTS[id]) return;
     if (el.type === "checkbox") el.checked = v[id]; else if (el.tagName !== "SELECT" || [...el.options].some(o => o.value === v[id])) el.value = v[id]; });
   if (tabs.includes(v.tab)) tab = v.tab;

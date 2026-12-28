@@ -1,4 +1,4 @@
-"""Build dashboard.html: one static page with the latest crawl's roles, leads and company bank embedded.
+"""Build the tracker and excluded jobs as standalone HTML pages.
 
 Usage: python3 build_dashboard.py
 Open dashboard.html in a browser. Status and comments are stored in the browser (localStorage),
@@ -23,7 +23,10 @@ def write_atomic(path, text):
 
 def latest(prefix):
     files = sorted(p for p in OUT.glob(f"{prefix}-*.csv") if re.fullmatch(rf"{prefix}-\d{{4}}-\d{{2}}-\d{{2}}\.csv", p.name))
-    return (list(csv.DictReader(open(files[-1]))), files[-1].stem[-10:]) if files else ([], "")
+    if not files:
+        return [], ""
+    with files[-1].open(newline="") as handle:
+        return list(csv.DictReader(handle)), files[-1].stem[-10:]
 
 
 def city(loc):
@@ -47,7 +50,15 @@ def job(r, kind):
             "family": r.get("role_family") or "core", "listed": r.get("listed_open", "")}
 
 
-def main():
+def render_page(template, title, data):
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return template.replace("__PAGE_TITLE__", title).replace("/*__DATA__*/null", payload)
+
+
+def main(*, postings=None, exclude=None):
+    import crawl
+    from rejected_dashboard import build
+
     jobs, date = latest("jobs")
     leads, _ = latest("leads-unverified-pay")
     bank, _ = latest("company-bank")
@@ -64,10 +75,23 @@ def main():
         archive[j["url"]] = j
     write_atomic(archive_file, json.dumps(archive, ensure_ascii=False))
 
-    data = {"generated": date, "jobs": list(archive.values()), "companies": bank}
-    page = (ROOT / "dashboard_template.html").read_text().replace(
-        "/*__DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
-    write_atomic(ROOT / "dashboard.html", page)
+    seen_file = OUT / "seen.json"
+    seen = json.loads(seen_file.read_text()) if seen_file.exists() else {}
+    if isinstance(seen, list):
+        seen = dict.fromkeys(seen, "2026-11-05")
+    active_urls = {url for j in current for url in [j["url"], *j["otherLinks"]]}
+    excluded = build(OUT, date, active_urls, seen, city, postings, exclude)
+    counts = {"shortlist": len(jobs), "lead": len(leads), "companies": len(bank),
+              "excluded": sum(j["inLatest"] for j in excluded)}
+    template = (ROOT / "dashboard_template.html").read_text()
+    data = {"generated": date, "counts": counts}
+    write_atomic(ROOT / "rejected.html", render_page(template, "Excluded jobs", data | {
+        "page": "excluded", "jobs": excluded, "companies": [],
+        "fitMax": sum(weight for key, weight in crawl.WEIGHTS.items() if key != "pay"),
+    }))
+    write_atomic(ROOT / "dashboard.html", render_page(template, "Job Search Tracker", data | {
+        "jobs": list(archive.values()), "companies": bank,
+    }))
     print(f"dashboard.html: {len(jobs)} shortlist, {len(leads)} leads, {len(archive) - len(current)} archived, "
           f"{len(bank)} companies (crawl {date})")
 
