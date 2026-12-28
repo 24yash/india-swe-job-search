@@ -6,7 +6,7 @@ Adobe,A1,1 shortlisted,workday:adobe
 AiPrise,A1,4 shortlisted,ashby:aiprise
 ALLEN Digital,A1,5 shortlisted,portal:recruiterbox
 Amagi,A1,4 shortlisted,portal:mynexthire
-Amazon,A1,149 shortlisted,amazon:
+Amazon,A1,150 shortlisted,amazon:
 Angel One,A1,1 shortlisted,portal:mynexthire
 AnswerThis,A1,1 shortlisted,portal:ycjobs
 Apna,A1,4 shortlisted,portal:workable
@@ -84,7 +84,7 @@ MongoDB,A1,2 shortlisted,greenhouse:mongodb
 Moody's,A1,1 shortlisted,portal:sitemap
 MSCI,A1,1 shortlisted,portal:sitemap
 NetApp,A1,2 shortlisted,portal:sitemap
-Neuron7.ai,A1,2 shortlisted,lever:neuron7
+Neuron7.ai,A1,3 shortlisted,lever:neuron7
 Newton School,A1,2 shortlisted,portal:zwayam
 Nike,A1,4 shortlisted,portal:sitemap
 NK Securities Research,A1,3 shortlisted,greenhouse:nksecuritiesresearch
@@ -138,7 +138,7 @@ Warner Music Group,A1,3 shortlisted,lever:wmg
 WEX,A1,5 shortlisted,portal:sitemap
 WinZO,A1,2 shortlisted,portal:recruiterbox
 Yubi,A1,5 shortlisted,portal:zohorecruit
-21K School,A2,1 leads (pay not yet evidenced),portal:keka
+21K School,A2,2 leads (pay not yet evidenced),portal:keka
 30 Sundays,A2,1 leads (pay not yet evidenced),portal:sundays
 99brightminds,A2,1 leads (pay not yet evidenced),portal:workable
 Aerospike,A2,1 leads (pay not yet evidenced),rippling:aerospike-inc
@@ -153,6 +153,7 @@ American Airlines,A2,3 leads (pay not yet evidenced),portal:jsonlist
 Amgen,A2,6 leads (pay not yet evidenced),portal:sitemap
 Anaplan,A2,1 leads (pay not yet evidenced),greenhouse:anaplan
 Anyscale,A2,2 leads (pay not yet evidenced),ashby:anyscale
+Appen Butler Hill Inc,A2,1 leads (pay not yet evidenced),lever:appen-2
 AppZen,A2,1 leads (pay not yet evidenced),lever:appzen
 Aptiv,A2,1 leads (pay not yet evidenced),workday:aptiv
 Arcfront,A2,1 leads (pay not yet evidenced),ashby:Arcfront
@@ -182,6 +183,7 @@ Certa,A2,3 leads (pay not yet evidenced),ashby:certa
 Classplus,A2,1 leads (pay not yet evidenced),portal:jsonlist
 CleanStart,A2,1 leads (pay not yet evidenced),portal:sitemap
 CLO Virtual Fashion,A2,1 leads (pay not yet evidenced),portal:sitemap
+Coditation Systems,A2,2 leads (pay not yet evidenced),smartrecruiters:coditationsystems
 Cognite,A2,1 leads (pay not yet evidenced),portal:links
 Collinear AI,A2,3 leads (pay not yet evidenced),ashby:collinear-ai
 CommerceIQ,A2,2 leads (pay not yet evidenced),greenhouse:commerceiq
@@ -224,6 +226,8 @@ IBEE Solutions,A2,1 leads (pay not yet evidenced),portal:zohorecruit
 Indegene,A2,1 leads (pay not yet evidenced),smartrecruiters:INDEGENELIMITED
 Instead,A2,1 leads (pay not yet evidenced),greenhouse:instead
 Interview Kickstart,A2,1 leads (pay not yet evidenced),ashby:interview-kickstart
+Interview Mocha,A2,1 leads (pay not yet evidenced),smartrecruiters:interviewmocha
+isolved,A2,2 leads (pay not yet evidenced),portal:sitemap
 Ivanti,A2,4 leads (pay not yet evidenced),greenhouse:a3c41b8b71eff8c4
 Ixigo,A2,1 leads (pay not yet evidenced),smartrecruiters:ixigo
 Keywords Studios,A2,5 leads (pay not yet evidenced),portal:filterstream
@@ -257,7 +261,7 @@ Navera Ventures Pvt. Ltd.,A2,1 leads (pay not yet evidenced),portal:jsonlist
 NETGEAR,A2,2 leads (pay not yet evidenced),ashby:netgear
 Newsweek,A2,1 leads (pay not yet evidenced),greenhouse:newsweek
 Nexthop AI,A2,2 leads (pay not yet evidenced),portal:bamboohr
-Nokia,A2,3 leads (pay not yet evidenced),portal:sitemap
+Nokia,A2,2 leads (pay not yet evidenced),portal:sitemap
 Northern Trust,A2,2 leads (pay not yet evidenced),workday:ntrs
 Oolka,A2,2 leads (pay not yet evidenced),portal:binary
 OpenFX,A2,1 leads (pay not yet evidenced),greenhouse:openfx
@@ -302,7 +306,7 @@ Speedy Labs,A2,1 leads (pay not yet evidenced),portal:ycjobs
 Sprinto ,A2,2 leads (pay not yet evidenced),lever:Sprinto
 Stable Money,A2,1 leads (pay not yet evidenced),lever:stable-money1
 SupplyHouse,A2,1 leads (pay not yet evidenced),greenhouse:supplyhouse
-Sutherland,A2,2 leads (pay not yet evidenced),smartrecruiters:sutherland
+Sutherland,A2,3 leads (pay not yet evidenced),smartrecruiters:sutherland
 Synthio Labs,A2,1 leads (pay not yet evidenced),portal:ycjobs
 Take-Two Interactive,A2,1 leads (pay not yet evidenced),greenhouse:taketwo
 Team Pumpkin,A2,1 leads (pay not yet evidenced),smartrecruiters:teampumpkin
@@ -322,6 +326,8 @@ Turvo,A2,1 leads (pay not yet evidenced),lever:turvo
 Unisys,A2,2 leads (pay not yet evidenced),workday:unisys
 UptimeAI,A2,1 leads (pay not yet evidenced),ashby:uptimeai
 Vanguard,A2,11 leads (pay not yet evidenced),portal:sitemap
+vCommission,A2,1 leads (pay not yet evidenced),portal:links
+Veeva Systems,A2,1 leads (pay not yet evidenced),lever:veeva
 Wadhwani AI Global,A2,1 leads (pay not yet evidenced),portal:zohorecruit
 "Wifi Dabba, Inc.",A2,1 leads (pay not yet evidenced),portal:ycjobs
 WisdomAI,A2,1 leads (pay not yet evidenced),ashby:wisdom-ai
@@ -391,7 +397,7 @@ Demandbase,A3,"1 India software openings at your level by title, none fit (years
 Dezerv,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:jsonlist
 Dreamteam,A3,"3 India software openings at your level by title, none fit (years / pay)",portal:kula
 Duck Creek Technologies,A3,"3 India software openings at your level by title, none fit (years / pay)",workday:duckcreek
-Dun & Bradstreet,A3,"2 India software openings at your level by title, none fit (years / pay)",lever:dnb
+Dun & Bradstreet,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:dnb
 dunnhumby,A3,"1 India software openings at your level by title, none fit (years / pay)",greenhouse:dunnhumby
 e6data,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Easebuzz,A3,"5 India software openings at your level by title, none fit (years / pay)",portal:recruiterbox
@@ -527,7 +533,7 @@ Teachmint,A3,"1 India software openings at your level by title, none fit (years 
 Teleradiology Solutions,A3,"2 India software openings at your level by title, none fit (years / pay)",portal:zohorecruit
 Testsigma,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 The Agency Fund,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:The Agency Fund
-Thermo Fisher Scientific,A3,"18 India software openings at your level by title, none fit (years / pay)",portal:sitemap
+Thermo Fisher Scientific,A3,"13 India software openings at your level by title, none fit (years / pay)",portal:sitemap
 Tracxn,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Tradl AI,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:links
 Trane Technologies,A3,"12 India software openings at your level by title, none fit (years / pay)",portal:sitemap
@@ -541,7 +547,6 @@ United Airlines,A3,"6 India software openings at your level by title, none fit (
 ValGenesis,A3,"2 India software openings at your level by title, none fit (years / pay)",lever:valgenesis
 Vecmocon Technologies,A3,"7 India software openings at your level by title, none fit (years / pay)",portal:keka
 Veeam,A3,"2 India software openings at your level by title, none fit (years / pay)",greenhouse:veeamsoftware
-Veeva Systems,A3,"1 India software openings at your level by title, none fit (years / pay)",lever:veeva
 Venwiz,A3,"1 India software openings at your level by title, none fit (years / pay)",portal:keka
 Vinci,A3,"1 India software openings at your level by title, none fit (years / pay)",ashby:vinci
 VMware,A3,"11 India software openings at your level by title, none fit (years / pay)",workday:broadcom
@@ -585,7 +590,6 @@ Amway,A4,source works; no India software openings at your level today (0 other r
 Anthropic,A4,source works; no India software openings at your level today (5 other roles read),greenhouse:anthropic
 Anunta Tech,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Apollo.io,A4,source works; no India software openings at your level today (28 other roles read),ashby:apollo
-Appen,A4,source works; no India software openings at your level today (0 other roles read),lever:appen-2
 Appfolio,A4,source works; no India software openings at your level today (37 other roles read),ashby:appfolio
 Appian,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:appian
 APT Portfolio,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:aptportfolio
@@ -925,7 +929,6 @@ UrbanPiper,A4,source works; no India software openings at your level today (0 ot
 V2 Retail Ltd,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Vahan.ai,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Vapi,A4,source works; no India software openings at your level today (4 other roles read),ashby:vapi
-vCommission,A4,source works; no India software openings at your level today (0 other roles read),portal:links
 Vectra,A4,source works; no India software openings at your level today (0 other roles read),greenhouse:vectranetworks
 Vegrow,A4,source works; no India software openings at your level today (0 other roles read),smartrecruiters:vegrow
 Vena Solutions,A4,source works; no India software openings at your level today (0 other roles read),portal:pinpoint
@@ -992,7 +995,6 @@ InsuranceDekho,A5,HTTPError: 403 Client Error: Forbidden for url: https://insura
 Intercontinental Exchange,A5,"ConnectTimeout: HTTPSConnectionPool(host='careers.ice.com', port=443): Max retries exceeded with url: /api/jobs?keywords",portal:jibe
 Invesco,A5,HTTPError: 403 Client Error: Forbidden for url: https://iiamihrms.darwinbox.in/ms/candidateapi/job/alljobs?companyId=mai,portal:darwinbox
 iQuanti,A5,HTTPError: 403 Client Error: Forbidden for url: https://iquanti.darwinbox.in/ms/candidateapi/job/alljobs?companyId=main,portal:darwinbox
-isolved,A5,"RuntimeError: no sitemap could not be read for isolved.isolvedhire.com (network, HTTP error or robots.txt)",portal:sitemap
 JAGGAER,A5,"RuntimeError: no sitemap could not be read for incareers-jaggaer.icims.com (network, HTTP error or robots.txt)",portal:sitemap
 Keysight Technologies,A5,HTTPError: 403 Client Error: Forbidden for url: https://www.keysight.com/us/en/other/err/careers-downtime.html,portal:jibe
 Kinaxis,A5,"RuntimeError: no sitemap could not be read for careers-kinaxis.icims.com (network, HTTP error or robots.txt)",portal:sitemap
@@ -1532,7 +1534,7 @@ HashiCorp,E2,"now IBM: IBM's careers search for 'hashicorp' (portals/ibm.py) ret
 MediBuddy,E2,"Trakstar Hire feed (jsapi.recruiterbox.com, client medibuddy) lists 50 India openings incl. SDE roles, but every job page on medibuddy.hire.trakstar.com returns 404, so they can't be confirmed open; not added (21 Nov 2026)",
 Miamin Systems,E2,"needs a reader: Miamin custom PHP: GET https://miamincorp.com/fetch_jobs.php -> JSON list [{id,title,company,location ('Bangalore, Karnataka'),type ('Full-Time'|'Internship'...),created_at ('YYYY-MM-DD HH:MM:SS')}]. ",
 Intellika,E3,"site https://inb.link/intellika.in, no careers page found",
-1% better,E4,never studied by discovery,
+24 Hours Group,E4,never studied by discovery,
 7-Eleven Global Solution Center – India,E4,never studied by discovery,
 AAA Global,E4,never studied by discovery,
 Aarushi Infotech,E4,never studied by discovery,
@@ -1542,6 +1544,8 @@ Abbott,E4,never studied by discovery,
 AblyPro,E4,never studied by discovery,
 Academik AI,E4,never studied by discovery,
 Accelon Consulting,E4,never studied by discovery,
+Accelya,E4,never studied by discovery,
+Acrobyte Technologies,E4,never studied by discovery,
 Actlogica Solutions Private Limited,E4,never studied by discovery,
 ACV Auctions,E4,never studied by discovery,
 Adept Global,E4,never studied by discovery,
@@ -1550,11 +1554,15 @@ AeroAegis,E4,never studied by discovery,
 agilon health,E4,never studied by discovery,
 AI Accountant,E4,never studied by discovery,
 AI Vidya,E4,never studied by discovery,
+Aidaptive,E4,never studied by discovery,
+Air Distribution Technologies,E4,never studied by discovery,
 Airawath,E4,never studied by discovery,
 Aistra,E4,never studied by discovery,
 AiStrike,E4,never studied by discovery,
+Aivox,E4,never studied by discovery,
 Alaan,E4,never studied by discovery,
 Aliens Tattoo,E4,never studied by discovery,
+"Alkira, Inc.",E4,never studied by discovery,
 Allerin,E4,never studied by discovery,
 Alphafoundry LLP,E4,never studied by discovery,
 Altrus AI,E4,never studied by discovery,
@@ -1564,9 +1572,11 @@ apna Advantage,E4,never studied by discovery,
 AppsForBharat,E4,never studied by discovery,
 Aquis Search,E4,never studied by discovery,
 Araizona Simplesphere Global Pvt Ltd,E4,never studied by discovery,
+ArangoDB,E4,never studied by discovery,
 Archways,E4,never studied by discovery,
 Arting Digital,E4,never studied by discovery,
 Asper.ai,E4,never studied by discovery,
+Assistly | Assisted Living Software,E4,never studied by discovery,
 Astreya,E4,never studied by discovery,
 AstroKarma,E4,never studied by discovery,
 Asurion India GCC,E4,never studied by discovery,
@@ -1574,31 +1584,39 @@ Baazi Games,E4,never studied by discovery,
 Bain & Company,E4,never studied by discovery,
 Bellurbis,E4,never studied by discovery,
 BEMI PRIME,E4,never studied by discovery,
+Berry Virtual | MedVirtual | AI Virtual,E4,never studied by discovery,
 Best Of Breed Software Solutions India Pvt Ltd,E4,never studied by discovery,
+BetaCraft,E4,never studied by discovery,
 Bhawani Estates,E4,never studied by discovery,
 BigCity Promotions,E4,never studied by discovery,
-BillCut,E4,never studied by discovery,
 Binocs.co,E4,never studied by discovery,
 Bizinso,E4,never studied by discovery,
 Bonterra,E4,never studied by discovery,
 Bottomline,E4,never studied by discovery,
+BPM LLP,E4,never studied by discovery,
 Brevo,E4,never studied by discovery,
 Bristol Myers Squibb,E4,never studied by discovery,
 Broadway,E4,never studied by discovery,
 BuildBear Labs,E4,never studied by discovery,
+C5i,E4,never studied by discovery,
+Canibuild Au Pty Ltd,E4,never studied by discovery,
+Canonical,E4,never studied by discovery,
 Career Update,E4,never studied by discovery,
 CargoClave,E4,never studied by discovery,
 Cascovia,E4,never studied by discovery,
 CATTS,E4,never studied by discovery,
+Celebal Technologies,E4,never studied by discovery,
 Cellexia Ltd,E4,never studied by discovery,
 Cencora,E4,never studied by discovery,
 Clixxo Broadband Private Limited,E4,never studied by discovery,
 Closeloop Technologies,E4,never studied by discovery,
 Cloud Counselage Pvt Ltd,E4,never studied by discovery,
+CloudLeap,E4,never studied by discovery,
 CloudLIMS,E4,never studied by discovery,
 Coditas,E4,never studied by discovery,
 CogniTensor,E4,never studied by discovery,
 Commotion,E4,never studied by discovery,
+Confidential,E4,never studied by discovery,
 Convatec,E4,never studied by discovery,
 Coram AI,E4,never studied by discovery,
 CRUX,E4,never studied by discovery,
@@ -1611,15 +1629,19 @@ datavruti,E4,never studied by discovery,
 Dcluttr,E4,never studied by discovery,
 Deep Sync,E4,never studied by discovery,
 Deep22 AI,E4,never studied by discovery,
+deepkore,E4,never studied by discovery,
 Deutsche Telekom Digital Labs,E4,never studied by discovery,
-Devops Expert India,E4,never studied by discovery,
 Digbi Health,E4,never studied by discovery,
 Digital Worker Services,E4,never studied by discovery,
 Disha: AI Health Coach,E4,never studied by discovery,
 DKS Sports – ACC,E4,never studied by discovery,
+DreamSetGo,E4,never studied by discovery,
+"DripWorks, Inc",E4,never studied by discovery,
 DroomMedia,E4,never studied by discovery,
 Dumroo AI,E4,never studied by discovery,
 Duruper,E4,never studied by discovery,
+E Edge Technology Pvt Ltd,E4,never studied by discovery,
+EbizON,E4,never studied by discovery,
 Ecolab,E4,never studied by discovery,
 Elsevier,E4,never studied by discovery,
 emagine,E4,never studied by discovery,
@@ -1627,47 +1649,57 @@ Emkay Global Financial Services Ltd,E4,never studied by discovery,
 EMotorad,E4,never studied by discovery,
 Employia,E4,never studied by discovery,
 Empower India,E4,never studied by discovery,
+EMR India,E4,never studied by discovery,
+Energi,E4,never studied by discovery,
+Enhance Digi Solutions,E4,never studied by discovery,
 Enterprise Bot,E4,never studied by discovery,
+EnthuZiastic,E4,never studied by discovery,
 "Eqtechnologic India Private Limited,Pune",E4,never studied by discovery,
 Equisoft,E4,never studied by discovery,
 Eternal Robotics,E4,never studied by discovery,
 Eton Technologies,E4,never studied by discovery,
-Evolute Group,E4,never studied by discovery,
+Evoluz Global Solutions,E4,never studied by discovery,
 Execo,E4,never studied by discovery,
-Extuent,E4,never studied by discovery,
 EYEGLOBAL SOLUTIONS PVT. LTD.,E4,never studied by discovery,
 FDE Times,E4,never studied by discovery,
 Fidelity International,E4,never studied by discovery,
 FiduraAI,E4,never studied by discovery,
 FlexTrade,E4,never studied by discovery,
-Flyde Digital,E4,never studied by discovery,
 Foundrings LLP,E4,never studied by discovery,
+Frank Darling,E4,never studied by discovery,
 Fydelup,E4,never studied by discovery,
 GalaxEye,E4,never studied by discovery,
+General Mills,E4,never studied by discovery,
 GLA University,E4,never studied by discovery,
 GoGHL.ai,E4,never studied by discovery,
+GP Strategies Corporation,E4,never studied by discovery,
 Gramik®,E4,never studied by discovery,
 Grapes Worldwide,E4,never studied by discovery,
 GreatWorks Technologies,E4,never studied by discovery,
 Greenlantern,E4,never studied by discovery,
-Groxifi,E4,never studied by discovery,
+h2o.ai,E4,never studied by discovery,
+Hemitz Media Pvt Ltd,E4,never studied by discovery,
 High Scale,E4,never studied by discovery,
 Hire Wings,E4,never studied by discovery,
 HireFlexperts,E4,never studied by discovery,
+Hive Pro,E4,never studied by discovery,
 Home Credit India,E4,never studied by discovery,
-Homeyhuts,E4,never studied by discovery,
 HPE Aruba Networking,E4,never studied by discovery,
 Human Capitalists,E4,never studied by discovery,
+Hyre,E4,never studied by discovery,
+iCore,E4,never studied by discovery,
 IDFC FIRST Bank,E4,never studied by discovery,
 IDX™,E4,never studied by discovery,
 India's Future Investors - Money Entertainment Reality Show,E4,never studied by discovery,
-Info Origin Inc.,E4,never studied by discovery,
+Infohedron Consulting,E4,never studied by discovery,
+Infotechtion,E4,never studied by discovery,
 Ingram Micro,E4,never studied by discovery,
 Innovapptive Inc,E4,never studied by discovery,
 Intelex Technologies ULC,E4,never studied by discovery,
 IntelliSoft,E4,never studied by discovery,
 IntouchCX,E4,never studied by discovery,
 Ionixx Technologies,E4,never studied by discovery,
+Ipsator,E4,never studied by discovery,
 IQWorks,E4,never studied by discovery,
 Iron Mountain,E4,never studied by discovery,
 Isomorph AI,E4,never studied by discovery,
@@ -1678,28 +1710,38 @@ Jefferies,E4,never studied by discovery,
 Jeppesen ForeFlight,E4,never studied by discovery,
 JobSPhere,E4,never studied by discovery,
 KAALO,E4,never studied by discovery,
+Khichad Technologies,E4,never studied by discovery,
+King Deux Search & Consulting,E4,never studied by discovery,
 Kipplo,E4,never studied by discovery,
+KLDiscovery,E4,never studied by discovery,
 KLIP,E4,never studied by discovery,
+Kubegrade,E4,never studied by discovery,
 L7 Informatics,E4,never studied by discovery,
 L7Commerce,E4,never studied by discovery,
 "Learning in Geography, Humanities, Technology and Science (LIGHTS)",E4,never studied by discovery,
 Learning Routes,E4,never studied by discovery,
 LearnTube.ai,E4,never studied by discovery,
 Lexiphoria Talent Solutions,E4,never studied by discovery,
+Lifelancer,E4,never studied by discovery,
 LiveRamp,E4,never studied by discovery,
 Locus,E4,never studied by discovery,
 LuLu Group India,E4,never studied by discovery,
 LuminAI Health,E4,never studied by discovery,
+Lumiq,E4,never studied by discovery,
 Lyzr AI,E4,never studied by discovery,
+Marktine Technology Solutions Pvt Ltd,E4,never studied by discovery,
 Marrina Decisions,E4,never studied by discovery,
 Medline,E4,never studied by discovery,
 Medtronic,E4,never studied by discovery,
 Mellow Vault,E4,never studied by discovery,
 MetaMatrix Solutions Private Limited,E4,never studied by discovery,
+Microcom,E4,never studied by discovery,
 Milliman India,E4,never studied by discovery,
 "Mindset Consulting, LLC",E4,never studied by discovery,
+Minfy Technologies,E4,never studied by discovery,
 Moolya,E4,never studied by discovery,
 Moviemart Movie,E4,never studied by discovery,
+Moving Walls,E4,never studied by discovery,
 Mrsool,E4,never studied by discovery,
 MSD,E4,never studied by discovery,
 MyCareernet,E4,never studied by discovery,
@@ -1713,38 +1755,49 @@ NextWave Consulting,E4,never studied by discovery,
 Nirvana Insurance,E4,never studied by discovery,
 NodeShift,E4,never studied by discovery,
 NOV,E4,never studied by discovery,
-NOVEXIS Inc,E4,never studied by discovery,
+NOVEXIS,E4,never studied by discovery,
 Nutrabay,E4,never studied by discovery,
 Nxt9.com,E4,never studied by discovery,
+Omnistrate,E4,never studied by discovery,
 OneForma,E4,never studied by discovery,
 Outcomes®,E4,never studied by discovery,
 Outsourced Pro Global,E4,never studied by discovery,
-OwnThriveProner,E4,never studied by discovery,
+Overture Rede,E4,never studied by discovery,
 Oxydata Software Sdn Bhd,E4,never studied by discovery,
 PaisaSmart,E4,never studied by discovery,
 Parexel,E4,never studied by discovery,
+Particle41,E4,never studied by discovery,
 Partner One Capital,E4,never studied by discovery,
 Patch Line Technologies,E4,never studied by discovery,
 Peacock Wholesale io,E4,never studied by discovery,
 peopleHum,E4,never studied by discovery,
 PFI Innovation Centre India,E4,never studied by discovery,
 PHP Experts India,E4,never studied by discovery,
+Pixibo,E4,never studied by discovery,
 Playo,E4,never studied by discovery,
+Pontoonglobal,E4,never studied by discovery,
 PradeepIT Consulting Services Pvt Ltd,E4,never studied by discovery,
+PrettyWP,E4,never studied by discovery,
 Prilix Labs,E4,never studied by discovery,
 Primetrace,E4,never studied by discovery,
 Prosperity Wealth Management Pvt. Ltd. (India),E4,never studied by discovery,
+Protectol Health,E4,never studied by discovery,
 QAD,E4,never studied by discovery,
 Qrusible Talent Network,E4,never studied by discovery,
+Quantum Strides LLC,E4,never studied by discovery,
 Quikchex,E4,never studied by discovery,
 Quorum Software,E4,never studied by discovery,
+Rajyug IT Solutions Pvt Ltd,E4,never studied by discovery,
+Raks IT Solutions Pvt Ltd,E4,never studied by discovery,
 Rapid7,E4,never studied by discovery,
+Recrosoft Technologies,E4,never studied by discovery,
 Recrui8,E4,never studied by discovery,
 Recruiterflow,E4,never studied by discovery,
 Red Falcon,E4,never studied by discovery,
 REDANGLO®,E4,never studied by discovery,
 RekNomics,E4,never studied by discovery,
 ReLearn Labs,E4,never studied by discovery,
+RemotePeople,E4,never studied by discovery,
 Rezifi,E4,never studied by discovery,
 Rightsline,E4,never studied by discovery,
 Ritually,E4,never studied by discovery,
@@ -1755,6 +1808,8 @@ Roe & Trulla,E4,never studied by discovery,
 Runmap Infotech Private Ltd.,E4,never studied by discovery,
 RX Global,E4,never studied by discovery,
 RYNO MOBILITY TECH PVT LTD,E4,never studied by discovery,
+SaffireTech,E4,never studied by discovery,
+Sanelo,E4,never studied by discovery,
 Sanofi,E4,never studied by discovery,
 Santa Browser,E4,never studied by discovery,
 Save8,E4,never studied by discovery,
@@ -1762,49 +1817,61 @@ SE Mentor Solutions,E4,never studied by discovery,
 Seceon Inc.,E4,never studied by discovery,
 Seclore,E4,never studied by discovery,
 ServCrust,E4,never studied by discovery,
-setlmint.com,E4,never studied by discovery,
 Sherweb,E4,never studied by discovery,
 SHIELD,E4,never studied by discovery,
 SHRIRAM GENERAL INSURANCE CO. LTD.,E4,never studied by discovery,
 Shuru,E4,never studied by discovery,
 Shyphan AI Solutions,E4,never studied by discovery,
+SIF360,E4,never studied by discovery,
 Sirion,E4,never studied by discovery,
+SKaaS- Skills as a Service,E4,never studied by discovery,
 SLB,E4,never studied by discovery,
 Snapscale,E4,never studied by discovery,
-Softkode Technologies,E4,never studied by discovery,
+Solvative,E4,never studied by discovery,
 SOTI,E4,never studied by discovery,
 Southwest Airlines India Global Innovation Center,E4,never studied by discovery,
+Spektra Systems,E4,never studied by discovery,
 StackBOX,E4,never studied by discovery,
 Stealth Indian Startup,E4,never studied by discovery,
 Storm Finance,E4,never studied by discovery,
 Styli,E4,never studied by discovery,
 super.money,E4,never studied by discovery,
+Supersourcing,E4,never studied by discovery,
 Syneos Health,E4,never studied by discovery,
 Sysfort Inc.,E4,never studied by discovery,
-Taazaa Inc,E4,never studied by discovery,
+Talent Destination,E4,never studied by discovery,
 Talent to Opportunity,E4,never studied by discovery,
-Talentmatics,E4,never studied by discovery,
+Tandems,E4,never studied by discovery,
 Tarento Group,E4,never studied by discovery,
+Tario,E4,never studied by discovery,
+Tarlton.io,E4,never studied by discovery,
 Tata Technologies,E4,never studied by discovery,
+TD SYNNEX,E4,never studied by discovery,
 Techdome,E4,never studied by discovery,
+TelebortiX,E4,never studied by discovery,
+TexAu,E4,never studied by discovery,
+Thakral One,E4,never studied by discovery,
 The Magnum Ice Cream Company,E4,never studied by discovery,
 THG Ingenuity,E4,never studied by discovery,
-Tilicho Labs,E4,never studied by discovery,
 Tipstat®,E4,never studied by discovery,
 TP,E4,never studied by discovery,
 Tracqd,E4,never studied by discovery,
 Trafigura,E4,never studied by discovery,
-Trigent Software - Professional Services,E4,never studied by discovery,
-Trilegal,E4,never studied by discovery,
 True Balance,E4,never studied by discovery,
 TÜV SÜD,E4,never studied by discovery,
 UBQ Group,E4,never studied by discovery,
+Unicorn Infotech Consulting Services,E4,never studied by discovery,
 Upcar.ai,E4,never studied by discovery,
+Vaero,E4,never studied by discovery,
 Value Creed,E4,never studied by discovery,
 Vashishtha Research Private Limited,E4,never studied by discovery,
+Victoria Metrics Inc,E4,never studied by discovery,
+Vispero,E4,never studied by discovery,
+vVents,E4,never studied by discovery,
 Wavelyt,E4,never studied by discovery,
+Weaver,E4,never studied by discovery,
+WiselyWise,E4,never studied by discovery,
 WorkGraph,E4,never studied by discovery,
-WorkinVirtual,E4,never studied by discovery,
 Xfactor Talent,E4,never studied by discovery,
 xhawk,E4,never studied by discovery,
 Yotuh Energy,E4,never studied by discovery,

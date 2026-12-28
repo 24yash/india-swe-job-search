@@ -4,20 +4,20 @@
  "source_baseline": "2026-12-25",
  "shortlist": {
   "before": 756,
-  "now": 714
+  "now": 724
  },
  "leads": {
   "before": 866,
-  "now": 794
+  "now": 909
  },
- "added": 85,
- "added_never_seen_before": 77,
- "added_seen_in_older_runs": 8,
+ "added": 130,
+ "added_never_seen_before": 121,
+ "added_seen_in_older_runs": 9,
  "moved_lead_to_shortlist": 0,
  "moved_shortlist_to_lead": 2,
  "left": {
-  "closed: no longer on the company's board": 157,
-  "closed on LinkedIn (checked)": 30,
+  "closed on LinkedIn (checked)": 58,
+  "closed: no longer on the company's board": 49,
   "still listed, now skipped (duplicate of the company's own board, outside India or excluded company)": 10,
   "still listed, now filtered out: pay below bar at this level": 1,
   "source failed, last good read too old to carry": 1
@@ -107,10 +107,14 @@
   "Visdum",
   "Vymo",
   "ZS",
-  "doximity",
-  "isolved"
+  "doximity"
  ],
- "companies_started_hiring": [],
+ "companies_started_hiring": [
+  [
+   "Pluang",
+   1
+  ]
+ ],
  "companies_stopped_hiring": [
   [
    "30 Sundays",
@@ -142,12 +146,6 @@
   ]
  ],
  "source_changes": [
-  {
-   "source": "Himalayas India",
-   "before": 261,
-   "now": 36,
-   "delta": -225
-  },
   {
    "source": "Cisco",
    "before": 145,
@@ -281,18 +279,6 @@
    "delta": -2
   },
   {
-   "source": "LinkedIn company sweep",
-   "before": 295,
-   "now": 293,
-   "delta": -2
-  },
-  {
-   "source": "LinkedIn search",
-   "before": 884,
-   "now": 882,
-   "delta": -2
-  },
-  {
    "source": "Motive",
    "before": 6,
    "now": 4,
@@ -308,6 +294,12 @@
    "source": "Pixxel",
    "before": 2,
    "now": 0,
+   "delta": -2
+  },
+  {
+   "source": "Thermo Fisher Scientific",
+   "before": 14,
+   "now": 12,
    "delta": -2
   },
   {
@@ -737,6 +729,12 @@
    "delta": 1
   },
   {
+   "source": "Interview Mocha",
+   "before": null,
+   "now": 1,
+   "delta": 1
+  },
+  {
    "source": "Juniper Square",
    "before": 41,
    "now": 42,
@@ -845,6 +843,12 @@
    "delta": 2
   },
   {
+   "source": "Coditation Systems",
+   "before": null,
+   "now": 2,
+   "delta": 2
+  },
+  {
    "source": "Larsen & Toubro",
    "before": 370,
    "now": 372,
@@ -911,12 +915,6 @@
    "delta": 3
   },
   {
-   "source": "Thermo Fisher Scientific",
-   "before": 14,
-   "now": 17,
-   "delta": 3
-  },
-  {
    "source": "Bright Money",
    "before": null,
    "now": 4,
@@ -926,6 +924,12 @@
    "source": "Checkout.com",
    "before": 133,
    "now": 137,
+   "delta": 4
+  },
+  {
+   "source": "Himalayas India",
+   "before": 261,
+   "now": 265,
    "delta": 4
   },
   {
@@ -977,10 +981,22 @@
    "delta": 8
   },
   {
+   "source": "LinkedIn search",
+   "before": 884,
+   "now": 892,
+   "delta": 8
+  },
+  {
    "source": "Trane Technologies",
    "before": 3,
    "now": 12,
    "delta": 9
+  },
+  {
+   "source": "LinkedIn company sweep",
+   "before": 295,
+   "now": 307,
+   "delta": 12
   },
   {
    "source": "Cartesia",
@@ -1112,12 +1128,6 @@
     "was": "shortlist"
    },
    {
-    "company": "EMR India",
-    "title": "Full Stack Developer",
-    "url": "https://himalayas.app/companies/emr-india/jobs/full-stack-developer?utm_source=api",
-    "was": "shortlist"
-   },
-   {
     "company": "Disney",
     "title": "Product Software Engineer II",
     "url": "https://join.disneycareers.com/global/en/job/10151937/Product-Software-Engineer-II",
@@ -1130,21 +1140,9 @@
     "was": "shortlist"
    },
    {
-    "company": "Frank Darling",
-    "title": "Software Engineer, Business Systems & Integrations",
-    "url": "https://himalayas.app/companies/frank-darling/jobs/software-engineer-business-systems-integrations-7088943742?utm_source=api",
-    "was": "shortlist"
-   },
-   {
     "company": "Amazon",
     "title": "Software Development Engineer II, EU INTech PGX",
     "url": "https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx",
-    "was": "shortlist"
-   },
-   {
-    "company": "Rezifi",
-    "title": "React Full Stack Developer",
-    "url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer?utm_source=api",
     "was": "shortlist"
    },
    {
@@ -1196,18 +1194,6 @@
     "was": "shortlist"
    },
    {
-    "company": "Canonical",
-    "title": "Software Engineer - Python - Container Images",
-    "url": "https://himalayas.app/companies/canonical/jobs/software-engineer-python-container-images?utm_source=api",
-    "was": "shortlist"
-   },
-   {
-    "company": "Pontoonglobal",
-    "title": "SAP Build Developer (Low-Code/No-Code & Automation)",
-    "url": "https://himalayas.app/companies/pontoonglobal/jobs/sap-build-developer-low-code-no-code-automation?utm_source=api",
-    "was": "shortlist"
-   },
-   {
     "company": "SigNoz",
     "title": "Growth Engineer, Open Source",
     "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
@@ -1217,12 +1203,6 @@
     "company": "Cargill",
     "title": "Associate Application Developer - Finance",
     "url": "https://careers.cargill.com/en/job/bengaluru/associate-application-developer-finance/23251/102025562464",
-    "was": "shortlist"
-   },
-   {
-    "company": "Microcom",
-    "title": "Generative AI Engineer – LLM, RAG, Python",
-    "url": "https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python?utm_source=api",
     "was": "shortlist"
    },
    {
@@ -1250,51 +1230,9 @@
     "was": "shortlist"
    },
    {
-    "company": "Sage",
-    "title": "Campaign Developer",
-    "url": "https://himalayas.app/companies/sage/jobs/campaign-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "EnthuZiastic",
-    "title": "Flutter Developer - Remote Job",
-    "url": "https://himalayas.app/companies/enthuziastic/jobs/flutter-developer-remote-job?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "EnthuZiastic",
-    "title": "Elixir Language / Phoenix Engineer - Remote Job",
-    "url": "https://himalayas.app/companies/enthuziastic/jobs/elixir-language-phoenix-engineer-remote-job?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Cloud Counselage Pvt Ltd",
-    "title": "Jr. Cloud Computing Engineer",
-    "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/jr-cloud-computing-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "21K School",
-    "title": "Mobile App Developer",
-    "url": "https://himalayas.app/companies/21k-school/jobs/mobile-app-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "TexAu",
-    "title": "Backend Developer",
-    "url": "https://himalayas.app/companies/texau/jobs/backend-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
     "company": "DHL",
     "title": "Associate Software Engineer - AI/ML Engineer",
     "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV396864ENAPACEXTERNAL/Associate-Software-Engineer-AI-ML-Engineer",
-    "was": "lead"
-   },
-   {
-    "company": "h2o.ai",
-    "title": "Software Engineer",
-    "url": "https://himalayas.app/companies/h2o-ai/jobs/software-engineer-2822749594?utm_source=api",
     "was": "lead"
    },
    {
@@ -1310,18 +1248,6 @@
     "was": "lead"
    },
    {
-    "company": "Spektra Systems",
-    "title": "AI-Native Full-Stack Developer",
-    "url": "https://himalayas.app/companies/spektra-systems/jobs/ai-native-full-stack-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "EnthuZiastic",
-    "title": "React.js / Svelte Engineer - Remote Job",
-    "url": "https://himalayas.app/companies/enthuziastic/jobs/react-js-svelte-engineer-remote-job?utm_source=api",
-    "was": "lead"
-   },
-   {
     "company": "PUMA Group",
     "title": "Software Engineer I (Backend) - Consumer Intelligence & Engagement",
     "url": "https://about.puma.com/en/jobs/software-engineer-i-backend-consumer-intelligence-engagement-r44264",
@@ -1334,153 +1260,9 @@
     "was": "lead"
    },
    {
-    "company": "E Edge Technology Pvt Ltd",
-    "title": "AI Engineer | Python | AI Agents | Machine Learning | Full Stack | Remote",
-    "url": "https://himalayas.app/companies/e-edge-technology-pvt-ltd/jobs/ai-engineer-python-ai-agents-machine-learning-full-stack-remote?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Omnistrate",
-    "title": "Front End Engineer",
-    "url": "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Hemitz Media Pvt Ltd",
-    "title": "Web Developer - JavaScript/Node JS/React",
-    "url": "https://himalayas.app/companies/hemitz-media-pvt-ltd/jobs/web-developer-javascript-node-js-react?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Ipsator",
-    "title": "Frontend Developer",
-    "url": "https://himalayas.app/companies/ipsator/jobs/frontend-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "TexAu",
-    "title": "Frontend Developer",
-    "url": "https://himalayas.app/companies/texau/jobs/frontend-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Marrina Decisions",
-    "title": "REMOTE (INDIA):  Frontend Engineer – SaaS Maintenance",
-    "url": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-frontend-engineer-saas-maintenance?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Cloud Counselage Pvt Ltd",
-    "title": "Android Developer",
-    "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/android-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Infohedron Consulting",
-    "title": "Java Developer",
-    "url": "https://himalayas.app/companies/infohedron-consulting/jobs/java-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Victoria Metrics Inc",
-    "title": "Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)",
-    "url": "https://himalayas.app/companies/victoria-metrics-inc/jobs/software-engineer-victoriatraces-team-remote-emea-apac?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Pontoonglobal",
-    "title": "SAP APIs & Integrations Developer",
-    "url": "https://himalayas.app/companies/pontoonglobal/jobs/sap-apis-integrations-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
     "company": "Meazure Learning",
     "title": "Software Engineer",
     "url": "https://himalayas.app/companies/meazure-learning/jobs/software-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Pontoonglobal",
-    "title": "SAP ABAP & Backend Developer",
-    "url": "https://himalayas.app/companies/pontoonglobal/jobs/sap-abap-backend-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "E Edge Technology Pvt Ltd",
-    "title": "Full Stack Developer - 09102026",
-    "url": "https://himalayas.app/companies/e-edge-technology-pvt-ltd/jobs/full-stack-developer-09102026?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "DripWorks, Inc",
-    "title": "Zoho Developer Position",
-    "url": "https://himalayas.app/companies/dripworks-inc/jobs/zoho-developer-position?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "vVents",
-    "title": "[Remote - India/Brazil Only] Full Stack Developer",
-    "url": "https://himalayas.app/companies/vvents/jobs/remote-india-brazil-only-full-stack-developer-1396262361?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Berry Virtual | MedVirtual | AI Virtual",
-    "title": "Webflow Developer",
-    "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/webflow-developer-1378872554?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "UI Developer | 3 Years | EXMBY | Remote | IST",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-developer-3-years-exmby-remote-ist?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Vispero",
-    "title": "Software Installation Engineer",
-    "url": "https://himalayas.app/companies/vispero/jobs/software-installation-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Lumiq",
-    "title": "Perl Developer",
-    "url": "https://himalayas.app/companies/lumiq-ai/jobs/perl-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Aivox",
-    "title": "Full Stack Developer (Backend-Focused)",
-    "url": "https://himalayas.app/companies/aivox/jobs/full-stack-developer-backend-focused?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Hive Pro",
-    "title": "Software Engineer Backend",
-    "url": "https://himalayas.app/companies/hive-pro/jobs/software-engineer-backend?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Sutherland",
-    "title": "AI Developer",
-    "url": "https://himalayas.app/companies/sutherland/jobs/ai-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Tandems",
-    "title": "Software Engineer (Fullstack)",
-    "url": "https://himalayas.app/companies/tandems/jobs/software-engineer-fullstack?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Aidaptive",
-    "title": "Backend Engineer (India)",
-    "url": "https://himalayas.app/companies/aidaptive/jobs/backend-engineer-india?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Sanelo",
-    "title": "Zoho developer",
-    "url": "https://himalayas.app/companies/sanelo/jobs/zoho-developer?utm_source=api",
     "was": "lead"
    },
    {
@@ -1493,96 +1275,6 @@
     "company": "DHL",
     "title": "AI Engineer",
     "url": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV395732ENAPACEXTERNAL/AI-Engineer",
-    "was": "lead"
-   },
-   {
-    "company": "Supersourcing",
-    "title": "ReactNative Developer",
-    "url": "https://himalayas.app/companies/supersourcing/jobs/reactnative-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Enhance Digi Solutions",
-    "title": "Software Developer",
-    "url": "https://himalayas.app/companies/enhance-digi-solutions/jobs/software-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Overture Rede",
-    "title": "C# Developer with Strong OOPS Concepts",
-    "url": "https://himalayas.app/companies/overture-rede/jobs/c-developer-with-strong-oops-concepts?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Kubegrade",
-    "title": "Kubernetes Engineer",
-    "url": "https://himalayas.app/companies/kubegrade/jobs/kubernetes-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PrettyWP",
-    "title": "WordPress and React Developer",
-    "url": "https://himalayas.app/companies/prettywp/jobs/wordpress-and-react-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Infotechtion",
-    "title": ".NET and Azure Developer",
-    "url": "https://himalayas.app/companies/infotechtion/jobs/net-and-azure-developer-9876729388?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Raks IT Solutions Pvt Ltd",
-    "title": "Website Designer and Developer",
-    "url": "https://himalayas.app/companies/raks-it-solutions-pvt-ltd/jobs/website-designer-and-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Marktine Technology Solutions Pvt Ltd",
-    "title": "React Native Developer",
-    "url": "https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/react-native-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Thakral One",
-    "title": "Autoform Engineer",
-    "url": "https://himalayas.app/companies/thakral-one/jobs/autoform-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "E Edge Technology Pvt Ltd",
-    "title": "PHP Developer Remote",
-    "url": "https://himalayas.app/companies/e-edge-technology-pvt-ltd/jobs/php-developer-remote?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Evoluz Global Solutions",
-    "title": "Zoho Software Engineer",
-    "url": "https://himalayas.app/companies/evoluz-global-solutions/jobs/zoho-software-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Overture Rede",
-    "title": "PHP Developer",
-    "url": "https://himalayas.app/companies/overture-rede/jobs/php-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "24 Hours Group",
-    "title": "Web Developer (India)",
-    "url": "https://himalayas.app/companies/24-hours-group/jobs/web-developer-india?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "WiselyWise",
-    "title": "Online Trainer Cum Curriculum Developer",
-    "url": "https://himalayas.app/companies/wiselywise/jobs/online-trainer-cum-curriculum-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Overture Rede",
-    "title": "ML Product Engineer",
-    "url": "https://himalayas.app/companies/overture-rede/jobs/ml-product-engineer?utm_source=api",
     "was": "lead"
    },
    {
@@ -1614,330 +1306,6 @@
     "title": "Software Engineer- Frontend",
     "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
     "was": "lead"
-   },
-   {
-    "company": "RemotePeople",
-    "title": "Mobile Engineer (APAC)",
-    "url": "https://himalayas.app/companies/remote-people/jobs/mobile-engineer-apac?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "BPM LLP",
-    "title": "Full Stack Developer",
-    "url": "https://himalayas.app/companies/bpm-llp/jobs/full-stack-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Energi",
-    "title": "Smart Contract Developer",
-    "url": "https://himalayas.app/companies/energi/jobs/smart-contract-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Pontoonglobal",
-    "title": "Portal Developer",
-    "url": "https://himalayas.app/companies/pontoonglobal/jobs/portal-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Hyre",
-    "title": "AI Automation Engineer",
-    "url": "https://himalayas.app/companies/hyre/jobs/ai-automation-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Minfy Technologies",
-    "title": "ANGULAR JS DEVELOPER",
-    "url": "https://himalayas.app/companies/minfy-technologies/jobs/angular-js-developer-6882706983?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "EbizON",
-    "title": "Full Stack Developer – Microsoft Fabric & AI Integration",
-    "url": "https://himalayas.app/companies/ebizon/jobs/full-stack-developer-microsoft-fabric-ai-integration?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "STIBO PIM Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/stibo-pim-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "ArangoDB",
-    "title": "Frontend Engineer",
-    "url": "https://himalayas.app/companies/arangodb/jobs/frontend-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Quantum Strides LLC",
-    "title": "AI Engineer with WatsonX experience",
-    "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-watsonx-experience?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Quantum Strides LLC",
-    "title": "AI Engineer",
-    "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Google/Alexa Developer | Remote - Nodes Js",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/google-alexa-developer-remote-nodes-js?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "EnthuZiastic",
-    "title": "HTML Developer - Remote Job",
-    "url": "https://himalayas.app/companies/enthuziastic/jobs/html-developer-remote-job?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "King Deux Search & Consulting",
-    "title": "Smart Contract Developer | Trading / Exchange (blockchain, crypto) | remote",
-    "url": "https://himalayas.app/companies/king-deux-search-consulting/jobs/smart-contract-developer-trading-exchange-blockchain-crypto-remote?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "UI Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-developer-8073914468?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "KLDiscovery",
-    "title": "Software Engineer II",
-    "url": "https://himalayas.app/companies/kldiscovery/jobs/software-engineer-ii-5174365619?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Software Engineer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/software-engineer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Aidaptive",
-    "title": "Frontend Engineer (India)",
-    "url": "https://himalayas.app/companies/aidaptive/jobs/frontend-engineer-india?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Air Distribution Technologies",
-    "title": "IT RPG Developer",
-    "url": "https://himalayas.app/companies/air-distribution-technologies/jobs/it-rpg-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Appen Butler Hill Inc",
-    "title": "Applied AI Research Engineer",
-    "url": "https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "TD SYNNEX",
-    "title": "Full Stack Developer",
-    "url": "https://himalayas.app/companies/td-synnex/jobs/full-stack-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Pontoonglobal",
-    "title": "SAP UI5 / Fiori Developer",
-    "url": "https://himalayas.app/companies/pontoonglobal/jobs/sap-ui5-fiori-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Python Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/python-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Particle41",
-    "title": "Full Stack Developer (.NET)",
-    "url": "https://himalayas.app/companies/particle41/jobs/full-stack-developer-net?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Full Stack Developer | Python Flask | Angular | 3 to 4 years Exp | Remote",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/full-stack-developer-python-flask-angular-3-to-4-years-exp-remote?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Vaero",
-    "title": "Full Stack Developer",
-    "url": "https://himalayas.app/companies/vaero/jobs/full-stack-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Recrosoft Technologies",
-    "title": "Frontend Developer",
-    "url": "https://himalayas.app/companies/recrosoft-technologies/jobs/frontend-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "SAP for Utilities Energy Data Management Device Management Application Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sap-for-utilities-energy-data-management-device-management-application-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Veeva Systems",
-    "title": "Platform Engineer - Integration Services",
-    "url": "https://himalayas.app/companies/veeva-systems/jobs/platform-engineer-integration-services?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "Lifelancer",
-    "title": "Platform Engineer - Integration Services",
-    "url": "https://himalayas.app/companies/lifelancer/jobs/platform-engineer-integration-services?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Full stack developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/full-stack-developer-6924248724?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Java Microservice developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/java-microservice-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Software Development Engineer I",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/software-development-engineer-i?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Java Full Stack Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/java-full-stack-developer-2349437024?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Golang Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/golang-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "JavaScript/React Native Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/javascript-react-native-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Java developer with Microservices",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/java-developer-with-microservices?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Software Engineer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/software-engineer-7954545571?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Pyspark & Databricks certified Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/pyspark-databricks-certified-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Full stack developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/full-stack-developer-2356805288?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": ".NET Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/net-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Hybris Spartacus- Front end",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/hybris-spartacus-front-end?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Hybris Spartacus Front-end Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/hybris-spartacus-front-end-developer-8642096592?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Android Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/android-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Java Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/java-developer-4872350693?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Software Development Engineer  Full stack",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/software-development-engineer-full-stack?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Full-Stack Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/full-stack-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "Mendix Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/mendix-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "React.js Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-js-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "BetaCraft",
-    "title": "Ruby on Rails Developer",
-    "url": "https://himalayas.app/companies/betacraft/jobs/ruby-on-rails-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "SAP CAP Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sap-cap-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "IOS Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ios-developer?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "SAP Workflow Developer (Cloud)",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sap-workflow-developer-cloud?utm_source=api",
-    "was": "lead"
-   },
-   {
-    "company": "PradeepIT Consulting Services Pvt Ltd",
-    "title": "SAP Workflow Developer",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sap-workflow-developer?utm_source=api",
-    "was": "lead"
    }
   ],
   "closed on LinkedIn (checked)": [
@@ -1951,6 +1319,12 @@
     "company": "Curefit",
     "title": "SDE 2",
     "url": "https://www.linkedin.com/jobs/view/4492602288/",
+    "was": "shortlist"
+   },
+   {
+    "company": "super.money",
+    "title": "Software Engineer I",
+    "url": "https://www.linkedin.com/jobs/view/4497515700/",
     "was": "shortlist"
    },
    {
@@ -1984,6 +1358,18 @@
     "was": "lead"
    },
    {
+    "company": "OwnThriveProner",
+    "title": "Junior Java Developer",
+    "url": "https://www.linkedin.com/jobs/view/4504097991/",
+    "was": "lead"
+   },
+   {
+    "company": "Nokia",
+    "title": "Applied R&D Engineer SW",
+    "url": "https://www.linkedin.com/jobs/view/4502504668/",
+    "was": "lead"
+   },
+   {
     "company": "AiStrike",
     "title": "Backend Developer",
     "url": "https://www.linkedin.com/jobs/view/4495093745/",
@@ -1996,6 +1382,12 @@
     "was": "lead"
    },
    {
+    "company": "1% better",
+    "title": "AI Product Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505252023/",
+    "was": "lead"
+   },
+   {
     "company": "CredHive",
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4496322217/",
@@ -2005,6 +1397,18 @@
     "company": "CloudLIMS",
     "title": "React.js Developer",
     "url": "https://www.linkedin.com/jobs/view/4495015580/",
+    "was": "lead"
+   },
+   {
+    "company": "Homeyhuts",
+    "title": "React Native/React Developer - AI SDLC (Mobile App, Web - OTAs, Channel manager, PMS)",
+    "url": "https://www.linkedin.com/jobs/view/4496186698/",
+    "was": "lead"
+   },
+   {
+    "company": "Nuvama Group",
+    "title": "Java Developer",
+    "url": "https://www.linkedin.com/jobs/view/4499965411/",
     "was": "lead"
    },
    {
@@ -2026,6 +1430,12 @@
     "was": "lead"
    },
    {
+    "company": "Data Eminence",
+    "title": "PHP Developer",
+    "url": "https://www.linkedin.com/jobs/view/4503600782/",
+    "was": "lead"
+   },
+   {
     "company": "Vanguard",
     "title": "Application Engineer - I",
     "url": "https://www.linkedin.com/jobs/view/4492046958/",
@@ -2035,6 +1445,48 @@
     "company": "Criclive.in",
     "title": "Junior AI Web Developer",
     "url": "https://www.linkedin.com/jobs/view/4504268462/",
+    "was": "lead"
+   },
+   {
+    "company": "India's Future Investors - Money Entertainment Reality Show",
+    "title": "Junior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504630887/",
+    "was": "lead"
+   },
+   {
+    "company": "Seceon Inc.",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504601078/",
+    "was": "lead"
+   },
+   {
+    "company": "Softkode Technologies",
+    "title": "Data Engineer + full stack",
+    "url": "https://www.linkedin.com/jobs/view/4504210643/",
+    "was": "lead"
+   },
+   {
+    "company": "Evolute Group",
+    "title": "Engineer Software Development",
+    "url": "https://www.linkedin.com/jobs/view/4504886939/",
+    "was": "lead"
+   },
+   {
+    "company": "Info Origin Inc.",
+    "title": "Gen. AI Developer (Python+AI)",
+    "url": "https://www.linkedin.com/jobs/view/4503983803/",
+    "was": "lead"
+   },
+   {
+    "company": "Taazaa Inc",
+    "title": "Associate Software Engineer _ Core Java",
+    "url": "https://www.linkedin.com/jobs/view/4498676204/",
+    "was": "lead"
+   },
+   {
+    "company": "Groxifi",
+    "title": "Junior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502933536/",
     "was": "lead"
    },
    {
@@ -2050,6 +1502,18 @@
     "was": "lead"
    },
    {
+    "company": "Devops Expert India",
+    "title": "Forward Deployed Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503537587/",
+    "was": "lead"
+   },
+   {
+    "company": "Tilicho Labs",
+    "title": "Forward Deployed Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502346478/",
+    "was": "lead"
+   },
+   {
     "company": "Lamipak",
     "title": "Artificial Intelligence Engineer",
     "url": "https://www.linkedin.com/jobs/view/4489556214/",
@@ -2059,6 +1523,24 @@
     "company": "JobSPhere",
     "title": "Full Stack Developer",
     "url": "https://www.linkedin.com/jobs/view/4505244534/",
+    "was": "lead"
+   },
+   {
+    "company": "JobSPhere",
+    "title": "Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4505241449/",
+    "was": "lead"
+   },
+   {
+    "company": "RYNO MOBILITY TECH PVT LTD",
+    "title": "SDE 1 (Full-Stack Developer)",
+    "url": "https://www.linkedin.com/jobs/view/4495470233/",
+    "was": "lead"
+   },
+   {
+    "company": "JobSPhere",
+    "title": "Full Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4504492466/",
     "was": "lead"
    },
    {
@@ -2080,9 +1562,33 @@
     "was": "lead"
    },
    {
+    "company": "JobSPhere",
+    "title": "MERN Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4505249359/",
+    "was": "lead"
+   },
+   {
     "company": "One MG",
     "title": "WordPress Developer",
     "url": "https://www.linkedin.com/jobs/view/4495095892/",
+    "was": "lead"
+   },
+   {
+    "company": "JobSPhere",
+    "title": "MERN Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4505242465/",
+    "was": "lead"
+   },
+   {
+    "company": "Trigent Software - Professional Services",
+    "title": "Platform Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4501783458/",
+    "was": "lead"
+   },
+   {
+    "company": "BillCut",
+    "title": "Back End Developer",
+    "url": "https://www.linkedin.com/jobs/view/4504453161/",
     "was": "lead"
    },
    {
@@ -2098,15 +1604,45 @@
     "was": "lead"
    },
    {
+    "company": "WorkinVirtual",
+    "title": "Software Developer",
+    "url": "https://www.linkedin.com/jobs/view/4503100355/",
+    "was": "lead"
+   },
+   {
     "company": "Collegedunia",
     "title": "Python Developer (Tier1 B.Tech College) - Walkin",
     "url": "https://www.linkedin.com/jobs/view/4494503425/",
     "was": "lead"
    },
    {
+    "company": "JobSPhere",
+    "title": "MERN Stack Developer",
+    "url": "https://www.linkedin.com/jobs/view/4502456143/",
+    "was": "lead"
+   },
+   {
     "company": "Onehook",
     "title": "Back End Developer",
     "url": "https://www.linkedin.com/jobs/view/4491931525/",
+    "was": "lead"
+   },
+   {
+    "company": "Trilegal",
+    "title": "Full Stack Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4505400025/",
+    "was": "lead"
+   },
+   {
+    "company": "Flyde Digital",
+    "title": "Full Stack Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497129483/",
+    "was": "lead"
+   },
+   {
+    "company": "setlmint.com",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494299811/",
     "was": "lead"
    },
    {
@@ -2203,6 +1739,13 @@
  },
  "added_roles": [
   {
+   "company": "Amazon",
+   "title": "System Development Engineer I, Amazon",
+   "url": "https://www.linkedin.com/jobs/view/4479008038/",
+   "pay_conf": "Strong evidence",
+   "score": 77
+  },
+  {
    "company": "Oracle",
    "title": "Application Software Engineer 1",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354416",
@@ -2221,6 +1764,13 @@
    "title": "Cloud and SDN developer",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-and-SDN-developer_1219035-2",
    "pay_conf": "Likely",
+   "score": 68
+  },
+  {
+   "company": "Pluang",
+   "title": "Software Engineer (SDE-1 Application Security)",
+   "url": "https://www.linkedin.com/jobs/view/4501685215/",
+   "pay_conf": "Strong evidence",
    "score": 68
   },
   {
@@ -2287,6 +1837,27 @@
    "score": 58
   },
   {
+   "company": "UBS",
+   "title": "Software Engineer – API Design, Onboarding & Technical Support",
+   "url": "https://www.linkedin.com/jobs/view/4504661977/",
+   "pay_conf": "Strong evidence",
+   "score": 56
+  },
+  {
+   "company": "Neuron7.ai",
+   "title": "Java Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495166510/",
+   "pay_conf": "Strong evidence",
+   "score": 53
+  },
+  {
+   "company": "C5i",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501710069/",
+   "pay_conf": "Overlap",
+   "score": 51
+  },
+  {
    "company": "Juniper Networks",
    "title": "Cloud Developer",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer_1219525-2",
@@ -2322,6 +1893,13 @@
    "score": 52
   },
   {
+   "company": "Alkira, Inc.",
+   "title": "Software Engineer - Backend Engineer (India)",
+   "url": "https://himalayas.app/companies/alkira-inc/jobs/software-engineer-backend-engineer-india-1883162452?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 52
+  },
+  {
    "company": "Matters.AI",
    "title": "SDE - 1, Backend",
    "url": "https://matters.keka.com/careers/jobdetails/149097",
@@ -2336,6 +1914,20 @@
    "score": 51
   },
   {
+   "company": "Acrobyte Technologies",
+   "title": "Full Stack Developer",
+   "url": "https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 49
+  },
+  {
+   "company": "Rajyug IT Solutions Pvt Ltd",
+   "title": "React JS Developer",
+   "url": "https://himalayas.app/companies/rajyug-it-solutions-pvt-ltd/jobs/react-js-developer?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 49
+  },
+  {
    "company": "myKaarma",
    "title": "Software Developer II",
    "url": "https://ats.rippling.com/mykaarma/jobs/0e1a516c-a374-43c6-9aa5-ea92faf1f15b",
@@ -2346,6 +1938,13 @@
    "company": "PUMA Group",
    "title": "Software Engineer I (Backend) - Consumer Intelligence & Engagement",
    "url": "https://www.linkedin.com/jobs/view/4487299117/",
+   "pay_conf": "Unverified",
+   "score": 47
+  },
+  {
+   "company": "Techdome",
+   "title": "Software Development Engineer - PST Shift",
+   "url": "https://www.linkedin.com/jobs/view/4505523480/",
    "pay_conf": "Unverified",
    "score": 47
   },
@@ -2371,9 +1970,23 @@
    "score": 46
   },
   {
+   "company": "vCommission",
+   "title": "Full stack developer",
+   "url": "https://www.linkedin.com/jobs/view/4505551756/",
+   "pay_conf": "Unverified",
+   "score": 45
+  },
+  {
    "company": "JioStar",
    "title": "Software Development Engineer II, Fullstack - GenAI",
    "url": "https://www.linkedin.com/jobs/view/4499857154/",
+   "pay_conf": "Unverified",
+   "score": 45
+  },
+  {
+   "company": "Alacriti",
+   "title": "Database Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503642450/",
    "pay_conf": "Unverified",
    "score": 45
   },
@@ -2385,11 +1998,25 @@
    "score": 45
   },
   {
+   "company": "Data Eminence",
+   "title": "Python Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504674962/",
+   "pay_conf": "Unverified",
+   "score": 44
+  },
+  {
    "company": "Bright Money",
    "title": "SDE II (Backend)",
    "url": "https://careers.kula.ai/brightmoney/12313-sde-ii-backend?jobs=true",
    "pay_conf": "Unverified",
    "score": 44
+  },
+  {
+   "company": "Talent Destination",
+   "title": "Java Backend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505003550/",
+   "pay_conf": "Unverified",
+   "score": 43
   },
   {
    "company": "Miamin Systems",
@@ -2413,11 +2040,32 @@
    "score": 43
   },
   {
+   "company": "General Mills",
+   "title": "Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505560709/",
+   "pay_conf": "Unverified",
+   "score": 43
+  },
+  {
    "company": "AidenAI",
    "title": "AI Engineers",
    "url": "https://aidenai.keka.com/careers/jobdetails/124875",
    "pay_conf": "Unverified",
    "score": 43
+  },
+  {
+   "company": "deepkore",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505563700/",
+   "pay_conf": "Unverified",
+   "score": 42
+  },
+  {
+   "company": "Solvative",
+   "title": "AI/ML Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4506148629/",
+   "pay_conf": "Unverified",
+   "score": 42
   },
   {
    "company": "MSD",
@@ -2448,11 +2096,32 @@
    "score": 41
   },
   {
+   "company": "CloudLeap",
+   "title": "Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505003556/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
+   "company": "DreamSetGo",
+   "title": "Software Development Engineer 2 – Mobile (React Native)",
+   "url": "https://www.linkedin.com/jobs/view/4499238128/",
+   "pay_conf": "Unverified",
+   "score": 41
+  },
+  {
    "company": "PUMA Group",
    "title": "Software Engineer II (Backend) - Consumer Intelligence & Engagement",
    "url": "https://about.puma.com/en/jobs/software-engineer-ii-backend-consumer-intelligence-engagement-r44976",
    "pay_conf": "Unverified",
    "score": 41
+  },
+  {
+   "company": "deepkore",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505581086/",
+   "pay_conf": "Unverified",
+   "score": 40
   },
   {
    "company": "India's Future Investors - Money Entertainment Reality Show",
@@ -2497,6 +2166,13 @@
    "score": 39
   },
   {
+   "company": "TelebortiX",
+   "title": "Robotics Engineer (Perception)",
+   "url": "https://www.linkedin.com/jobs/view/4503651339/",
+   "pay_conf": "Unverified",
+   "score": 39
+  },
+  {
    "company": "Global Payments Inc.",
    "title": "Software Engineer (3-6 Years, Java Backend Developer)",
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer--3-6-Years--Java-Backend-Developer-_R0079296",
@@ -2511,6 +2187,20 @@
    "score": 38
   },
   {
+   "company": "Wavelyt",
+   "title": "AI/ML Engineer – Junior",
+   "url": "https://www.linkedin.com/jobs/view/4498317269/",
+   "pay_conf": "Unverified",
+   "score": 38
+  },
+  {
+   "company": "General Mills",
+   "title": "Software Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4463286945/",
+   "pay_conf": "Unverified",
+   "score": 38
+  },
+  {
    "company": "RiVirtual UAE",
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4504741961/",
@@ -2518,16 +2208,23 @@
    "score": 37
   },
   {
-   "company": "JobSPhere",
-   "title": "Full Stack Developer",
-   "url": "https://www.linkedin.com/jobs/view/4505554714/",
+   "company": "Khichad Technologies",
+   "title": "Liferay developer",
+   "url": "https://www.linkedin.com/jobs/view/4505509716/",
    "pay_conf": "Unverified",
-   "score": 36
+   "score": 37
   },
   {
-   "company": "Talentmatics",
-   "title": "Backend Developer (Python & Microservices)",
-   "url": "https://www.linkedin.com/jobs/view/4505549933/",
+   "company": "Canibuild Au Pty Ltd",
+   "title": "AI-Native Product Engineer",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 37
+  },
+  {
+   "company": "JobSPhere",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505583066/",
    "pay_conf": "Unverified",
    "score": 36
   },
@@ -2553,9 +2250,37 @@
    "score": 36
   },
   {
+   "company": "Moving Walls",
+   "title": "Full Stack Developer",
+   "url": "https://himalayas.app/companies/moving-walls/jobs/full-stack-developer?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 36
+  },
+  {
    "company": "Talent to Opportunity",
    "title": "Full Stack Developer",
-   "url": "https://www.linkedin.com/jobs/view/4506682581/",
+   "url": "https://www.linkedin.com/jobs/view/4506698488/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "RiVirtual India",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504761159/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "India's Future Investors - Money Entertainment Reality Show",
+   "title": "Back End Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505503674/",
+   "pay_conf": "Unverified",
+   "score": 35
+  },
+  {
+   "company": "Tarlton.io",
+   "title": "Next JS / Typescript Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4506635277/",
    "pay_conf": "Unverified",
    "score": 35
   },
@@ -2567,9 +2292,9 @@
    "score": 35
   },
   {
-   "company": "RiVirtual India",
-   "title": "Software Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4504761159/",
+   "company": "GP Strategies Corporation",
+   "title": "Application & Integration Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505943177/",
    "pay_conf": "Unverified",
    "score": 35
   },
@@ -2588,13 +2313,6 @@
    "score": 34
   },
   {
-   "company": "Outcomes®",
-   "title": "Software Engineer- II",
-   "url": "https://www.linkedin.com/jobs/view/4502912970/",
-   "pay_conf": "Unverified",
-   "score": 34
-  },
-  {
    "company": "India's Future Investors - Money Entertainment Reality Show",
    "title": "Python Engineer",
    "url": "https://www.linkedin.com/jobs/view/4505541515/",
@@ -2602,9 +2320,44 @@
    "score": 34
   },
   {
+   "company": "Weaver",
+   "title": "AI-Native Platform and Product Builder - Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4504270540/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "Tario",
+   "title": "Full Stack Engineer (AI-Driven SaaS)",
+   "url": "https://www.linkedin.com/jobs/view/4502077773/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "Recrew AI",
+   "title": "Backend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4506696172/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
    "company": "JobSPhere",
    "title": "MERN Stack Developer",
-   "url": "https://www.linkedin.com/jobs/view/4505568067/",
+   "url": "https://www.linkedin.com/jobs/view/4505581113/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "SIF360",
+   "title": "Mobile Application Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504244890/",
+   "pay_conf": "Unverified",
+   "score": 34
+  },
+  {
+   "company": "Outcomes®",
+   "title": "Software Engineer- II",
+   "url": "https://www.linkedin.com/jobs/view/4502912970/",
    "pay_conf": "Unverified",
    "score": 34
   },
@@ -2651,6 +2404,34 @@
    "score": 33
   },
   {
+   "company": "Celebal Technologies",
+   "title": "Fullstack AI Developer / AI Fullstack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4502123276/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "Accelya",
+   "title": "Engineer II - Software Development",
+   "url": "https://www.linkedin.com/jobs/view/4506685067/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "Unicorn Infotech Consulting Services",
+   "title": "Dot Net Programmer - SQL",
+   "url": "https://www.linkedin.com/jobs/view/4502347692/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
+   "company": "Unicorn Infotech Consulting Services",
+   "title": "Dot Net Programmer - SQL",
+   "url": "https://www.linkedin.com/jobs/view/4502344800/",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
    "company": "Abacus.AI",
    "title": "Forward Deployed Engineer",
    "url": "https://www.linkedin.com/jobs/view/4503846292/",
@@ -2665,9 +2446,30 @@
    "score": 33
   },
   {
+   "company": "Pixibo",
+   "title": "Frontend Engineer - India",
+   "url": "https://himalayas.app/companies/pixibo/jobs/frontend-engineer-india?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 33
+  },
+  {
    "company": "MyCareernet",
    "title": "Backend Golang_107418",
    "url": "https://www.linkedin.com/jobs/view/4502524297/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Protectol Health",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504961076/",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "SKaaS- Skills as a Service",
+   "title": "Backend Developer (Node.js / TypeScript / AWS Serverless)",
+   "url": "https://www.linkedin.com/jobs/view/4495284671/",
    "pay_conf": "Unverified",
    "score": 32
   },
@@ -2705,6 +2507,27 @@
    "url": "https://runable.com/careers/software-engineer-compliance-billing-identity",
    "pay_conf": "Unverified",
    "score": 32
+  },
+  {
+   "company": "iCore",
+   "title": "Laravel Developer",
+   "url": "https://himalayas.app/companies/icorepioneer/jobs/laravel-developer?utm_source=api",
+   "pay_conf": "Unverified",
+   "score": 32
+  },
+  {
+   "company": "Confidential",
+   "title": "Full-Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504794041/",
+   "pay_conf": "Unverified",
+   "score": 31
+  },
+  {
+   "company": "SaffireTech",
+   "title": "Software Developer in Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4501565161/",
+   "pay_conf": "Unverified",
+   "score": 31
   },
   {
    "company": "Brainwonders",
@@ -2749,6 +2572,13 @@
    "score": 31
   },
   {
+   "company": "Assistly | Assisted Living Software",
+   "title": "Full Stack Product Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496132313/",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
    "company": "AidenAI",
    "title": "Cleo EDI Integration Developer",
    "url": "https://aidenai.keka.com/careers/jobdetails/172556",
@@ -2756,9 +2586,30 @@
    "score": 30
   },
   {
+   "company": "Interview Mocha",
+   "title": "Full stack developer",
+   "url": "https://jobs.smartrecruiters.com/InterviewMocha/743999820201196-full-stack-developer",
+   "pay_conf": "Unverified",
+   "score": 30
+  },
+  {
    "company": "Oolka",
    "title": "AI/ Senior AI Engineer",
    "url": "https://binary.so/BOpc6aL",
+   "pay_conf": "Unverified",
+   "score": 29
+  },
+  {
+   "company": "Coditation Systems",
+   "title": "Software Developer (Node.js)",
+   "url": "https://jobs.smartrecruiters.com/CoditationSystems/743999717028860-software-developer-node-js-",
+   "pay_conf": "Unverified",
+   "score": 29
+  },
+  {
+   "company": "Coditation Systems",
+   "title": "Software Developer",
+   "url": "https://jobs.smartrecruiters.com/CoditationSystems/743999717028490-software-developer",
    "pay_conf": "Unverified",
    "score": 29
   },
