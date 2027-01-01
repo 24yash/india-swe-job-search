@@ -1,6 +1,6 @@
 # Shortlist table — 2027-01-01
 
-704 roles passed every filter; showing the top 40 (max 3 per company). 797 more pass everything except pay evidence (leads file).
+705 roles passed every filter; showing the top 40 (max 3 per company). 797 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|

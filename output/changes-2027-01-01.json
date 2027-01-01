@@ -4,14 +4,14 @@
  "source_baseline": "2026-12-28",
  "shortlist": {
   "before": 724,
-  "now": 704
+  "now": 705
  },
  "leads": {
   "before": 909,
   "now": 797
  },
- "added": 54,
- "added_never_seen_before": 38,
+ "added": 55,
+ "added_never_seen_before": 39,
  "added_seen_in_older_runs": 16,
  "moved_lead_to_shortlist": 0,
  "moved_shortlist_to_lead": 1,
@@ -1119,6 +1119,12 @@
    "source": "Kong",
    "before": 138,
    "now": 139,
+   "delta": 1
+  },
+  {
+   "source": "LinkedIn company sweep",
+   "before": 307,
+   "now": 308,
    "delta": 1
   },
   {
@@ -2624,6 +2630,13 @@
    "company": "Walmart Global Tech India",
    "title": "(IND) Software Engineer II",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-II_R-2740575-1",
+   "pay_conf": "Strong evidence",
+   "score": 61
+  },
+  {
+   "company": "UBS",
+   "title": "Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505862996/",
    "pay_conf": "Strong evidence",
    "score": 61
   },
