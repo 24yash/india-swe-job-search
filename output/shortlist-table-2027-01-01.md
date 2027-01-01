@@ -1,6 +1,6 @@
 # Shortlist table — 2027-01-01
 
-705 roles passed every filter; showing the top 40 (max 3 per company). 797 more pass everything except pay evidence (leads file).
+708 roles passed every filter; showing the top 40 (max 3 per company). 864 more pass everything except pay evidence (leads file).
 
 | # | Company | Company type / stage (latest round) | Role title | Location / mode | Exp asked | Pay (₹ LPA) + confidence + source | Key stack from JD | Score | Gaps vs my profile | Apply link | Posted date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -26,8 +26,8 @@
 | 20 | AiPrise | Fintech compliance | Software Engineer II (Bangalore, India) | Bengaluru, on-site | 2+ yrs | 30–50 (Posted: ₹30L – ₹50L • Offers Bonus) | Java, PostgreSQL, SQL, Kubernetes, AWS, Distributed systems, Microservices, Docker | 77 | Go, Kafka, GCP, Azure, Terraform, Node.js | [apply](https://jobs.ashbyhq.com/aiprise/02112df8-70fa-4133-a860-151b5f585ed9) | 2026-08-24 |
 | 21 | Google | Global product MNC (public) | Data and AI Engineer | Bengaluru, on-site/hybrid (check JD) | not stated | Strong — Levels.fyi India L3 44.8, L4 71.8 LPA median TC (total comp, not fixed CTC) | SQL, Distributed systems, REST APIs | 76 | GCP, ML/LLM | [apply](https://www.google.com/about/careers/applications/jobs/results/88935756050899654) | 2026-12-23 |
 | 22 | PayPal | Global payments MNC | Software Engineer, Fullstack | Chennai, Tamil Nadu, India (hybrid) | 1+ yrs | Likely ≥20 — Payments MNC (tier judgement, no direct data) | Java, Spring, SQL, Kubernetes, AWS, Distributed systems, Docker, REST APIs | 76 | Node.js | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1) | 2026-12-17 |
-| 23 | Nike | Retail tech centre | Software Engineer II - Full Stack | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — India SWE I 15.8 (below), SWE II 32.1 LPA; median 36.4 (levels.fyi, Nov 2026) (total comp, not fixed CTC) | Java, Kubernetes, AWS, Microservices, Docker, REST APIs, CI/CD, Python | 76 | Kafka, GCP, Azure | [apply](https://careers.nike.com/zh-tw/software-engineer-ii-full-stack/job/R-99031) | 2026-12-17 |
-| 24 | Employia | Unknown — check stage/funding | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 40–70 (Posted: JD) |  | 76 | none obvious | [apply](https://www.linkedin.com/jobs/view/4502167998/) (via LinkedIn) | 2026-12-16 |
+| 23 | Employia | Unknown — check stage/funding | Software Engineer | Bengaluru, on-site/hybrid (check JD) | 1+ yrs | 40–70 (Posted: JD) |  | 76 | none obvious | [apply](https://www.linkedin.com/jobs/view/4502167998/) (via LinkedIn) | 2026-12-16 |
+| 24 | Nike | Retail tech centre | Software Engineer II - Full Stack | Bengaluru, on-site/hybrid (check JD) | 2+ yrs | Strong — India SWE I 15.8 (below), SWE II 32.1 LPA; median 36.4 (levels.fyi, Nov 2026) (total comp, not fixed CTC) | Java, Kubernetes, AWS, Microservices, Docker, REST APIs, CI/CD, Python | 75 | Kafka, GCP, Azure | [apply](https://careers.nike.com/zh-tw/software-engineer-ii-full-stack/job/R-99031) | 2026-12-17 |
 | 25 | Tower Research Capital | HFT firm | Quantitative Developer | Gurgaon (hybrid) | 2+ yrs | Strong — Levels.fyi India overall median TC 72.7 LPA (all levels) (total comp, not fixed CTC) | Python | 75 | C++, ML/LLM | [apply](https://www.tower-research.com/open-positions/?gh_jid=7102180) | 2025-08-04 |
 | 26 | Pure Storage | Public storage/infra | Member of Technical Staff - Flash Array (Files) (2 reqs) | Bengaluru, on-site/hybrid (check JD) | 3+ yrs | Strong — Levels.fyi India MTS3 50+ LPA; LeetCode report: fresh-grad MTS II 59 LPA (total comp, not fixed CTC) | Java, Distributed systems, Docker, Python | 74 | Go, C++, Kafka | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8395019) | 2026-12-17 |
 | 27 | Pure Storage | Public storage/infra | Member of Technical Staff, Flash Blade (File Protocols) (2 reqs) | Bengaluru, on-site/hybrid (check JD) | 3+ yrs | Strong — Levels.fyi India MTS3 50+ LPA; LeetCode report: fresh-grad MTS II 59 LPA (total comp, not fixed CTC) | Java, Distributed systems, Docker, Python | 74 | Go, C++, Kafka | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8437587) | 2026-12-17 |
@@ -60,6 +60,7 @@
 | Cornerstone OnDemand | Forward Deployment Engineer | Hyderabad, IN (on-site/hybrid (check JD)) | 2+ yrs | 52 | [link](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12035?c=cornerstone) |
 | Cornerstone OnDemand | Forward Deployment Engineer | Hyderabad, IN (on-site/hybrid (check JD)) | 2+ yrs | 52 | [link](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12034?c=cornerstone) |
 | myKaarma | Software Developer I | NOIDA, India (on-site/hybrid (check JD)) | 1+ yrs | 52 | [link](https://ats.rippling.com/mykaarma/jobs/854ee9f5-885b-4c76-8e6f-0330a11cdc54) |
+| Alkira, Inc. | Software Engineer - Backend Engineer (India) | Remote (India) | 2+ yrs | 52 | [link](https://himalayas.app/companies/alkira-inc/jobs/software-engineer-backend-engineer-india-1883162452?utm_source=api) |
 | Academik AI | AI Full Stack Engineer | Coimbatore, Tamil Nadu, India (on-site/hybrid (check JD)) | 1+ yrs | 51 | [link](https://www.linkedin.com/jobs/view/4504476332/) |
 | Blue Yonder | Software Engineer | Hyderabad, Telangana, India (on-site/hybrid (check JD)) | 2+ yrs | 51 | [link](https://www.linkedin.com/jobs/view/4504968448/) |
 | Rockwell Automation | Software Engineer | Pune, India (hybrid) | 2+ yrs | 51 | [link](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Pune-India/Software-Engineer_R26-7483) |
@@ -73,19 +74,18 @@
 | N-able | Software Engineer, PHP(Laravel) | Bengaluru, hybrid | 1+ yrs | 50 | [link](https://careers.n-able.com/jobs/21110?lang=en-us) |
 | Cornerstone OnDemand | AI Engineer | Hyderabad, IN (hybrid) | 2+ yrs | 50 | [link](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12031?c=cornerstone) |
 | Cornerstone OnDemand | AI Engineer | Hyderabad, IN (hybrid) | 2+ yrs | 50 | [link](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12030?c=cornerstone) |
-| Cornerstone OnDemand | AI Engineer | Hyderabad, IN (hybrid) | 2+ yrs | 50 | [link](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12029?c=cornerstone) |
 
 ## Rejected after the title filter, by reason
 
-- title doesn't say software: 1052
-- pay below bar: 295
-- 5+ yrs asked: 273
-- 4+ yrs asked: 272
-- embedded role: 141
-- 8+ yrs asked: 90
-- 6+ yrs asked: 87
+- title doesn't say software: 1063
+- pay below bar: 296
+- 4+ yrs asked: 279
+- 5+ yrs asked: 276
+- embedded role: 142
+- 8+ yrs asked: 91
+- 6+ yrs asked: 88
+- crm platform role: 78
 - 7+ yrs asked: 75
-- crm platform role: 65
 - 10+ yrs asked: 25
 - title level: 19
 - contract/intern/temporary: 12
@@ -149,3 +149,5 @@ Examples:
 - RocketSDR: Founding Engineer (Golang/ReactJS) (Bengaluru, KA, IN / Bengaluru, Karnataka, IN) → read by hand: employer named in the description differs from the board, verify before including
 - SmartStream: SMSTR40-VulnOps Engineer (Bengaluru, Karnataka, India) → read by hand: vulnerability operations, outside software development
 - LatamRecruit: Mid FullStack Developer (India (Remote)) → posted pay 15 LPA below bar
+- Holistic AI: Forward Deployed Engineer – Bangalore, India (India (Remote)) → read by hand: customer implementation and configuration, outside product development
+- Saks OFF 5TH: Engineer BI (India (Remote)) → read by hand: business intelligence and data warehousing
